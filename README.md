@@ -1,51 +1,95 @@
 <p align="center">
-  <img src="miniprogram/assets/img/IP.jpg" width="136" alt="Go邑醒狮形象">
+  <img src="miniprogram/assets/img/IP.jpg" width="116" alt="Go邑醒狮">
 </p>
 
-<h1 align="center">Go邑 · 江门五邑旅行助手</h1>
+<h1 align="center">Go邑 · 跟着镜头游五邑</h1>
+<p align="center"><strong>从一部喜欢的电影出发，走进江门的骑楼、碉楼与侨乡生活。</strong></p>
+<p align="center">第九届传智杯 · AI 微信小程序赛道参赛作品</p>
 
 <p align="center">
-  跟着影视作品逛江门，听粤语讲老街，用 AI 安排行程。
+  <a href="#tour">实景导览</a> · <a href="#trip">行程体验</a> · <a href="#agent">AI 设计</a> · <a href="#architecture">系统架构</a> · <a href="#validation">快速开始</a>
 </p>
 
-<p align="center">
-  <a href="#explore">体验导览</a> · <a href="#planner">旅行规划</a> · <a href="#validation">本地运行</a> · <a href="#architecture">开发文档</a>
-</p>
+**《让子弹飞》里的梅家大院在哪儿？从街口走进去，哪些细节值得看？**
 
-<a id="explore"></a>
+Go邑是一款面向江门五邑的微信小程序。游客可以从作品查到具体取景地，把分散在不同区市的景点排成路线。到了现场，听粤语讲解、拍下眼前的建筑追问，或用普通话和粤语互译向街坊问路。
 
-## 从《狂飙》里的长堤开始
+<a id="tour"></a>
 
-在屏幕上认出一条骑楼街，到了江门，该从哪里逛起？
+## 从银幕走到街头
 
-Go邑是一款原生微信小程序。你可以从一部影视作品找到取景地，读景点资料、听粤语讲解，再把想去的地方排进每天的行程。
+| 选一部作品 | 听一段粤语 | 拍下眼前的建筑 |
+| :---: | :---: | :---: |
+| ![影视专题与取景地点列表](docs/showcase/guide.png) | ![长堤历史文化街区的粤语讲解](docs/showcase/changdi.png) | ![拍照听讲的照片预览](docs/showcase/camera.png) |
 
-| 取景地 | 探索作品与地点的关系 | 粤语讲解 |
-| --- | --- | --- |
-| [长堤历史文化街区](knowledge-vault/wiki/places/pengjiang/changdi.md) | [《狂飙》与长堤](knowledge-vault/wiki/relations/filmed-at/kuangbiao-changdi.md) | [长堤音频 · M4A](miniprogram/pages/spot/audio/changdi.m4a) |
-| [梅家大院](knowledge-vault/wiki/places/taishan/meijiayuan.md) | [《让子弹飞》与梅家大院](knowledge-vault/wiki/relations/filmed-at/rangzidanfei-meijiayuan.md) | [梅家大院音频 · M4A](miniprogram/pages/spot/audio/meijiayuan.m4a) |
-| [自力村](knowledge-vault/wiki/places/kaiping/zilicun.md) | [《让子弹飞》与自力村](knowledge-vault/wiki/relations/filmed-at/rangzidanfei-zilicun.md) | [自力村音频 · M4A](miniprogram/pages/spot/audio/zilicun.m4a) |
+在梅家大院，试着抬头看看骑楼商铺的立柱和中式装饰。讲解从电影取景说起，再讲华侨返乡建屋的故事，以及这里曾经的圩市生活。
 
-音频文件可从 GitHub 下载后播放。现场还可以使用**拍照识景**，让助手根据照片中的建筑、招牌等线索给出候选地点。
+**试听项目里的粤语讲解**　[梅家大院](miniprogram/pages/spot/audio/meijiayuan.m4a) · [长堤历史文化街区](miniprogram/pages/spot/audio/changdi.m4a) · [自力村](miniprogram/pages/spot/audio/zilicun.m4a)（M4A，可下载播放）
 
-<a id="planner"></a>
+<a id="trip"></a>
 
-## 用一句话开始规划
+## 把想去的地方排成一天或几天
 
-> 周末从广州自驾去江门，两天一夜。想看《狂飙》里的长堤，也想去开平看碉楼。带着爸妈，尽量少走路。
+> 想带爸妈去江门看《让子弹飞》的取景地，两天自驾，少走路。第二天下午留空。
 
-这是一个示例请求。你可以分几轮补充条件，生成草稿后再调整路线。
+旅行助手会收集出行条件，列出摘要让你核对。确认后生成分日草稿，你可以继续调整某一天，或先看看各站之间的路程。**生成草稿和保存行程分两步完成**，日期还没定也能先规划。
 
-1. **确认需求**　助手整理天数、出行方式和偏好，等你核对摘要。
-2. **查看草稿**　按天查看景点顺序、停留时间和路程估算，也可以追问哪一天安排得太满。
-3. **局部调整**　例如提出“第二天下午只留一个景点”。修改已保存的行程时，先预览变化，再决定是否应用。
-4. **保存与同行**　确认后保存行程，邀请同伴只读查看。旅途中可以记账、核对行李清单、查看驾车路线回放。
+| 对话补充需求 | 核对出行条件 | 查看分日草稿 |
+| :---: | :---: | :---: |
+| ![亲子游需求与助手追问](docs/showcase/chat.png) | ![日期、交通方式与出发点选择](docs/showcase/conditions.png) | ![按天展开的景点与停留时长](docs/showcase/draft.png) |
 
-想当天再决定去哪儿？也可以试试[一日盲盒](miniprogram/pages/day-blindbox/)，从推荐路线开始。
+| 一天行程盲盒 | 驾车路线预演 | 普通话与粤语互译 |
+| :---: | :---: | :---: |
+| ![按区域和偏好抽取同区两站](docs/showcase/day.png) | ![地图预演前往景点的驾车路线](docs/showcase/map.png) | ![面对面方言对话界面](docs/showcase/dialect.png) |
+
+以上为参赛版本的不同场景截图，点击可放大。示例请求用于说明交互方式。
+
+- **还没想好去哪儿**　用偏好问卷整理需求，或让一天行程盲盒从同一区域选出两站。
+- **已经有自己的路线**　手动创建行程，管理日期、预算、账单和行李清单。修改已保存的路线前可预览变化，也能查看历史版本。
+- **和亲友一起出发**　创建者可发出限时的一次性邀请，同行者确认后只读查看。创建者可以撤销邀请或移除成员。
+
+<a id="agent"></a>
+
+## AI 怎样回答、规划和讲解
+
+### 同一部电影，两种旅行要求
+
+| 游客的要求 | 助手如何处理 |
+| --- | --- |
+| “只去《让子弹飞》拍过的地方。” | 按作品与地点之间有资料支持的取景关系筛选。可查看[梅家大院的取景依据](knowledge-vault/wiki/relations/filmed-at/rangzidanfei-meijiayuan.md)。 |
+| “看完梅家大院，还想逛逛周边。” | 扩展到沿途景点，结合出行方式与停留时长排程，区分电影取景地和周边推荐。 |
+
+**知识从哪里来**　项目整理政府及文旅部门公开资料，借鉴 OpenViking 的分层组织方法，从目录摘要、条目概览逐层查到详细资料。作品、地点和取景关系分别维护，便于追溯来源。开放时间等信息缺少依据时，助手会提示核实。
+
+**谁来决定是否写入**　[智能体执行流程](docs/agent-规划.md)将资料问答和路线规划分给 [Research](cloudfunctions/api/shared/skills/research-skill.js) 与 [Planning](cloudfunctions/api/shared/skills/planning-skill.js) 两个 Skill。模型只能调用允许的只读查询工具，通过 `submit_view` 提交结构化结果。用户确认后，业务接口再校验身份、权限和版本并写入。
+
+**怎样处理照片和语音**　拍照听讲结合千问视觉理解和本地地点资料，根据招牌、建筑等线索给出候选，线索不足时保留不确定性。景点粤语讲解使用预生成音频，面对面方言对话则支持普通话与粤语互译和播报。
+
+<a id="architecture"></a>
+
+## 系统架构
+
+```mermaid
+flowchart TD
+    UI["微信小程序 · WXML / WXSS / JavaScript"] --> API["CloudBase 云函数 api · Node.js"]
+    API --> A["旅行智能体"]
+    API --> B["行程、账单与成员权限"]
+    API --> C["拍照听讲与方言对话"]
+    A --> L["DeepSeek"]
+    A --> R["Research · 资料查询"]
+    A --> P["Planning · 行程规划"]
+    R --> K["五邑文旅知识快照"]
+    P --> K
+    P --> M["腾讯位置服务"]
+    B --> D[("CloudBase 文档数据库")]
+    C --> Q["千问视觉与语音服务"]
+```
+
+前端通过[请求服务](miniprogram/services/request.js)调用统一的[云函数入口](cloudfunctions/api/index.js)。服务端使用微信上下文识别用户，通过事务、请求去重和版本检查处理重复提交与并发修改。图片处理使用 Sharp。
 
 <a id="validation"></a>
 
-## 本地运行
+## 快速开始
 
 ### 先验证源码
 
@@ -59,6 +103,8 @@ node scripts/verify.js
 $tests = Get-ChildItem -Path tests/backend/*.test.js, tests/client/*.test.js
 node --test $tests.FullName
 ```
+
+公开源码首版在本地通过了 **576 项自动化测试**，覆盖客户端、云函数业务逻辑、权限与异常处理。真实模型、地图服务和微信真机体验需要在自己的环境中另行验证。
 
 ### 在微信开发者工具中运行
 
@@ -90,11 +136,7 @@ node --test $tests.FullName
 
 </details>
 
-<a id="architecture"></a>
-
-## 开发文档
-
-小程序用 **WXML、WXSS 和 JavaScript** 构建页面，通过[请求服务](miniprogram/services/request.js)调用 **Node.js** 云函数 `api`。[业务模块](cloudfunctions/api/modules/)负责行程、成员和账单等操作，数据存入 **CloudBase 文档数据库**。
+## 继续探索
 
 | 想了解什么 | 从这里开始 |
 | --- | --- |
@@ -104,3 +146,7 @@ node --test $tests.FullName
 | 怎样补充景点与影视取景资料 | [知识库索引](knowledge-vault/index.md) · [编辑约定](knowledge-vault/SCHEMA.md) |
 
 更新 `knowledge-vault/` 后，运行 `node scripts/build-knowledge-vault.js` 同步前端与云函数的知识快照，再运行 `node scripts/verify.js` 检查一致性。
+
+### 后续方向
+
+优先验证双账号共享和现场扫码导览，再探索更细的同行编辑权限、更多五邑方言场景和更大规模的知识检索。当前同行成员仅有只读权限。
