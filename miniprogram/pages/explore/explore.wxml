@@ -1,0 +1,45 @@
+<view class="page safe-bottom">
+  <view class="head">
+    <view class="h-title">景点导览</view>
+    <view class="h-sub"><readable-text value="Go 邑 · 跟着镜头游五邑,粤语讲解"/></view>
+  </view>
+
+  <!-- 专题封面 -->
+  <view class="topics">
+    <view class="topic" wx:for="{{topics}}" wx:key="id" bindtap="goTopic" data-i="{{index}}"
+      style="background: {{item.bg}}">
+      <view class="stamp-art art-topic-{{index}}"></view>
+      <view class="t-title">{{item.title}}</view>
+      <view class="t-cover">{{item.cover}}</view>
+    </view>
+  </view>
+
+  <!-- 分组列表 -->
+  <view class="group" wx:for="{{groups}}" wx:for-item="grp" wx:for-index="gi" wx:key="title" id="grp-{{gi}}">
+    <view class="g-head">
+      <text class="ic ic-md {{gi === 0 ? 'ic-film' : 'ic-compass'}} ic-gap"></text>
+      <text class="g-title">{{grp.title}}</text>
+      <text class="g-count">{{grp.spots.length}} 个点位</text>
+    </view>
+
+    <view class="spot-card" wx:for="{{grp.spots}}" wx:for-item="spot" wx:key="id"
+      bindtap="openSpot" data-id="{{spot.id}}">
+      <view class="sc-cover"><view class="stamp-art art-{{spot.art || spot.id}}"></view></view>
+      <view class="grow">
+        <view class="row sc-name-row">
+          <text class="sc-name">{{spot.name}}</text>
+          <text class="sc-district">{{spot.district}}</text>
+        </view>
+        <view class="sc-works">
+          <text class="sc-work" wx:for="{{spot.works}}" wx:for-item="w" wx:key="title">《{{w.title}}》{{w.type}}</text>
+        </view>
+        <view class="sc-summary">{{spot.summary}}</view>
+        <view class="row sc-foot">
+          <view wx:if="{{spot.narration}}" class="row" style="gap:8rpx"><text class="ic ic-xs ic-headphone"></text><text class="sc-audio">粤语讲解 {{spot.narration.durationSeconds}}″</text></view>
+          <view class="grow"></view>
+          <text class="sc-go">{{spot.narration ? '听讲解' : '看取景'}} ›</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

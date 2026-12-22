@@ -1,0 +1,50 @@
+<view class="page">
+ <view class="eyebrow">GO 邑 · 实地参访</view>
+ <view class="title">听懂乡音，聊得更近</view>
+ <view class="subtitle">面对面交流时，让普通话与粤语互相翻译与语音播报。</view>
+ <view class="language-bar">
+  <view class="language"><text class="language-tag">{{side === 'visitor' ? '我说（源语言）' : '对方说（源语言）'}}</text><text class="language-name">{{side === 'visitor' ? '普通话' : '粤语'}}</text></view>
+  <text class="language-arrow" bindtap="swapSide">⇄</text>
+  <view class="language"><text class="language-tag">翻译为</text><text class="language-name">{{side === 'visitor' ? '粤语' : '普通话'}}</text></view>
+ </view>
+ <view class="side-tabs">
+  <view class="side-tab {{side === 'visitor' ? 'active' : ''}}" bindtap="setSide" data-side="visitor">我说 · 普通话</view>
+  <view class="side-tab {{side === 'local' ? 'active' : ''}}" bindtap="setSide" data-side="local">对方说 · 粤语</view>
+ </view>
+ <view class="conversation-card">
+  <view class="section-heading">
+   <text>{{side === 'visitor' ? '我想表达' : '对方在说'}}</text>
+   <text class="direction">{{side === 'visitor' ? '普通话 → 粤语' : '粤语 → 普通话'}}</text>
+  </view>
+  <textarea class="input" value="{{side === 'visitor' ? visitorText : localText}}" placeholder="{{side === 'visitor' ? '输入想向受访者表达的话，或点击下方语音说话…' : '输入听到的粤语内容，或点击下方语音识别…'}}" maxlength="500" bindinput="onInput"/>
+  <view class="input-footer">
+   <text>也可先整理想问的问题</text>
+   <text>{{side === 'visitor' ? visitorText.length : localText.length}} / 500</text>
+  </view>
+  <view wx:if="{{error}}" class="dialect-error">{{error}}</view>
+  <view class="divider"></view>
+  <view class="section-heading">
+   <text>{{side === 'visitor' ? '翻译给对方看（粤语）' : '翻译给我看（普通话）'}}</text>
+   <button wx:if="{{translated && speechAvailable}}" size="mini" class="speak-btn {{speaking ? 'speaking' : ''}}" bindtap="speakTranslated">{{speaking ? '停止播报' : (side === 'visitor' ? '粤语播报' : '普通话播报')}}</button>
+  </view>
+  <view wx:if="{{translated}}" class="translation-box">
+   <text class="translation-text" selectable>{{translated}}</text>
+   <view wx:if="{{note}}" class="translation-tip">{{note}}</view>
+  </view>
+  <view wx:else class="translation-empty">
+   <text class="ic ic-headphone"></text>
+   <view>{{translating ? '正在翻译…' : '译文将在这里显示'}}</view>
+   <text class="translation-note">{{translateAvailable ? '点击下方翻译，支持普通话与粤语互译' : '翻译服务暂未配置'}}</text>
+  </view>
+  <button class="translate-button" bindtap="runTranslate" disabled="{{!translateAvailable || translating || recognizing}}">{{translating ? '正在翻译…' : (translateAvailable ? (side === 'visitor' ? '翻译成粤语' : '翻译成普通话') : '翻译服务暂未配置')}}</button>
+ </view>
+ <view class="voice-card {{recording ? 'voice-recording' : ''}}" bindtap="toggleRecord">
+  <view class="voice-icon"><text class="ic ic-headphone"></text></view>
+  <view class="voice-copy">
+   <view class="voice-title">{{recording ? '正在录音（点击结束并翻译）' : (recognizing ? '正在识别语音…' : (side === 'visitor' ? '点击说普通话' : '点击听对方说粤语'))}}</view>
+   <view class="voice-description"><readable-text value="{{speechAvailable ? '识别后自动填入上方并翻译，最长 30 秒，音频不保存' : '语音识别与播报服务暂未配置'}}"/></view>
+  </view>
+  <text class="voice-state">{{recording ? '录音中' : (recognizing ? '识别中' : (speechAvailable ? '点击开始' : '暂未配置'))}}</text>
+ </view>
+ <view class="status-note"><readable-text value="当前支持普通话与粤语互译、现场语音识别及语音播报。页面内文字与录音退出后不保存。"/></view>
+</view>

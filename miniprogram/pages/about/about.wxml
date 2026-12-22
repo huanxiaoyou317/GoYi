@@ -1,0 +1,25 @@
+<view class="page safe-bottom">
+  <!-- 品牌 -->
+  <view class="card brand">
+    <image class="brand-ip" src="/assets/img/IP.jpg" mode="aspectFit"/>
+    <view class="brand-name">Go 邑</view>
+    <view class="sub"><readable-text value="跟着镜头游五邑 · 粤语讲解 · AI 行程规划"/></view>
+  </view>
+
+  <!-- 折叠面板 -->
+  <view class="card acc" wx:for="{{sections}}" wx:key="key">
+    <view class="row" bindtap="toggle" data-i="{{index}}">
+      <view class="stamp-box-sm" style="margin-right:18rpx"><text class="ic {{item.ic}}"></text></view>
+      <text class="h2 grow">{{item.title}}</text>
+      <text class="acc-arrow">{{item.open ? '⌃' : '⌄'}}</text>
+    </view>
+    <view wx:if="{{item.open}}">
+      <view class="s-item" wx:for="{{item.items}}" wx:for-item="it" wx:key="t">
+        <view class="s-t">{{it.t}}</view>
+        <view class="s-d">{{it.d}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="foot sub">Go 邑 · {{version}}</view>
+</view>

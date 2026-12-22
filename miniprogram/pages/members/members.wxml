@@ -1,0 +1,27 @@
+<view class="page safe-bottom">
+  <view wx:if="{{slowLoading && !trip}}" class="card sub">加载中…</view>
+  <view wx:elif="{{error}}" class="card">{{error}}<button bindtap="load">重试</button></view>
+  <block wx:elif="{{trip}}">
+    <view class="card"><view class="h2">{{trip.name}}</view><view>加入后可查看：{{sharingText}}</view><view class="sub"><readable-text value="查看成员不能编辑行程"/></view><view wx:if="{{busy && busyAction !== 'trip.updateSharing'}}" class="sub"><readable-text value="正在提交更改…"/></view></view>
+    <view wx:if="{{trip.role === 'owner'}}" class="card">
+      <view class="row" style="margin-bottom:12rpx"><view class="h2 grow">共享范围</view><text wx:if="{{busy && busyAction === 'trip.updateSharing'}}" class="sub">正在更新…</text></view>
+      <view class="row" style="padding:12rpx 0" wx:for="{{switches}}" wx:key="key"><text class="grow">{{item.label}}</text><switch color="#3B9FE8" checked="{{item.on}}" disabled="{{busy || refreshing || uncertain}}" data-key="{{item.key}}" bindchange="changeSharing" /></view>
+      <view class="sub" style="margin:12rpx 0 20rpx"><readable-text value="关闭共享后，此前已发出的相册短期链接最多 5 分钟后失效。"/></view>
+      <button type="primary" bindtap="createInvite" disabled="{{busy || refreshing || uncertain}}">＋ 生成一次性邀请</button>
+      <view wx:if="{{invite}}" style="margin-top:18rpx"><view class="sub" style="margin-bottom:12rpx">有效至 {{invite.expires}}，限一人使用</view><button type="primary" open-type="share" disabled="{{busy || refreshing || uncertain}}">转发邀请给微信好友</button></view>
+    </view>
+    <view class="card">
+      <view class="h2">成员</view>
+      <view class="member" wx:for="{{members}}" wx:key="userId">
+        <view class="grow"><view style="font-weight:600">{{item.displayName}} · <text class="sub">{{item.role === 'owner' ? '创建者' : '只读成员'}}</text></view><view class="sub">加入时间：{{item.joined}}</view></view>
+        <button wx:if="{{trip.role === 'owner' && item.role !== 'owner'}}" size="mini" type="warn" data-id="{{item.userId}}" bindtap="removeMember" disabled="{{busy || refreshing || uncertain}}">移除</button>
+      </view>
+      <button wx:if="{{trip.role === 'viewer'}}" type="warn" style="margin-top:16rpx" bindtap="leave" disabled="{{busy || refreshing || uncertain}}">退出行程</button>
+    </view>
+    <view wx:if="{{trip.role === 'owner'}}" class="card"><view class="h2">未使用的邀请</view>
+      <view class="member" wx:for="{{invites}}" wx:key="id"><view class="grow sub">有效至 {{item.expires}}</view><button size="mini" type="warn" data-id="{{item.id}}" bindtap="revoke" disabled="{{busy || refreshing || uncertain}}">撤销</button></view>
+      <view wx:if="{{!invites.length}}" class="sub" style="margin-top:12rpx"><readable-text value="暂无有效邀请"/></view>
+    </view>
+  </block>
+  <view wx:if="{{operationError}}" class="card err-card">{{operationError}}<button wx:if="{{uncertain}}" size="mini" bindtap="retry" disabled="{{busy}}" style="margin-top:12rpx">重试未确认操作</button></view>
+</view>

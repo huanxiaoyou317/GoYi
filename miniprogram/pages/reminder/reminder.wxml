@@ -1,0 +1,24 @@
+<view class="page safe-bottom">
+  <view class="card tip-card"><view class="h2" style="margin-bottom:8rpx"><text class="ic ic-clock ic-gap"></text>行程备忘 · 北京时间</view><view class="sub"><readable-text value="用于记录出行待办并关联行程；微信消息推送暂未开通，仅在小程序内展示。"/></view></view>
+  <view wx:if="{{slowLoading && !loaded}}" class="card sub">加载中…</view>
+  <view wx:elif="{{error}}" class="card err-card">{{error}}<button size="mini" bindtap="load">重试</button></view>
+  <view wx:if="{{operationError}}" class="card err-card">{{operationError}}<button wx:if="{{uncertain}}" size="mini" bindtap="run" disabled="{{busy}}">重试未确认操作</button></view>
+  <view class="card" wx:if="{{editing && (loaded || !loading) && !error}}">
+    <view class="h2">新建备忘</view>
+    <picker range="{{planNames}}" bindchange="setPlan" disabled="{{busy || uncertain}}"><view class="f-row"><text class="f-label">关联本人行程</text><text>{{form.plan}}</text></view></picker>
+    <picker mode="date" value="{{form.date}}" data-field="date" bindchange="field" disabled="{{busy || uncertain}}"><view class="f-row"><text class="f-label">日期</text><text>{{form.date}}</text></view></picker>
+    <picker mode="time" value="{{form.time}}" data-field="time" bindchange="field" disabled="{{busy || uncertain}}"><view class="f-row"><text class="f-label">北京时间</text><text>{{form.time}}</text></view></picker>
+    <view class="f-col"><input class="f-input" maxlength="30" placeholder="例如：收拾行李（最多 30 字）" value="{{form.note}}" data-field="note" bindinput="field" disabled="{{busy || uncertain}}" /></view>
+    <view class="row" style="gap:16rpx"><button class="grow" type="primary" bindtap="saveForm" loading="{{busy}}" disabled="{{busy}}">保存备忘</button><button class="grow btn-ghost" bindtap="cancel" disabled="{{busy || uncertain}}">取消</button></view>
+  </view>
+  <view class="card" wx:if="{{(loaded || !loading) && !error}}">
+    <view class="row" style="margin-bottom:10rpx"><text class="h2 grow">备忘事项</text><button size="mini" class="btn-primary" style="margin:0" bindtap="startAdd" disabled="{{busy || refreshing || uncertain || editing}}">＋ 新建</button></view>
+    <view class="sub" style="margin-bottom:16rpx"><readable-text value="最多 20 条未到期备忘，到期后保留展示 7 天。"/></view>
+    <view wx:if="{{!reminders.length}}" class="empty">暂无备忘</view>
+    <view class="r-item" wx:for="{{reminders}}" wx:key="id">
+      <view class="grow"><view style="font-weight:600">{{item.note}}</view><view class="sub" style="margin-top:4rpx"><readable-text value="{{item.time}} · {{item.statusLabel}}"/></view><button wx:if="{{item.tripId}}" size="mini" style="margin:10rpx 0 0" data-id="{{item.tripId}}" bindtap="openTrip">{{item.plan}}</button></view>
+      <switch color="#3B9FE8" checked="{{item.enabled && item.status !== 'expired'}}" disabled="{{busy || refreshing || uncertain || editing || item.status === 'expired'}}" bindchange="toggleOn" data-id="{{item.id}}" />
+      <button size="mini" type="warn" style="margin:0 0 0 12rpx;flex-shrink:0" data-id="{{item.id}}" bindtap="delReminder" disabled="{{busy || refreshing || uncertain || editing}}">删除</button>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,6 @@
+{
+  "triggers": [{"name":"cleanupExpired","type":"timer","config":"0 */5 * * * * *"}],
+  "permissions": {
+    "openapi": ["wxacode.getUnlimited"]
+  }
+}

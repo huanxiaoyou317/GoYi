@@ -1,0 +1,23 @@
+<view class="page">
+  <view class="intro"><text class="eyebrow">GO 邑 · 旅行偏好</text><view class="intro-title">一步步，找到你的旅行方式</view><view class="intro-sub"><readable-text value="先聊喜好，再定出发条件；未决定的都可以跳过。"/></view></view>
+  <view class="progress-head"><text>第 {{step + 1}} / 6 步 · {{steps[step]}}</text><text class="skip" bindtap="skip">暂时跳过</text></view>
+  <view class="progress-track"><view class="progress-fill" style="width:{{(step + 1) / 6 * 100}}%"></view></view>
+  <view class="guide"><image class="guide-ip" src="/assets/img/IP.jpg" mode="aspectFit"/><view class="guide-text">{{guide[step]}}</view></view>
+  <view class="question-card">
+    <view class="question-title">{{step === 0 ? '这次想和谁一起出发？' : step === 1 ? '旅行中，你更喜欢什么？' : step === 2 ? '你期待哪些小惊喜？' : step === 3 ? '哪些情况希望尽量避开？' : step === 4 ? '还有什么需要留意？' : '这次旅行，决定了多少？'}}</view>
+    <view class="question-hint"><readable-text value="{{step === 0 ? '单选 · 不预设同行伙伴' : step === 5 ? '可选填 · 支持半天至 3 天的江门旅行' : '多选 · 点击选中，再点取消'}}"/></view>
+    <view wx:if="{{step === 0}}" class="option-grid"><view wx:for="{{q1.options}}" wx:key="*this" class="option {{answers.who.idx === index ? 'selected' : ''}}" bindtap="pickWho" data-i="{{index}}"><text>{{item}}</text><text class="check">{{answers.who.idx === index ? '✓' : '＋'}}</text></view></view>
+    <view wx:if="{{step === 1}}" class="option-grid"><view wx:for="{{q2}}" wx:key="label" class="option {{item.v > 0 ? 'selected' : ''}}" bindtap="tapExpect" data-i="{{index}}"><text>{{item.label}}</text><text class="check">{{item.v > 0 ? '✓' : '＋'}}</text></view></view>
+    <view wx:if="{{step === 2}}" class="option-grid"><view wx:for="{{q3.options}}" wx:key="label" class="option {{item.on ? 'selected' : ''}}" bindtap="toggleBubble" data-i="{{index}}"><text>{{item.label}}</text><text class="check">{{item.on ? '✓' : '＋'}}</text></view></view>
+    <view wx:if="{{step === 3}}" class="option-grid"><view wx:for="{{q4}}" wx:key="label" class="option {{item.on ? 'selected' : ''}}" bindtap="toggleStrike" data-v="{{item.label}}"><text>{{item.label}}</text><text class="check">{{item.on ? '✓' : '＋'}}</text></view></view>
+    <view wx:if="{{step === 4}}" class="option-grid"><view wx:for="{{q5}}" wx:key="label" class="option {{item.on ? 'selected' : ''}}" bindtap="toggleCare" data-i="{{index}}"><text>{{item.label}}</text><text class="check">{{item.on ? '✓' : '＋'}}</text></view></view>
+    <block wx:if="{{step === 5}}">
+      <view class="field-title">想去的区域</view><view class="chips"><view wx:for="{{regions}}" wx:key="*this" class="chip {{trip.region === item ? 'selected' : ''}}" bindtap="pickTrip" data-key="region" data-value="{{item}}">{{item}}</view></view>
+      <view class="field-title">打算玩多久</view><view class="chips"><view wx:for="{{spans}}" wx:key="v" class="chip {{trip.span == item.v ? 'selected' : ''}}" bindtap="pickTrip" data-key="span" data-value="{{item.v}}">{{item.t}}</view></view>
+      <view class="field-title">准备哪天出发</view><view class="chips"><picker mode="date" value="{{trip.startDate}}" bindchange="pickDate"><view class="chip {{trip.startDate ? 'selected' : ''}}">{{trip.startDate || '选择日期'}}</view></picker><view class="chip {{trip.datePending ? 'selected' : ''}}" bindtap="datePending">日期待定</view></view>
+      <view class="field-title">主要交通方式</view><view class="chips"><view wx:for="{{transports}}" wx:key="v" class="chip {{trip.transport === item.v ? 'selected' : ''}}" bindtap="pickTrip" data-key="transport" data-value="{{item.v}}">{{item.t}}</view></view>
+    </block>
+  </view>
+  <view class="flow-note"><readable-text value="偏好摘要 → 小Goo补问 → 确认条件 → 生成草稿"/></view>
+  <view class="footer"><button wx:if="{{step > 0}}" class="previous" bindtap="prev">上一步</button><button class="next" bindtap="next">{{step === 5 ? '查看需求摘要' : '下一步'}}</button></view>
+</view>

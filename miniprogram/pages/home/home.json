@@ -1,0 +1,6 @@
+{
+  "usingComponents": {},
+  "navigationBarTitleText": "Go 邑 · 行程总览",
+  "enablePullDownRefresh": true,
+  "backgroundTextStyle": "dark"
+}

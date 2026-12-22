@@ -1,0 +1,74 @@
+{
+  "pages": [
+    "pages/ai/ai",
+    "pages/agent-view/agent-view",
+    "pages/explore/explore",
+    "pages/trips/trips",
+    "pages/profile/profile",
+    "pages/home/home",
+    "pages/quiz/quiz",
+    "pages/result/result",
+    "pages/create/create",
+    "pages/trip/trip",
+    "pages/cloud-trip/cloud-trip",
+    "pages/members/members",
+    "pages/reminder/reminder",
+    "pages/blindbox/blindbox",
+    "pages/day-blindbox/day-blindbox",
+    "pages/pro/pro",
+    "pages/about/about",
+    "pages/entries/entries",
+    "pages/photos/photos",
+    "pages/invite/invite",
+    "pages/dialect/dialect",
+    "pages/trip-tools/trip-tools"
+  ],
+  "subPackages": [
+    {"root":"pages/photo-guide","pages":["index"]},
+    {
+      "root": "pages/spot",
+      "name": "narration",
+      "pages": ["spot"]
+    },
+    {
+      "root": "playback",
+      "pages": ["index"]
+    }
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#F5F7FA",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Go 邑",
+    "backgroundColor": "#F5F7FA",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#999999",
+    "selectedColor": "#3B9FE8",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/ai/ai",
+        "text": "旅行助手"
+      },
+      {
+        "pagePath": "pages/explore/explore",
+        "text": "景点导览"
+      },
+      {
+        "pagePath": "pages/trips/trips",
+        "text": "我的行程"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "usingComponents": {
+    "readable-text": "/components/readable-text/index"
+  }
+}

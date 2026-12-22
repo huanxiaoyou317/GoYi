@@ -1,0 +1,23 @@
+<view class="page">
+ <view class="page-heading"><view><view class="eyebrow">GO 邑 · 旅行记录</view><view class="page-title">把走过的路，留在这里</view></view><button class="create" bindtap="goCreate">＋ 新行程</button></view>
+ <view wx:if="{{slowLoading && !refreshing}}" class="state-card">正在读取行程记录…</view>
+ <view wx:if="{{error}}" class="state-card error">{{error}}<button size="mini" bindtap="refresh">重试</button></view>
+ <view class="footprint-card">
+  <view class="section-title">我的行程足迹<text>一路走，一路记</text></view>
+  <view class="stats"><view class="stat"><text class="stat-value">{{stats.started}}</text><text class="stat-label">已到出发日</text></view><view class="stat"><text class="stat-value">{{stats.regions}}</text><text class="stat-label">路线涉及区域</text></view><view class="stat"><text class="stat-value">{{stats.days}}</text><text class="stat-label">已到日期天数</text></view></view>
+  <view class="map-wrap"><map id="footprint-map" class="footprint-map" latitude="{{mapCenter.latitude}}" longitude="{{mapCenter.longitude}}" scale="10" markers="{{mapMarkers}}" polyline="{{mapLines}}" include-points="{{mapPoints}}" enable-scroll enable-zoom /><view wx:if="{{!mapMarkers.length}}" class="map-empty">{{loading ? '正在整理行程轨迹…' : '暂无可显示的历史行程轨迹'}}</view></view>
+  <view class="footprint-note"><readable-text value="按已到日期的行程地点顺序连线，颜色区分行程；非 GPS 实测轨迹或道路导航。"/></view>
+  <view wx:if="{{mapMissing}}" class="map-hint">{{mapMissing}} 个地点缺少可用坐标，可在行程详情中确认地图地点。</view>
+  <view wx:if="{{mapLimited}}" class="map-hint">地图展示前 200 个点位，其余记录可在下方时间轴查看。</view>
+ </view>
+ <view class="timeline-heading"><view class="section-title">行程时间轴</view><text class="record-count">共 {{stats.total}} 段行程</text></view>
+ <view wx:if="{{!records.length && !loading && !error}}" class="empty-card"><view class="empty-title">每一段旅程，都值得记录</view><view class="empty-note">创建第一段行程，让时间轴慢慢丰富起来。</view><button bindtap="goCreate">记录一段新旅程</button></view>
+ <view class="timeline">
+  <block wx:for="{{records}}" wx:key="id">
+   <view wx:if="{{item.showYear}}" class="year">{{item.year || '日期待补充'}}</view>
+   <view class="timeline-row"><view class="date-column">{{item.dateLabel}}</view><view class="rail"><view class="timeline-dot dot-{{item.state}}"></view></view><view class="record-card" bindtap="openTrip" data-id="{{item.id}}"><view class="record-top"><text class="record-name">{{item.name}}</text><text class="record-status status-{{item.state}}">{{item.status}}</text></view><view class="record-meta">{{item.city}} · {{item.daysCount}} 天</view><view class="record-route"><readable-text value="{{item.route}}"/></view><view class="record-footer"><text>{{item.startDate ? item.startDate + (item.endDate !== item.startDate ? ' 至 ' + item.endDate : '') : '出发日期待补充'}}</text><text class="record-arrow">查看 ›</text></view></view></view>
+  </block>
+ </view>
+ <view wx:if="{{legacy.length}}" class="import-entry" bindtap="goImport">导入本机旧行程 {{importOpen ? '⌃' : '⌄'}}</view>
+ <view wx:if="{{importOpen}}" class="import-panel"><view class="section-title">选择要导入的旧行程</view><view class="empty-note">导入路线、预算、备注、账单和清单；本机原记录保留，中断后可继续导入。</view><checkbox-group bindchange="selectImport"><view class="import-row" wx:for="{{legacy}}" wx:key="key"><label><checkbox value="{{item.key}}" checked="{{item.selected}}" disabled="{{item.done || importing}}"/>{{item.name}} {{item.done ? '已导入' : item.pending ? '待续传' : ''}}</label><picker mode="date" value="{{item.startDate}}" bindchange="importDate" data-key="{{item.key}}" disabled="{{item.pending || importing}}"><view class="record-meta">出发日期：{{item.startDate}}</view></picker></view></checkbox-group><view wx:if="{{importError}}" class="error">{{importError}}</view><button bindtap="importSelected" disabled="{{importing}}" loading="{{importing}}">确认导入</button></view>
+</view>

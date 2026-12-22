@@ -1,0 +1,53 @@
+<view class="page">
+  <view class="head">
+    <view class="h-title">旅行盲盒</view>
+    <view class="h-sub"><readable-text value="开一个未知的目的地，让小Goo帮你安排"/></view>
+  </view>
+
+  <!-- 盒型 -->
+  <view class="card"><view class="h2">想把一整天交给盲盒？</view><view>先选条件，再确认抽取一天路线。</view><button bindtap="dayBox" disabled="{{rolling}}">开启一天行程盲盒</button></view>
+  <view class="types">
+    <view class="tchip {{type === 'jm' ? 'on' : ''}}" bindtap="setType" data-t="jm"><text class="ic ic-xs ic-film ic-gap"></text>江门取景地</view>
+    <view class="tchip {{type === 'far' ? 'on' : ''}}" bindtap="setType" data-t="far"><text class="ic ic-xs ic-compass ic-gap"></text>远方小城</view>
+  </view>
+
+  <!-- 盒子 -->
+  <view class="box {{rolling ? 'rolling' : ''}}">
+    <view class="box-head">
+      <view wx:if="{{stage === 'open'}}" class="box-brand">{{type === 'jm' ? 'Go 邑盲盒' : '远方盲盒'}}</view>
+      <view wx:else class="box-brand">Go 邑盲盒</view>
+      <view class="box-dog"><image class="box-ip" src="/assets/img/IP.jpg" mode="aspectFit"/></view>
+    </view>
+    <block wx:if="{{stage === 'closed'}}">
+      <view class="box-q">?</view>
+      <view class="box-tag"><readable-text value="选好盒型，点下方按钮开启"/></view>
+    </block>
+    <block wx:else>
+      <view class="box-city">{{result.name}}</view>
+      <view class="box-tag"><readable-text value="{{result.tag}}"/></view>
+      <view wx:if="{{result.id}}" class="stamp-art stamp-art-lg art-{{result.id}}" style="margin-top:24rpx"></view>
+      <view wx:else class="stamp-box" style="margin-top:24rpx;width:96rpx;height:96rpx;border-radius:24rpx"><text class="ic ic-lg ic-compass"></text></view>
+      <view wx:if="{{result.summary}}" class="box-sum">{{result.summary}}</view>
+    </block>
+  </view>
+
+  <!-- 主按钮 -->
+  <view class="change {{rolling ? 'rolling' : ''}}" bindtap="open">{{rolling ? '···' : stage === 'closed' ? '开启盲盒' : '再开一个'}}</view>
+
+  <!-- 结果行动 -->
+  <view class="acts" wx:if="{{stage === 'open' && !rolling}}">
+    <view wx:if="{{type === 'jm'}}" class="btn btn-lightblue half" bindtap="aiArrange"><text class="ic ic-xs ic-sparkle ic-gap"></text>让助手安排行程</view>
+    <view wx:else class="btn btn-lightblue" bindtap="customPlan">手动创建行程</view>
+    <view class="btn btn-white half" wx:if="{{type === 'jm'}}" bindtap="goListen"><text class="ic ic-xs ic-headphone ic-gap"></text>去听粤语讲解</view>
+  </view>
+
+  <!-- 最近开出 -->
+  <view class="history" wx:if="{{history.length}}">
+    <view class="his-title">最近开出</view>
+    <view class="his-row">
+      <view class="his-chip" wx:for="{{history}}" wx:key="name" bindtap="tapHistory" data-n="{{item.name}}"><text class="ic ic-xs {{item.kind === 'jm' ? 'ic-pin' : 'ic-compass'}} ic-gap"></text>{{item.name}}</view>
+    </view>
+  </view>
+
+  <view class="foot-link" bindtap="customPlan">想自己排？去创建行程 ›</view>
+</view>

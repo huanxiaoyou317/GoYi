@@ -1,0 +1,74 @@
+.page { padding-top: 10rpx; }
+
+.me { position: relative; text-align: center; padding: 30rpx 0 40rpx; }
+.mail { position: absolute; right: 40rpx; top: 30rpx; font-size: 40rpx; }
+.badge {
+  position: absolute;
+  top: -6rpx; right: -14rpx;
+  background: #F0604A;
+  color:#778292;
+  border-radius: 999rpx;
+  font-size:26rpx;
+  padding: 0 10rpx;
+ line-height:1.6; letter-spacing:0.4rpx;}
+.av-frame {
+  width: 152rpx; height: 152rpx;
+  margin: 0 auto;
+  padding: 8rpx;
+  border-radius: 40rpx;
+  background: #F4EFE6;
+  border: 3rpx solid #D8C7A8;
+  box-shadow: 0 10rpx 24rpx rgba(27, 80, 122, 0.14);
+}
+.me-av {
+  width: 100%; height: 100%;
+  border-radius: 30rpx;
+  display: block;
+}
+.me-name { font-size: 34rpx; font-weight: 700; margin-top: 20rpx; }
+
+.stats { display: flex; }
+.stat { flex: 1; text-align: center; }
+.s-ico { font-size: 34rpx; }
+.s-num { font-size: 34rpx; font-weight: 800; margin: 8rpx 0 4rpx; }
+
+.pro-banner {
+  margin: 0 24rpx 24rpx;
+  background: linear-gradient(120deg, #3EA0F0, #2B7FD9);
+  border-radius: 28rpx;
+  padding: 32rpx;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  box-shadow: 0 12rpx 26rpx rgba(46, 127, 217, 0.35);
+}
+.pb-title { font-size: 32rpx; font-weight: 800; margin-bottom: 8rpx; }
+.pb-sub { font-size:26rpx; opacity: 0.9;  line-height:1.6; letter-spacing:0.4rpx;}
+.pb-btn {
+  background: #FFE14D;
+  color: #7A5C00;
+  font-size:26rpx;
+  font-weight: 700;
+  border-radius: 999rpx;
+  padding: 12rpx 28rpx;
+ line-height:1.6; letter-spacing:0.4rpx;}
+
+.guide {
+  margin: 0 24rpx 24rpx;
+  background: #fff;
+  border: 3rpx solid #1A1A1A;
+  border-radius: 18rpx;
+  padding: 20rpx 26rpx;
+  font-size:26rpx;
+  display: flex;
+  align-items: center;
+  box-shadow: 6rpx 6rpx 0 rgba(26, 26, 26, 0.12);
+ line-height:1.6; letter-spacing:0.4rpx;}
+
+.menu { padding: 8rpx 28rpx; }
+.m-item { display: flex; align-items: center; padding: 28rpx 0; border-bottom: 2rpx solid #F7F8FA; }
+.m-item:last-child { border-bottom: none; }
+.mi-ico { font-size: 38rpx; margin-right: 24rpx; }
+.mi-name { font-size: 30rpx; }
+.mi-arrow { color: #C9D2DA; font-size: 34rpx; }
+.foot { text-align: center; padding: 30rpx 0; }

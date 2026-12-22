@@ -1,0 +1,23 @@
+<view class="bar" wx:if="{{!keyboardOpen}}">
+  <view class="items">
+    <view class="item {{active === 0 ? 'on' : ''}}" bindtap="tap" data-i="0">
+      <view class="tab-ic tab-ai"></view>
+      <text class="txt">旅行助手</text>
+    </view>
+    <view class="item {{active === 1 ? 'on' : ''}}" bindtap="tap" data-i="1">
+      <view class="tab-ic tab-explore"></view>
+      <text class="txt">景点导览</text>
+    </view>
+    <view class="plus-wrap" bindtap="tap" data-i="-1">
+      <view class="plus"><view class="plus-ic"></view></view>
+    </view>
+    <view class="item {{active === 2 ? 'on' : ''}}" bindtap="tap" data-i="2">
+      <view class="tab-ic tab-trips"></view>
+      <text class="txt">我的行程</text>
+    </view>
+    <view class="item {{active === 3 ? 'on' : ''}}" bindtap="tap" data-i="3">
+      <view class="tab-ic tab-me"></view>
+      <text class="txt">我的</text>
+    </view>
+  </view>
+</view>

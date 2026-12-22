@@ -1,0 +1,27 @@
+<view class="page safe-bottom">
+  <view class="seg-tabs">
+    <view class="seg-tab {{scope === 'owned' ? 'on' : ''}}" data-scope="owned" bindtap="scope">我的创建</view>
+    <view class="seg-tab {{scope === 'shared' ? 'on' : ''}}" data-scope="shared" bindtap="scope">受邀查看</view>
+  </view>
+  <view class="row sec-head"><view class="sec-title grow">{{scope === 'owned' ? '我的行程' : '受邀行程'}}</view><button wx:if="{{scope === 'owned'}}" size="mini" bindtap="create">＋ 新建</button></view>
+  <view wx:if="{{offline}}" class="card sub"><readable-text value="当前显示本人离线缓存，可能不是最新。离线时无法编辑。"/></view>
+  <view wx:if="{{error}}" class="card err-card"><view>{{error}}</view><button size="mini" bindtap="load">重新连接</button></view>
+  <view wx:if="{{(loaded || !loading) && !error && !items.length}}" class="empty card"><view class="ic ic-xl ic-map-empty" style="margin:0 auto"></view><view class="e-title">{{scope === 'owned' ? '还没有行程' : '还没有受邀行程'}}</view><view class="sub" style="margin:12rpx 0 28rpx"><readable-text value="{{scope === 'owned' ? '让旅行助手按偏好定制，或手动创建你的五邑路线' : '打开同伴分享的邀请链接，确认加入后可在这里查看'}}"/></view><view wx:if="{{scope === 'owned'}}" class="empty-acts"><button size="mini" class="btn-primary" bindtap="assistant"><text class="ic ic-xs ic-sparkle-w ic-gap"></text>去助手规划</button><button size="mini" bindtap="create">手动创建</button></view></view>
+  <view class="card trip-card" wx:for="{{items}}" wx:key="id" bindtap="open" data-id="{{item.id}}">
+    <view class="day-stamp {{item.daysCount > 1 ? 'day-stamp-warm' : ''}}">
+      <text class="ds-num">{{item.daysCount || item.days.length || 1}}</text>
+      <text class="ds-unit">{{item.daysUnit || 'DAY'}}</text>
+    </view>
+    <view class="grow">
+      <view class="row" style="gap:12rpx">
+        <text class="i-title grow">{{item.name}}</text>
+        <text wx:if="{{item.statusText}}" class="st-pill {{item.statusClass}}">{{item.statusText}}</text>
+      </view>
+      <view class="sub" style="margin-top:6rpx"><readable-text value="{{item.city}} · {{item.startDate}} 出发{{item.stopCount ? ' · 共 ' + item.stopCount + ' 站' : ''}}"/></view>
+      <view wx:if="{{item.routePreview}}" class="route-preview">{{item.routePreview}}</view>
+    </view>
+  </view>
+  <view wx:if="{{slowLoading && !loaded && !items.length}}" class="card sub">加载中…</view>
+  <view wx:if="{{loading && items.length && !refreshing}}" class="card sub"><readable-text value="加载更多…"/></view>
+  <button wx:if="{{nextCursor && !loading}}" data-more="true" bindtap="load">加载更多</button>
+</view>

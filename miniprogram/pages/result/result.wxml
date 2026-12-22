@@ -1,0 +1,25 @@
+<view class="page">
+  <view class="back" bindtap="back">＜</view>
+
+  <view class="head">
+    <text class="h-label">你的旅行需求摘要</text>
+  </view>
+
+  <view class="result-card">
+    <view class="r-title">{{title}}</view>
+    <view class="r-lines">
+      <view wx:for="{{lines}}" wx:key="index" class="r-line">
+        <view wx:for="{{item}}" wx:for-item="part" wx:key="t" class="r-part {{part.e ? 'chip-in' : ''}}">
+          <text wx:if="{{part.e}}" class="r-emoji">{{part.e}}</text>
+          <text>{{part.t}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="r-dog"><image class="r-ip" src="/assets/img/IP.jpg" mode="aspectFit"/></view>
+  </view>
+
+  <view class="summary-card"><view class="summary-title">这次出发的条件</view><view class="summary-row" wx:for="{{tripRows}}" wx:key="label"><text class="summary-label">{{item.label}}</text><text>{{item.value}}</text></view></view>
+  <view class="handoff-tip">{{missingCount ? '还有 ' + missingCount + ' 项出游条件待补充，小Goo会引导你逐步明确。' : '出游条件已整理好，小Goo将展示需求摘要，等你确认后再生成草稿。'}}点击后只预填需求，你发送后才会开始。</view>
+  <view class="go" bindtap="go">带着偏好，和小Goo聊聊</view>
+  <view class="re" bindtap="redo">修改偏好</view>
+</view>

@@ -1,0 +1,21 @@
+<view class="page safe-bottom">
+  <view wx:if="{{slowLoading && !trip}}" class="card sub">加载中…</view>
+  <view wx:if="{{error}}" class="card err-card">{{error}}<button size="mini" bindtap="load">重新连接</button></view>
+  <block wx:if="{{trip}}">
+    <view class="card"><view class="h2">{{trip.name}} · 相册</view><view class="sub" style="margin-top:6rpx">{{items.length}} / 20 张 · {{trip.role === 'owner' ? (trip.sharing.photos ? '已向有效成员共享' : '仅本人可见') : '受邀查看'}} · 不保存离线相册</view>
+      <view wx:if="{{busy}}" class="sub" style="margin-top:8rpx"><readable-text value="正在处理照片…"/></view>
+      <view class="row" style="gap:16rpx;margin-top:16rpx;flex-wrap:wrap"><button wx:if="{{trip.role === 'owner'}}" class="grow" type="primary" bindtap="choose" disabled="{{busy || refreshing || choosing}}">＋ 上传照片（最多 9 张）</button><button size="mini" class="btn-ghost" bindtap="load" disabled="{{loading || busy}}">刷新</button></view>
+      <view class="sub" style="margin-top:14rpx"><readable-text value="支持 JPEG、PNG、WebP 静态图片，压缩后每张不超过 5MB。离开页面会取消未完成的上传。"/></view>
+    </view>
+    <view wx:if="{{!items.length}}" class="card sub"><readable-text value="相册还没有照片"/></view>
+    <view class="grid">
+      <view class="photo" wx:for="{{items}}" wx:key="id"><image wx:if="{{item.url}}" src="{{item.url}}" mode="aspectFill" bindtap="preview" binderror="imageError" data-id="{{item.id}}"/><view wx:else class="error">{{item.error}}</view><button wx:if="{{trip.role === 'owner'}}" size="mini" type="warn" bindtap="remove" data-id="{{item.id}}" disabled="{{busy || refreshing}}">删除</button></view>
+    </view>
+  </block>
+  <view wx:if="{{cleanupPending}}" class="card sub"><readable-text value="相册已停止提供被删除照片。文件清理尚未完成，恢复网络后刷新相册可继续。"/></view>
+  <view wx:if="{{operationError}}" class="card err-card">{{operationError}}</view>
+  <block wx:if="{{trip && trip.role === 'owner'}}"><view class="card" wx:for="{{uploads}}" wx:key="key">
+    <view class="row"><image class="pending-preview" src="{{item.path}}" mode="aspectFill"/><view class="grow"><view>{{item.status}}</view><progress percent="{{item.progress}}" show-info stroke-width="4"/><view class="error">{{item.error}}</view></view></view>
+    <view wx:if="{{item.status !== '已保存'}}" class="row" style="gap:12rpx;margin-top:14rpx"><button size="mini" bindtap="retry" data-key="{{item.key}}" disabled="{{busy}}">重试此照片</button><button size="mini" type="warn" bindtap="removePending" data-key="{{item.key}}" disabled="{{busy}}">移除</button></view>
+  </view></block>
+</view>

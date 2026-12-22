@@ -1,0 +1,16 @@
+.page { padding-top: 20rpx; }
+
+.brand { text-align: center; padding: 44rpx 32rpx 40rpx; }
+.brand-ip { width: 140rpx; height: 140rpx; border-radius: 28rpx; }
+.brand-name { font-size: 40rpx; font-weight: 800; margin-top: 16rpx; }
+
+.acc { padding: 26rpx 32rpx; }
+.acc-emoji { font-size: 34rpx; margin-right: 16rpx; }
+.acc-arrow { color: #2E9BE6; font-size: 28rpx; }
+
+.s-item { margin-top: 26rpx; }
+.s-item:first-child { margin-top: 22rpx; }
+.s-t { font-size: 28rpx; font-weight: 700; margin-bottom: 6rpx; }
+.s-d { color: #555; font-size:26rpx; line-height: 1.75;  letter-spacing:0.4rpx;}
+
+.foot { text-align: center; padding: 30rpx 0; }

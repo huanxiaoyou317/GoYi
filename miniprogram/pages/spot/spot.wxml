@@ -1,0 +1,172 @@
+<view class="page" wx:if="{{spot}}">
+  <!-- 首屏 -->
+  <view class="hero" style="background: {{heroBg}}">
+    <view class="stamp-art stamp-art-lg art-{{spot.art || spot.id}}"></view>
+    <view class="hero-name">{{spot.name}}</view>
+    <view class="hero-sum">{{spot.summary}}</view>
+    <view class="row hero-chips">
+      <text class="chip-d">{{spot.district}}</text>
+      <text wx:if="{{!demo}}" class="chip-a">{{spot.narration.label}}</text>
+      <text wx:if="{{spot.suggestedDuration}}" class="chip-t">建议停留 {{spot.suggestedDuration}}</text>
+      <text wx:if="{{spot.sceneCode}}" class="chip-s">景点码 {{spot.sceneCode}}</text>
+    </view>
+    <view wx:if="{{spot.location.verified}}" class="btn btn-black hero-nav" bindtap="goNav"><text class="ic ic-xs ic-compass ic-gap"></text>导航到这</view>
+  </view>
+
+  <!-- 作品与取景说明 -->
+  <view class="card">
+    <view class="work" wx:for="{{spot.works}}" wx:key="title">
+      <view class="row w-head">
+        <text class="w-title">《{{item.title}}》</text>
+        <text class="w-type">{{item.type}}</text>
+      </view>
+      <text class="w-note">{{item.filmingNote}}</text>
+    </view>
+  </view>
+
+  <!-- 播放器 -->
+  <view wx:if="{{spot.narration}}" class="card player">
+    <view class="row p-head">
+      <text class="p-title grow">粤语讲解</text>
+      <text wx:if="{{demo}}" class="p-demo">暂无讲解音频</text>
+      <button class="p-share" open-type="share">分享</button>
+    </view>
+    <view wx:if="{{!demo}}" class="row p-body">
+      <view class="p-btn" bindtap="toggle">{{pstate === 'playing' ? '⏸' : pstate === 'ended' ? '↻' : '▶'}}</view>
+      <view class="grow p-mid">
+        <slider class="p-slider" min="0" max="{{dur}}" step="0.1" value="{{pos}}"
+          activeColor="#3B9FE8" backgroundColor="#E5EDF5" block-size="18" block-color="#FFFFFF"
+          disabled="{{!audioReady}}"
+          bindchanging="onDrag" bindchange="onSeek" />
+        <view class="row p-time">
+          <text>{{posText}}</text>
+          <view class="grow"></view>
+          <text>{{durText}}</text>
+        </view>
+      </view>
+    </view>
+    <button wx:if="{{audioError}}" bindtap="retryAudio">音频暂时无法播放，点击重试</button>
+    <view wx:if="{{!demo && !audioError}}" class="p-state sub">
+      {{pstate === 'loading' ? '正在加载…' : pstate === 'playing' ? '正在播放…' : pstate === 'paused' ? '已暂停,点 ▶ 继续' : pstate === 'ended' ? '播完了,点 ↻ 重播' : '戴上耳机,点 ▶ 开始收听'}}
+    </view>
+  </view>
+
+  <!-- 信息栅格 -->
+  <view wx:if="{{!spot.arrivalHints}}" class="card">
+    <view class="info-grid">
+      <view class="ig-item">
+        <view class="stamp-box-sm" style="margin:0 auto 10rpx"><text class="ic ic-clock"></text></view>
+        <view class="ig-t">开放时间</view>
+        <view class="ig-d">{{spot.openHours}}</view>
+      </view>
+      <view class="ig-item">
+        <view class="stamp-box-sm" style="margin:0 auto 10rpx"><text class="ic ic-route"></text></view>
+        <view class="ig-t">建议时长</view>
+        <view class="ig-d">{{spot.suggestedDuration}}</view>
+      </view>
+      <view class="ig-item">
+        <view class="stamp-box-sm" style="margin:0 auto 10rpx"><text class="ic ic-film"></text></view>
+        <view class="ig-t">所属专题</view>
+        <view class="ig-d">{{topicTitle}}</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 现场提示 -->
+  <view class="card">
+    <view class="h2" style="margin-bottom:12rpx"><text class="ic ic-note ic-gap"></text>{{spot.arrivalHints ? '到达提示' : '现场提示'}}</view>
+    <block wx:if="{{spot.arrivalHints}}">
+      <view class="body-text">{{spot.address}}</view>
+      <view wx:for="{{spot.arrivalHints}}" wx:key="label" class="poi-sum">
+        <text class="poi-tip">{{item.label}} · </text><text>搜索「{{item.destination}}」</text>
+      </view>
+      <view class="sub" style="margin-top:12rpx">{{spot.visitNote}}</view>
+    </block>
+    <text wx:else class="body-text">{{spot.visitNote}}</text>
+  </view>
+
+  <!-- 讲解词 -->
+  <view wx:if="{{spot.narration}}" class="card">
+    <view class="row" style="margin-bottom:12rpx">
+      <text class="h2 grow">讲解词</text>
+      <text class="copy-btn" bindtap="copyTranscript">复制</text>
+    </view>
+    <text class="body-text">{{spot.narration.transcript}}</text>
+  </view>
+
+  <!-- 资料来源 -->
+  <view class="card">
+    <view class="row" bindtap="toggleSources">
+      <text class="h2 grow">资料来源({{sourceCount}})</text>
+      <text class="s-arrow">{{srcOpen ? '收起 ⌃' : '展开 ⌄'}}</text>
+    </view>
+    <view wx:if="{{srcOpen}}">
+      <view class="src" wx:for="{{sources}}" wx:key="label" bindtap="copySource" data-url="{{item.url}}" data-status="{{item.status}}">
+        <text class="grow">{{item.label}}</text>
+        <text wx:if="{{item.url && item.status === 'verified'}}" class="src-copy">复制链接</text>
+        <text class="src-status {{item.status === 'verified' ? 'ok' : 'wait'}}">{{item.status === 'verified' ? '已核实' : '核实中'}}</text>
+      </view>
+      <view class="sub" style="margin-top:12rpx"><readable-text value="只呈现资料能确认的取景信息；「核实中」条目在正式发布前完成核校。"/></view>
+    </view>
+  </view>
+
+  <!-- 周边顺路 -->
+  <view class="card" wx:if="{{spot.id === 'changdi'}}">
+    <view class="h2" style="margin-bottom:6rpx"><text class="ic ic-pin ic-gap"></text>周边顺路</view>
+    <view class="poi">
+      <view class="poi-name">骑楼步行路线</view>
+      <view class="poi-sum">
+        <view>民国茶楼 → 长堤河畔 → 钓台故址</view>
+        <view>→ <text style="white-space:nowrap">江门市博物馆长堤分馆</text> → 徐记面馆 → 墟顶人家</view>
+      </view>
+    </view>
+    <view class="poi">
+      <view class="poi-name">沿途小吃</view>
+      <view class="poi-sum">太平路78号 · 河记肠粉店，可找肠粉和生滚粥。</view>
+      <view class="poi-sum">兴宁路 · 郑师傅现烤绿豆饼。</view>
+      <view class="poi-tip">营业时间和当天供应以门店为准。</view>
+      <view class="sub">路线和小吃参考江门市文旅局公开资料。</view>
+    </view>
+  </view>
+  <view class="card" wx:if="{{!spot.arrivalHints && nearby.length && spot.id !== 'changdi'}}">
+    <view class="h2" style="margin-bottom:6rpx"><text class="ic ic-pin ic-gap"></text>{{nearbyTitle}}</view>
+    <view class="poi" wx:for="{{nearby}}" wx:key="id">
+      <view class="row">
+        <text class="poi-name grow">{{item.name}}</text>
+        <text class="poi-cat {{item.cat}}">{{item.cat === 'food' ? '美食' : item.cat === 'spot' ? '景点' : '交通'}}</text>
+      </view>
+      <view class="poi-sum">{{item.summary}}</view>
+      <view class="row poi-foot">
+        <view class="poi-tip grow"><text class="ic ic-xs ic-bulb ic-gap"></text>{{item.tip}}</view>
+        <text class="poi-ask" catchtap="askAI" data-n="{{item.name}}">问助手 ›</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 同专题取景地 -->
+  <view class="card" wx:if="{{siblings.length}}">
+    <view class="h2" style="margin-bottom:6rpx"><text class="ic ic-film ic-gap"></text>同专题取景地</view>
+    <view class="sib" wx:for="{{siblings}}" wx:key="id" bindtap="openSibling" data-id="{{item.id}}">
+      <view class="stamp-art stamp-art-sm art-{{item.art || item.id}}" style="margin-right:20rpx"></view>
+      <view class="grow">
+        <view class="sib-name">{{item.name}}</view>
+        <view class="sub" style="margin-top:4rpx">{{item.district}} · {{item.narration ? '粤语讲解 ' + item.narration.durationSeconds + '″' : '影视取景'}}</view>
+      </view>
+      <text class="sib-go">{{item.narration ? '去听' : '看取景'}} ›</text>
+    </view>
+  </view>
+
+  <view wx:if="{{miniPlayer && !demo && (pstate === 'playing' || pstate === 'paused' || pstate === 'loading')}}" class="mini-player">
+    <text>{{posText}} / {{durText}}</text><button size="mini" bindtap="toggle">{{pstate === 'playing' ? '暂停' : '播放'}}</button>
+  </view>
+  <button bindtap="backToList">返回景点导览</button>
+  <view class="safe-bottom"></view>
+</view>
+
+<!-- 无效景点 -->
+<view class="page nf" wx:if="{{notFound}}">
+  <view class="ic ic-xl ic-compass" style="margin:0 auto"></view>
+  <view class="nf-title">未找到景点</view>
+  <view class="sub" style="margin-bottom:30rpx"><readable-text value="景点 ID 无效或已下线"/></view>
+  <view class="btn btn-blue nf-btn" bindtap="backToList">返回景点导览</view>
+</view>

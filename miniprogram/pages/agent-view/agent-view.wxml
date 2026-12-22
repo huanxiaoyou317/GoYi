@@ -1,0 +1,64 @@
+<template name="place">
+  <view class="place">
+    <view class="place-head"><text>{{p.name}}</text><text class="district">{{p.district}}</text></view>
+    <view wx:if="{{p.period}}" class="meta">{{p.period}} · 计划停留 {{p.durationMinutes}} 分钟<text wx:if="{{p.suggestedDuration}}"> · 资料建议 {{p.suggestedDuration}}</text></view>
+    <view wx:if="{{p.summary}}">{{p.summary}}</view>
+    <view wx:if="{{p.address}}">地址 · {{p.address.text || p.address}}</view>
+    <view wx:if="{{p.maintenanceAlert}}" class="fact-alert">{{p.maintenanceAlert}}</view>
+    <view wx:elif="{{p.openHours}}">开放时间 · {{p.openHours}}</view>
+    <view wx:if="{{p.works.length}}">相关作品 · <text wx:for="{{p.works}}" wx:key="*this" wx:for-item="work">《{{work}}》</text></view>
+    <view wx:if="{{p.ticket}}">门票 · {{p.ticket.note || ''}} <text wx:if="{{p.ticket.priceCents != null}}">{{p.ticket.priceCents / 100}} 元</text></view>
+    <view wx:if="{{p.parking}}">停车 · {{p.parking.note || ''}} <text wx:if="{{p.parking.priceCents != null}}">{{p.parking.priceCents / 100}} 元</text></view>
+    <view wx:if="{{p.visitNote}}">{{p.visitNote}}</view>
+    <view wx:if="{{p.note}}" class="explanation">AI 说明 · {{p.note}}</view>
+    <view wx:for="{{p.sources}}" wx:key="index" wx:for-item="source" class="source" bindtap="copy" data-url="{{source.url}}">{{source.label}}{{source.url ? ' · 复制来源链接' : ''}}</view>
+    <button wx:if="{{p.cat === 'spot'}}" size="mini" bindtap="listen" data-id="{{p.id}}">听讲解</button>
+  </view>
+</template>
+
+<view class="page">
+  <block wx:if="{{view}}">
+    <view wx:if="{{view.slots.aiTitle}}" class="meta">AI 说明</view>
+    <view class="title">{{view.slots.title || view.slots.question || '规划提示'}}</view>
+    <view wx:if="{{view.slots.description}}" class="explanation">AI 说明 · {{view.slots.description}}</view>
+    <block wx:if="{{view.layout === 'research'}}">
+      <view wx:if="{{answerParts}}"><text wx:for="{{answerParts}}" wx:key="index" class="{{item.maintenance ? 'fact-alert' : ''}}">{{item.text}}</text></view>
+      <view wx:else>{{view.slots.answer}}</view>
+      <view class="section">游览建议</view>
+      <view wx:for="{{view.slots.suggestion}}" wx:key="id">{{index + 1}} · {{item.name}}</view>
+      <view wx:for="{{view.slots.sources}}" wx:key="index" bindtap="copy" data-url="{{item.url}}">{{item.label}} · 复制来源</view>
+    </block>
+    <block wx:elif="{{view.layout === 'plan'}}">
+      <view class="meta">{{view.slots.startDate || '出发日期待定'}}</view>
+      <view wx:for="{{view.slots.days}}" wx:key="day" wx:for-item="day">
+        <view class="section">第 {{day.day}} 天</view>
+        <template wx:for="{{day.items}}" wx:key="id" wx:for-item="point" is="place" data="{{p:point}}" />
+      </view>
+      <navigator wx:if="{{playbackId}}" class="picker" url="/playback/index?draft={{playbackId}}">地图预演</navigator>
+      <picker wx:if="{{!view.slots.startDate && !saved}}" mode="date" value="{{date}}" bindchange="pickDate" disabled="{{busy || retry}}">
+        <view class="picker">{{date || '选择出发日期'}}</view>
+      </picker>
+    </block>
+    <block wx:elif="{{view.layout === 'places'}}">
+      <template wx:for="{{view.slots.places}}" wx:key="id" is="place" data="{{p:item}}" />
+    </block>
+    <view wx:elif="{{view.layout === 'trip'}}" class="place">
+      <view>{{view.slots.trip.startDate}} 出发 · {{view.slots.trip.days}} 天</view>
+      <view wx:if="{{view.slots.bills}}">账单小计 · {{view.slots.bills.totalCents / 100}} 元（{{view.slots.bills.count}} 笔）</view>
+      <view wx:if="{{view.slots.packing}}">行李清单 · 已完成 {{view.slots.packing.checked}} / {{view.slots.packing.count}}</view>
+    </view>
+    <view wx:elif="{{view.layout === 'clarify'}}" class="choices">
+      <button wx:for="{{view.slots.options}}" wx:key="*this" size="mini" bindtap="clarify" data-choice="{{item}}" disabled="{{busy}}">{{item}}</button>
+    </view>
+    <block wx:elif="{{view.layout === 'refuse'}}">
+      <view class="notice">{{view.slots.reason}}</view>
+      <button bindtap="ordinary">返回对话重试</button>
+    </block>
+    <view wx:for="{{view.slots.warnings}}" wx:key="*this" class="notice">{{item}}</view>
+    <button wx:for="{{buttons}}" wx:key="index" disabled="{{busy || item.disabled}}" bindtap="act" data-index="{{item.index}}">{{item.label}}</button>
+    <view wx:if="{{retry}}" class="notice">结果尚未确认。请再次点击原按钮查询同一次操作。</view>
+    <view wx:if="{{status}}" class="status">{{status}}</view>
+  </block>
+  <view wx:elif="{{!error}}" class="meta">正在读取规划…</view>
+  <view wx:if="{{error}}" class="notice">{{error}}</view>
+</view>

@@ -1,0 +1,104 @@
+.page { padding-top: 20rpx; }
+
+.sec-head { margin: 4rpx 24rpx 20rpx; }
+.sec-title { font-size: 32rpx; font-weight: 700; margin: 0 8rpx; }
+.sec-head button { margin: 0; }
+.empty-acts { display: flex; justify-content: center; gap: 20rpx; }
+.empty-acts button { margin: 0; }
+
+.empty { text-align: center; padding: 70rpx 40rpx; }
+.e-emoji { font-size: 90rpx; }
+.e-title { font-size: 32rpx; font-weight: 700; margin-top: 20rpx; }
+
+.i-title { font-size: 30rpx; font-weight: 700; }
+.i-arrow { color: #999; font-size: 30rpx; padding: 0 8rpx; }
+
+/* 时间轴 */
+.tl { margin-top: 24rpx; border-top: 2rpx solid #F2F3F5; padding-top: 24rpx; }
+.tl-day { display: flex; margin-bottom: 24rpx; }
+.tl-label {
+  width: 88rpx;
+  color: #2E9BE6;
+  font-size:26rpx;
+  font-weight: 700;
+  flex-shrink: 0;
+  padding-top: 16rpx;
+ line-height:1.6; letter-spacing:0.4rpx;}
+.tl-spots { flex: 1; border-left: 3rpx dashed #BFD9EE; padding-left: 26rpx; }
+.tl-spot {
+  background: #F7FBFF;
+  border-radius: 16rpx;
+  padding: 18rpx 22rpx;
+  margin-bottom: 14rpx;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10rpx;
+}
+.ts-name { font-size: 28rpx; font-weight: 600; }
+.ts-district { background: #F2F3F5; color: #666; font-size:26rpx; border-radius: 999rpx; padding: 4rpx 14rpx;  line-height:1.6; letter-spacing:0.4rpx;}
+.ts-note { color:#778292; font-size:26rpx; width: 100%;  line-height:1.6; letter-spacing:0.4rpx;}
+.ts-audio { color: #2E9BE6; font-size:26rpx; font-weight: 600;  line-height:1.6; letter-spacing:0.4rpx;}
+
+.trip-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 22rpx;
+}
+.day-stamp {
+  width: 88rpx;
+  height: 88rpx;
+  border-radius: 22rpx;
+  background: #E7F0F7;
+  border: 2rpx solid #C5D9EA;
+  color: #1B507A;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.day-stamp-warm {
+  background: #F4EFE6;
+  border-color: #E2D6C1;
+}
+.ds-num {
+  font-size: 32rpx;
+  font-weight: 800;
+  line-height: 1.05;
+}
+.ds-unit {
+  font-size:26rpx;
+  font-weight: 700;
+  letter-spacing: 1rpx;
+  margin-top: 4rpx;
+  color: #9A5B13;
+ line-height:1.6;}
+.day-stamp:not(.day-stamp-warm) .ds-unit { color: #1B507A; }
+.i-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.st-pill {
+  font-size:26rpx;
+  font-weight: 600;
+  padding: 4rpx 16rpx;
+  border-radius: 999rpx;
+  flex-shrink: 0;
+ line-height:1.6; letter-spacing:0.4rpx;}
+.st-today { background: #E3F5E8; color: #237A3B; }
+.st-upcoming { background: #F6ECD8; color: #9A5B13; border: 2rpx solid #E2C89B; }
+.st-past { background: #EEF2F6; color: #667085; }
+.route-preview {
+  margin-top: 14rpx;
+  padding: 10rpx 18rpx;
+  border-radius: 14rpx;
+  background: #F7FAFD;
+  border: 2rpx solid #EBF1F7;
+  color: #344054;
+  font-size:26rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+ line-height:1.6; letter-spacing:0.4rpx;}

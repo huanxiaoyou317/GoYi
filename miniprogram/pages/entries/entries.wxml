@@ -1,0 +1,55 @@
+<view class="page safe-bottom">
+  <view class="module-heading"><view class="module-title">{{kind === 'bill' ? '行程账单' : '出行必带'}}</view><view wx:if="{{trip}}" class="module-trip"><readable-text value="{{trip.name}}"/></view></view>
+  <view wx:if="{{loading && !trip}}" class="card sub">{{kind === 'bill' ? '正在读取这段行程的账单…' : '正在读取这段行程的出行清单…'}}</view>
+  <view wx:elif="{{error}}" class="card err-card">{{error}}<button size="mini" bindtap="load">重试</button></view>
+  <block wx:elif="{{trip}}">
+    <view wx:if="{{offline}}" class="card sub"><readable-text value="离线缓存，只能查看"/></view>
+    <view class="card" wx:if="{{kind === 'bill'}}">
+      <view class="h2">总支出 {{total}} 元</view>
+      <view wx:if="{{trip.budgetCents > 0}}" class="sub" style="margin-top:8rpx">预算 {{budget}} 元 · 剩余 {{remaining}} 元</view>
+      <view wx:for="{{categoryTotals}}" wx:key="name" class="sub" style="margin-top:6rpx">{{item.name}}：{{item.amount}} 元</view>
+      <view wx:if="{{saving}}" class="sub" style="margin-top:8rpx"><readable-text value="正在处理…"/></view>
+    </view>
+    <view wx:else class="card">
+      <view class="h2">已准备 {{summary.checked}} / 共 {{summary.count}}</view>
+      <view wx:if="{{saving}}" class="sub" style="margin-top:8rpx"><readable-text value="正在处理…"/></view>
+    </view>
+    <view class="card act-row" wx:if="{{trip.role === 'owner'}}">
+      <button type="primary" bindtap="add" disabled="{{offline || saving || refreshing || form}}">＋ {{kind === 'bill' ? '记一笔' : '添加物品'}}</button>
+      <button wx:if="{{kind === 'packing'}}" class="btn-ghost" bindtap="useTemplate" disabled="{{offline || saving || refreshing || form}}">导入常用模板（30 项）</button>
+    </view>
+    <view wx:if="{{formError}}" class="card err-card">{{formError}}<button size="mini" bindtap="retry" disabled="{{saving}}">重试未确认操作</button></view>
+    <view wx:if="{{form}}" class="card">
+      <block wx:if="{{kind === 'bill'}}">
+        <picker disabled="{{saving}}" range="{{categories}}" data-field="category" bindchange="field"><view class="input">分类：{{form.category}}</view></picker>
+        <input disabled="{{saving}}" placeholder="金额（元）" type="digit" value="{{form.amount}}" data-field="amount" bindinput="field" />
+        <picker disabled="{{saving}}" mode="date" value="{{form.date}}" data-field="date" bindchange="field"><view class="input">日期：{{form.date}}</view></picker>
+        <input disabled="{{saving}}" placeholder="备注（最多 100 字）" maxlength="100" value="{{form.note}}" data-field="note" bindinput="field" />
+      </block>
+      <block wx:else>
+        <picker wx:if="{{groupNames.length}}" disabled="{{saving}}" range="{{groupNames}}" bindchange="chooseGroup"><view class="input">选择已有分组</view></picker>
+        <input disabled="{{saving}}" placeholder="分组，可输入新分组" maxlength="30" value="{{form.group}}" data-field="group" bindinput="field" />
+        <input disabled="{{saving}}" placeholder="物品名" maxlength="30" value="{{form.name}}" data-field="name" bindinput="field" />
+      </block>
+      <view class="row" style="gap:16rpx;margin-top:16rpx"><button class="grow" type="primary" bindtap="save" loading="{{saving}}" disabled="{{saving}}">保存</button><button class="grow btn-ghost" bindtap="cancel" disabled="{{saving}}">取消</button></view>
+    </view>
+    <block wx:if="{{kind === 'bill'}}">
+      <view class="card bill-card" wx:for="{{items}}" wx:key="id">
+        <view class="row"><view class="grow"><view style="font-weight:700">{{item.category}} · {{item.amount}} 元</view><view class="sub" style="margin-top:6rpx"><readable-text value="{{item.date}} {{item.note}}"/></view></view>
+        <view wx:if="{{trip.role === 'owner'}}" class="item-acts"><button size="mini" data-id="{{item.id}}" bindtap="edit" disabled="{{offline || saving || refreshing || form}}">修改</button><button size="mini" type="warn" data-id="{{item.id}}" bindtap="remove" disabled="{{offline || saving || refreshing || form}}">删除</button></view></view>
+      </view>
+    </block>
+    <block wx:else>
+      <view class="card" wx:for="{{groups}}" wx:for-item="group" wx:key="name">
+        <view class="row" bindtap="collapse" data-name="{{group.name}}"><text class="h2 grow">{{group.name}}</text><text class="sub">{{group.collapsed ? '展开 ⌄' : '收起 ⌃'}}</text></view>
+        <block wx:if="{{!group.collapsed}}">
+          <view class="packing-item" wx:for="{{group.items}}" wx:key="id">
+            <button size="mini" class="{{item.checked ? 'btn-primary' : 'btn-ghost'}}" bindtap="toggle" data-id="{{item.id}}" loading="{{saving && pendingPackingId === item.id}}" disabled="{{trip.role !== 'owner' || offline || saving || refreshing || form || (pendingPackingId && pendingPackingId !== item.id)}}">{{pendingPackingId === item.id ? (saving ? '保存中' : '重试确认') : item.checked ? '✓ 已带' : '○ 未带'}}</button><text class="grow">{{item.name}}</text>
+            <view wx:if="{{trip.role === 'owner'}}" class="item-acts"><button size="mini" class="btn-ghost" data-id="{{item.id}}" bindtap="edit" disabled="{{offline || saving || refreshing || form}}">编辑</button><button size="mini" type="warn" data-id="{{item.id}}" bindtap="remove" disabled="{{offline || saving || refreshing || form}}">删除</button></view>
+          </view>
+        </block>
+      </view>
+    </block>
+    <view wx:if="{{!items.length}}" class="card sub">暂无记录</view>
+  </block>
+</view>

@@ -1,0 +1,11 @@
+.page { padding-top: 20rpx; }
+input, .input { height: 78rpx; line-height: 78rpx; padding: 0; border-bottom: 1rpx solid #E5E8EC; margin-bottom: 16rpx; font-size: 28rpx; }
+.act-row button + button { margin-top: 16rpx; }
+.packing-item { display: flex; align-items: center; gap: 16rpx; padding: 20rpx 0; border-bottom: 1rpx solid #F2F4F7; }
+.packing-item:last-child { border-bottom: none; padding-bottom: 4rpx; }
+.packing-item button, .item-acts button { margin: 0; flex-shrink: 0; }
+.item-acts { display: flex; gap: 12rpx; flex-shrink: 0; }
+
+.module-heading { margin:12rpx 28rpx 26rpx; }
+.module-title { font-size:36rpx; font-weight:600; color:#41536b; line-height:1.5; }
+.module-trip { margin-top:12rpx; color:#8594a8; font-size:27rpx; line-height:1.65; }

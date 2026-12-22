@@ -1,0 +1,19 @@
+# 微信开发者工具本机私有配置
+project.private.config.json
+
+# 依赖与构建产物
+node_modules/
+miniprogram_npm/
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
+
+# 临时脚本
+check.tmp.js
+
+# 提交材料（文档、演示视频、压缩包留在本机，不进仓库）
+*.docx
+*.zip
+*.mp4

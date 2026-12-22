@@ -1,0 +1,17 @@
+const cloud = require('wx-server-sdk')
+const { createDatabase } = require('./database')
+const { createApi } = require('./core')
+const { configuredModel } = require('./shared/ai-model')
+const { configuredVision } = require('./shared/qwen-vision')
+const { configuredSpeech } = require('./shared/bailian-speech')
+const { configuredMaps } = require('./shared/tencent-maps')
+const { configuredStorage } = require('./shared/photo-storage')
+const { createMaintenance } = require('./maintenance')
+cloud.init({ env:cloud.DYNAMIC_CURRENT_ENV })
+// Only absence yields null. Permission/connection errors must never look like absent documents.
+const db = createDatabase(cloud.database({throwOnNotFound:false}))
+const storage=configuredStorage()
+const maintenance=createMaintenance({db,storage,log:console.error})
+const dispatch = createApi({db,knowledgeSource:'database',appId:'YOUR_WECHAT_APPID',log:console.error,cloud,model:configuredModel(),visionModel:configuredVision(),visionDailyLimit:process.env.QWEN_VISION_DAILY_LIMIT,speechService:configuredSpeech(),maps:configuredMaps(),fuelConfig:require('./map-cost.config').fuel,storage,
+  adminUserIds:(process.env.SPOT_CODE_ADMIN_USER_IDS||'').split(',').map(id=>id.trim())})
+exports.main = async event => event?.Type==='Timer' ? maintenance(event,cloud.getWXContext(),process.env) : dispatch(event,cloud.getWXContext())

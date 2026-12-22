@@ -1,0 +1,5 @@
+.page { padding-top: 20rpx; }
+button { margin-top: 24rpx; }
+.card view { margin-bottom: 16rpx; }
+.back-wrap { margin: 8rpx 24rpx; }
+.back-wrap button { margin: 0; }

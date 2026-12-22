@@ -1,0 +1,67 @@
+/* 底部避让交给全局 .safe-bottom(自定义 TabBar 约 200rpx),页面样式不可再覆盖 padding-bottom,否则末卡片会被 ＋ 按钮压住 */
+
+.head { padding: 36rpx 32rpx 28rpx; }
+.h-title { font-size: 44rpx; font-weight: 800; }
+.h-sub { color: #999; font-size: 26rpx; margin-top: 10rpx; }
+
+/* 专题封面 */
+.topics { display: flex; gap: 20rpx; padding: 0 24rpx 30rpx; }
+.topic {
+  flex: 1;
+  border: 4rpx solid #1A1A1A;
+  border-radius: 28rpx;
+  padding: 30rpx 26rpx;
+  transform: rotate(-1deg);
+  box-shadow: 8rpx 8rpx 0 rgba(26, 26, 26, 0.12);
+}
+.topic:last-child { transform: rotate(1deg); }
+.t-emoji { font-size: 56rpx; }
+.t-title { font-size: 32rpx; font-weight: 800; margin-top: 14rpx; }
+.t-cover { color: #666; font-size:26rpx; margin-top: 10rpx;  line-height:1.6; letter-spacing:0.4rpx;}
+
+/* 分组 */
+.group { padding: 10rpx 24rpx 0; }
+.g-head { display: flex; align-items: center; margin-bottom: 20rpx; }
+.g-title { font-size: 34rpx; font-weight: 800; margin-right: 16rpx; }
+.g-count { color:#778292; font-size:26rpx;  line-height:1.6; letter-spacing:0.4rpx;}
+
+/* 景点卡片 */
+.spot-card {
+  display: flex;
+  background: #fff;
+  border-radius: 26rpx;
+  padding: 26rpx;
+  margin-bottom: 22rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.04);
+}
+.sc-cover {
+  width: 136rpx; height: 136rpx;
+  border-radius: 24rpx;
+  background: #FBF8F2;
+  border: 2rpx solid #E6DEC8;
+  display: flex; align-items: center; justify-content: center;
+  margin-right: 24rpx;
+  flex-shrink: 0;
+}
+.sc-cover .stamp-art { width: 106rpx; height: 106rpx; }
+.sc-name-row { gap: 14rpx; }
+.sc-name { font-size: 32rpx; font-weight: 700; }
+.sc-district {
+  background: #F2F3F5;
+  color: #666;
+  font-size:26rpx;
+  border-radius: 999rpx;
+  padding: 4rpx 16rpx;
+ line-height:1.6; letter-spacing:0.4rpx;}
+.sc-works { margin: 10rpx 0; display: flex; flex-wrap: wrap; gap: 12rpx; }
+.sc-work {
+  background: #FCE8EC;
+  color: #C0506A;
+  font-size:26rpx;
+  border-radius: 999rpx;
+  padding: 4rpx 16rpx;
+ line-height:1.6; letter-spacing:0.4rpx;}
+.sc-summary { color: #666; font-size:26rpx; line-height: 1.6;  letter-spacing:0.4rpx;}
+.sc-foot { margin-top: 14rpx; }
+.sc-audio { color: #2E9BE6; font-size:26rpx; font-weight: 600;  line-height:1.6; letter-spacing:0.4rpx;}
+.sc-go { color: #2E9BE6; font-size:26rpx; font-weight: 700;  line-height:1.6; letter-spacing:0.4rpx;}

@@ -1,0 +1,78 @@
+@import "../trip/trip.wxss";
+.page {padding-bottom:60rpx}
+input,.input {height:80rpx;line-height:80rpx;padding:0;border-bottom:1rpx solid #ddd;margin-bottom:24rpx;font-size:28rpx}
+.edit-day {padding:26rpx 0;border-top:1rpx solid #eee}
+button {margin-top:20rpx}
+.spot {background:#f3f8fc;padding:24rpx;margin-top:20rpx}
+.version-day {border-top:1rpx solid #eee;padding:18rpx 0}
+.version-day .h2 {margin-top:20rpx}
+
+/* trip.wxss 的 .spot 是「图标+文字+删除」的横向布局；云行程里它装的是纵向内容，需覆盖 */
+.card {overflow-wrap:break-word;word-break:break-word}
+.spot {display:block}
+.tl-node .spot {margin:0;background:#F7FAFD;border:2rpx solid #E6EEF6;border-radius:20rpx;padding:20rpx 24rpx}
+.spot > view, .spot .spot-name, .spot .sub {display:block;overflow-wrap:break-word;word-break:break-word;line-height:1.6}
+.spot .spot-name {margin-bottom:6rpx}
+textarea {width:100%;min-height:140rpx;padding:16rpx 0;border-bottom:1rpx solid #ddd;margin-bottom:24rpx;font-size:28rpx;line-height:1.5}
+button[size="mini"] {margin:16rpx 16rpx 0 0}
+.row > button[size="mini"] {margin:0 0 0 16rpx;flex-shrink:0}
+.t-chips {flex-wrap:wrap;gap:16rpx}
+.t-chips > button[size="mini"] {margin:0;flex-shrink:0}
+.version-day .sub {overflow-wrap:break-word;word-break:break-word;line-height:1.6}
+.role-pill {font-size:26rpx;font-weight:600;color:#2170BA;background:#E8F4FB;padding:6rpx 18rpx;border-radius:999rpx;flex-shrink:0;line-height:1.6; letter-spacing:0.4rpx;}
+.period-group {margin-top:18rpx}
+.period-tag {display:inline-block;font-size:26rpx;font-weight:700;color:#1D74C6;background:#E8F4FB;padding:4rpx 18rpx;border-radius:999rpx;margin-bottom:6rpx;line-height:1.6; letter-spacing:0.4rpx;}
+.mod-grid {display:grid;grid-template-columns:repeat(2,1fr);gap:16rpx}
+.mod-btn {margin:0;width:100%;border-radius:20rpx;background:#F5F8FC;color:#1A1A1A;font-size:26rpx;font-weight:600;padding:12rpx 20rpx;text-align:left;line-height:2.2}
+.del-wrap {margin:8rpx 24rpx 32rpx}
+.del-wrap button {margin:0}
+
+.route-preview {margin-top:24rpx;padding-top:20rpx;border-top:2rpx solid #E6EEF6}
+.route-preview-modes {gap:16rpx}
+.route-preview-modes button {margin-left:0;margin-right:0}
+.route-preview-end {padding:8rpx 0;color:#2864AE;font-weight:600}
+.route-preview-end-box {margin-top:12rpx;padding:18rpx 20rpx;border:2rpx dashed #C9DDF0;border-radius:16rpx;background:#F7FAFD}
+.route-preview-dest-input {margin-top:10rpx}
+.route-preview-point {padding:18rpx 0;border-top:1rpx solid #E6EEF6}
+.route-preview-search {gap:14rpx}
+.route-preview-search input {margin:0;min-width:0}
+.route-preview-search button {margin:0;flex:none}
+.route-preview-lock {margin-top:10rpx}
+.route-preview-candidate {display:block;margin:10rpx 0;text-align:left;white-space:normal;line-height:1.5;padding:12rpx}
+.route-preview-result,.route-preview-map {margin-top:18rpx}
+.route-preview-map {height:360rpx;width:100%;border-radius:16rpx;overflow:hidden}
+.route-preview-leg {margin-top:10rpx;gap:12rpx}
+.route-preview-leg button {margin:0;flex:none}
+
+.day-quick-acts,.edit-add-bar,.place-tabs,.food-card-acts {display:flex;flex-wrap:wrap;gap:12rpx;margin-top:14rpx}
+.day-quick-acts button[size="mini"],.edit-add-bar button[size="mini"],.place-tabs button[size="mini"],.food-card-acts button[size="mini"] {margin:0}
+.kind-pill {display:inline-block;font-size:26rpx;font-weight:700;padding:4rpx 14rpx;border-radius:999rpx;margin-right:10rpx;vertical-align:middle;line-height:1.6; letter-spacing:0.4rpx;}
+.kind-restaurant {background:#FFF3E2;color:#9A5311}
+.kind-hotel {background:#E8F0FA;color:#1D5C9E}
+.kind-custom {background:#EEF2F6;color:#475467}
+.spot-head {display:flex;align-items:center;flex-wrap:wrap;gap:8rpx;margin-bottom:6rpx}
+.spot-head .spot-name {margin-bottom:0;font-weight:700}
+.endpoint-card {margin-top:18rpx;padding:20rpx 22rpx;border-radius:18rpx;background:#F5F9FE;border:2rpx dashed #BDD7F0}
+.endpoint-dest {background:#FAF7F0;border-color:#DFCCA9}
+.endpoint-name {font-size:28rpx;font-weight:700}
+.place-disclaimer {font-size:26rpx;color:#8A5A1E;line-height:1.6; letter-spacing:0.4rpx;}
+.place-privacy-banner {padding:16rpx 20rpx;border-radius:14rpx;background:#FFF8EE;border:1rpx solid #F0D9B5;color:#7A4B13;margin-bottom:16rpx;line-height:1.6}
+.place-editor-box .input {height:auto;min-height:80rpx;line-height:1.5;padding:18rpx 0;box-sizing:border-box;overflow-wrap:anywhere}
+.place-editor-box {margin:20rpx 0;padding:24rpx;border-radius:20rpx;background:#F8FAFC;border:2rpx solid #D5E4F2}
+.confirmed-place-box {margin:14rpx 0;padding:16rpx 18rpx;border-radius:14rpx;background:#EDF7F1;border:1rpx solid #B7E0C7;font-size:26rpx;line-height:1.6; letter-spacing:0.4rpx;}
+.candidate-list {margin:14rpx 0}
+.copy-next-row {margin-top:14rpx;padding:12rpx 0}
+.suggestion-box {margin-top:16rpx}
+.suggestion-opt {padding:16rpx 18rpx;border-radius:14rpx;border:2rpx solid #DCE7F3;background:#FFFFFF;margin-top:10rpx}
+.suggestion-opt-on {border-color:#2864AE;background:#EEF6FF}
+.food-section {margin-top:22rpx;padding-top:18rpx;border-top:2rpx dashed #E6E0D3}
+.food-sec-head {display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8rpx}
+.food-sec-title {font-size:26rpx;font-weight:700;color:#8C4F14}
+.food-card {margin-top:12rpx;padding:18rpx 20rpx;border-radius:16rpx;background:#FFFBF4;border:1rpx solid #EFE0C4}
+.food-card-missing {background:#F7F8FA;border-color:#E4E7EC;color:#667085}
+.food-name {font-size:26rpx;font-weight:700}
+.food-pick-item {margin-top:10rpx;padding:16rpx 18rpx;border-radius:14rpx;border:2rpx solid #E5EAF0;background:#FFFFFF}
+.food-pick-on {border-color:#C47A24;background:#FFF8EB}
+.food-edit-chip {margin-top:10rpx;padding:10rpx 14rpx;border-radius:12rpx;background:#FFFBF4;border:1rpx solid #EFE0C4}
+
+.film-link { font-size: 25rpx; padding: 10rpx 20rpx; border-radius: 24rpx; color: #145e70; background: #e7f3f2; }

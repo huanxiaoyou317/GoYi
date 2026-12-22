@@ -1,0 +1,6 @@
+<view class="page safe-bottom">
+  <view wx:if="{{slowLoading && !invite}}" class="card sub"><readable-text value="加载邀请信息…"/></view>
+  <view wx:if="{{error}}" class="card err-card">{{error}}<button size="mini" bindtap="load" disabled="{{busy}}">重试</button></view>
+  <view wx:if="{{invite && !loading}}" class="card"><view class="h2">{{invite.name}}</view><view style="margin:10rpx 0"><text class="ic ic-xs ic-pin ic-gap"></text>{{invite.city}} · {{invite.startDate}} 至 {{invite.endDate}}</view><view>加入后可查看：{{sharingText}}</view><view class="sub"><readable-text value="仅可查看，不能编辑；创建者可以调整共享范围或撤销成员资格。"/></view><button type="primary" bindtap="join" loading="{{busy}}" disabled="{{busy}}">加入查看</button></view>
+  <view class="back-wrap"><button class="btn-ghost" bindtap="back">返回我的行程</button></view>
+</view>

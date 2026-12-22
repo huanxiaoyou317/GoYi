@@ -1,0 +1,255 @@
+<view class="page {{keyboardHeight > 0 ? 'keyboard-open' : ''}}" style="{{viewportHeight ? 'height:' + (viewportHeight - keyboardHeight) + 'px;' : ''}}">
+  <view wx:if="{{chatOpen}}" class="top-strip">
+    <view class="ts-acts"><button size="mini" class="ts-btn ts-muted" bindtap="leaveAgent">‹ 首页</button>
+      <button size="mini" class="ts-btn" bindtap="newChat" disabled="{{busy}}">新对话</button>
+      <button size="mini" class="ts-btn ts-muted" bindtap="openHistory" disabled="{{loading}}">历史对话</button>
+    </view>
+  </view>
+  <view wx:if="{{chatOpen && target}}" class="context">正在调整：{{target.name}}<text bindtap="clearTarget"> · 取消关联</text></view>
+  <view wx:if="{{target}}" class="scope-bar">
+    <text class="scope-label">调整范围</text>
+    <picker range="{{target.dayLabels}}" value="{{editDay + 1}}" bindchange="chooseEditDay" disabled="{{busy || pending}}">
+      <view class="scope-pill {{editDay < 0 ? 'scope-pill-need' : ''}}">{{target.dayLabels[editDay + 1]}} ▾</view>
+    </picker>
+    <picker wx:if="{{editDay >= 0}}" range="{{stopLabels}}" value="{{editStop}}" bindchange="chooseEditStop" disabled="{{busy || pending}}">
+      <view class="scope-pill">{{stopLabels[editStop]}} ▾</view>
+    </picker>
+  </view>
+  <view wx:if="{{chatOpen && draftContext && !target && !targetError}}" class="context">调整草稿：{{draftContext.title}}<text bindtap="clearTarget"> · 取消关联</text></view>
+  <view wx:if="{{chatOpen && targetError}}" class="context">无法读取待调整行程：{{targetError}}<text bindtap="load"> · 重试</text><text bindtap="clearTarget"> · 取消关联</text></view>
+  <view class="msgs-stage">
+  <scroll-view class="msgs" scroll-y scroll-into-view="{{scrollInto}}" bindscroll="onScroll" bindscrolltolower="atLatest" lower-threshold="40" show-scrollbar="{{false}}">
+    <view wx:if="{{slowLoading && !refreshing}}" class="status">加载中…</view>
+    <view wx:if="{{error}}" class="status error">{{error}}<button size="mini" bindtap="load">重试加载</button><button size="mini" bindtap="newChat">开始新对话</button></view>
+    <view wx:if="{{ready && !modelAvailable && msgs.length}}" class="status">AI 模型服务尚未配置。可查看历史，或从工具栏手动创建行程。</view>
+<view id="home-top"></view>
+<view wx:if="{{!chatOpen}}" class="agent-home">
+<view class="agent-note"><text class="note-label">小Goo</text><text>跟着镜头游江门，和我聊聊你的旅行</text></view>
+<view class="agent-stage"><image class="agent-hero" src="/assets/img/IP.jpg" mode="aspectFit"/>
+<view class="agent-panel"><view class="agent-eyebrow">五邑旅行助手</view>
+<view class="agent-input agent-entry" bindtap="enterAgent"><text class="agent-entry-text">写下你想问的事</text></view>
+<button class="agent-submit" bindtap="enterAgent">问问小Goo</button>
+<view class="agent-footnote"><readable-text value="从一个想法，开始一段旅程"/></view></view></view>
+<view wx:if="{{ready && !modelAvailable}}" class="wc-warn">AI 模型服务尚未配置，可使用下方工具手动创建行程。</view>
+<navigator class="guide-link" url="/pages/photo-guide/index"><text>拍照听讲</text><text>粤语 · 普通话  ›</text></navigator>
+<view class="home-section-title">灵感从这里开始</view><view class="home-prompts"><view class="home-prompt" wx:for="{{welcomeCards}}" wx:key="key" bindtap="tapCard" data-k="{{item.key}}"><view class="prompt-label"><readable-text value="{{item.title}}"/></view><text>↗</text></view></view></view>
+    <block wx:if="{{chatOpen}}">
+    <view wx:if="{{quizGuide}}" class="quiz-guide"><view class="quiz-guide-title">已带入你的旅行偏好</view><view class="quiz-guide-row" wx:for="{{quizGuide.rows}}" wx:key="label"><text>{{item.label}}</text><text>{{item.value}}</text></view><view class="quiz-guide-note"><readable-text value="{{quizGuide.missing.length ? '发送下方需求后，我会先和你补齐时长、日期和交通，再请你确认。' : '发送下方需求后，我会展示摘要，等你确认再生成草稿。'}}"/></view></view>
+    <view class="rail" wx:if="{{myTrips.length && (chatOpen)}}">
+      <view class="rail-head"><text class="rail-title">我的行程</text><text class="rail-more" bindtap="goAllTrips">全部 ›</text></view>
+      <scroll-view scroll-x class="rail-scroll" show-scrollbar="{{false}}">
+        <view class="r-card" wx:for="{{myTrips}}" wx:key="id" bindtap="openTrip" data-id="{{item.id}}"><view class="r-name">{{item.name}}</view><view class="r-meta">{{item.city}} · {{item.days.length}} 天</view></view>
+      </scroll-view>
+    </view>
+    <view wx:for="{{chatItems}}" wx:key="id" id="m-{{item.id}}" class="msg {{item.role === 'user' ? 'mine' : ''}}">
+      <view wx:if="{{item.role !== 'user'}}" class="avatar"><image class="ip-av" src="/assets/img/IP.jpg" mode="aspectFit"/></view>
+      <view class="bubble {{item.role === 'user' ? 'b-mine' : ''}}">
+        <text wx:if="{{item.parts}}" class="msg-text" selectable><text wx:for="{{item.parts}}" wx:key="index" wx:for-item="part" class="{{part.maintenance ? 'fact-alert' : ''}}">{{part.text}}</text></text>
+        <text wx:else class="msg-text" selectable>{{item.text}}</text>
+        <view class="links" wx:if="{{item.links.length}}">
+          <view class="lk" wx:for="{{item.links}}" wx:key="spotId" wx:for-item="link" bindtap="openSpot" data-id="{{link.spotId}}"><text class="ic ic-xs ic-headphone ic-gap"></text>听讲解 · {{link.label}}</view>
+        </view>
+        <view class="sources" wx:if="{{item.sources.length}}">
+          <view>资料来源</view>
+          <view wx:for="{{item.sources}}" wx:key="index" wx:for-item="source" wx:for-index="si" bindtap="copySource" data-id="{{item.id}}" data-index="{{si}}">{{source.label}} · {{source.status === 'verified' && source.url ? '复制链接' : '待核实'}}</view>
+        </view>
+        <view wx:if="{{item.agentView}}" class="ai-card">
+          <view>{{item.agentView.layout === 'research' ? '资料与游览建议' : item.agentView.layout === 'plan' ? '行程方案' : item.agentView.layout === 'places' ? '地点推荐' : item.agentView.layout === 'trip' ? '我的行程' : item.agentView.layout === 'clarify' ? '补充条件' : '规划提示'}}</view>
+          <view wx:if="{{item.agentView.slots.days}}">{{item.agentView.slots.days.length}} 天 · {{item.agentView.slots.startDate || '日期待定'}}</view>
+          <view wx:if="{{item.agentView.slots.places}}">{{item.agentView.slots.places.length}} 个地点</view>
+          <view wx:for="{{item.agentView.slots.places}}" wx:key="id" wx:for-item="place">
+            <text>{{place.name}} · {{place.district}}</text>
+            <view class="jm-s-note">{{place.summary}}</view>
+            <view wx:if="{{place.maintenanceAlert}}" class="jm-s-note fact-alert">{{place.maintenanceAlert}}</view>
+            <view wx:elif="{{place.displayOpenHours}}" class="jm-s-note">{{place.displayOpenHours}}</view>
+          </view>
+
+          <button size="mini" bindtap="openAgent" data-id="{{item.id}}">{{item.agentView.layout === 'research' ? '查看建议' : item.agentView.layout === 'places' ? '查看详情' : item.agentView.layout === 'trip' ? '查看行程' : '打开规划'}}</button>
+
+        </view>
+          <block wx:if="{{item.isLastChat}}">
+            <button wx:for="{{item.choices}}" wx:key="*this" wx:for-item="choice" size="mini" bindtap="chooseAlternative" data-choice="{{choice}}" disabled="{{busy || pending}}">{{choice}}</button>
+          </block>
+        <view wx:if="{{item.draft}}" class="ai-card">
+          <view class="ac-title">{{item.draft.title}}</view>
+          <view wx:if="{{item.draft.target}}" class="ac-intro">修改预览 · {{item.draft.target.name}}<text wx:if="{{item.draft.scope.itemIndex}}"> · 地点 {{item.draft.scope.itemIndex}}</text></view>
+          <view wx:else class="ac-intro">{{item.draft.span === 0.5 ? '半天' : item.draft.span + ' 天'}} · {{item.savedTripId ? '已保存的行程草稿' : '尚未保存的行程草稿'}}</view>
+          <view wx:if="{{item.draft.scope}}" class="diff-box diff-before">
+            <view class="diff-head">
+              <text class="diff-title">原安排 · 第 {{item.draft.scope.day}} 天</text>
+              <text class="diff-tag">变更前</text>
+            </view>
+            <view wx:for="{{item.draft.before}}" wx:key="index" wx:for-item="original" class="diff-line diff-del">{{original.period}} · {{original.name}}<text wx:if="{{original.durationMinutes}}"> · {{original.durationMinutes}} 分钟</text><text wx:if="{{original.note}}"> · {{original.note}}</text></view>
+            <view wx:if="{{!item.draft.before.length}}" class="diff-line">当天暂无安排</view>
+          </view>
+          <view wx:for="{{item.draft.days}}" wx:key="day" wx:for-item="day" class="{{item.draft.target ? 'diff-box diff-after' : ''}}">
+            <view wx:if="{{item.draft.target}}" class="diff-head">
+              <text class="diff-title diff-title-after">第 {{day.day}} 天{{day.dateText ? ' · ' + day.dateText : ''}} · 新安排</text>
+              <text class="diff-tag diff-tag-after">待确认更新</text>
+            </view>
+            <view wx:else class="jm-label">第 {{day.day}} 天{{day.dateText ? ' · ' + day.dateText : ''}}</view>
+            <view wx:if="{{day.schedule.meals.length}}" class="jm-s-note">午餐 {{day.schedule.meals[0]}} · 晚餐 {{day.schedule.meals[1]}}</view>
+            <view class="tl-rail tl-rail-sm">
+              <block wx:for="{{day.rows}}" wx:key="index" wx:for-item="spot">
+                <view wx:if="{{spot.legText}}" class="tl-leg">
+                  <view class="tl-leg-dot"></view>
+                  <view class="leg-pill">{{spot.legText}}</view>
+                </view>
+                <view class="tl-node">
+                  <view class="tl-num">{{spot.seq}}</view>
+                  <view class="jm-spot">
+                    <view class="jm-s-main">
+                      <text class="jm-s-name">{{spot.isUserPlace ? (spot.mealLabel || spot.kindLabel) : spot.period}} · {{spot.name}}</text>
+                      <text wx:if="{{spot.plannedArrivalText}}" class="jm-s-note">{{spot.plannedArrivalText}}</text>
+                      <text class="jm-s-note">{{spot.timeText}}<text wx:if="{{spot.openText && spot.openClass !== 'unverified' && !spot.maintenanceAlert}}" class="open-badge open-{{spot.openClass}}">{{spot.openText}}</text></text>
+                      <text wx:if="{{spot.maintenanceAlert}}" class="jm-s-note fact-alert">{{spot.maintenanceAlert}}</text>
+                      <text wx:elif="{{spot.openNote && spot.openClass !== 'unverified'}}" class="jm-s-note">{{spot.openNote}}</text>
+                      <text wx:if="{{!spot.isUserPlace}}" class="jm-s-note">{{spot.district}} · 计划停留 {{spot.durationMinutes}} 分钟</text>
+                      <text wx:elif="{{spot.durationMinutes}}" class="jm-s-note">计划停留 {{spot.durationMinutes}} 分钟</text>
+                      <text wx:if="{{spot.suggestedDuration}}" class="jm-s-note">建议：{{spot.suggestedDuration}}</text>
+                      <text class="jm-s-note">{{spot.note}}</text>
+                      <button wx:if="{{spot.spotId}}" size="mini" bindtap="openSpot" data-id="{{spot.spotId}}"><text class="ic ic-xs ic-headphone ic-gap"></text>听讲解</button>
+                    </view>
+                  </view>
+                </view>
+              </block>
+            </view>
+          </view>
+          <view class="warning" wx:for="{{item.warnings}}" wx:key="*this" wx:for-item="warning">{{warning}}</view>
+          <block wx:if="{{item.savedTripId}}"><view class="ac-saved">✓ 已保存到我的行程</view><button size="mini" class="btn-primary" bindtap="openTrip" data-id="{{item.savedTripId}}">查看行程</button></block>
+          <block wx:else>
+            <view wx:if="{{stale[item.id]}}" class="warning">行程已有更新，请重新生成预览。</view>
+            <view wx:if="{{!item.draft.target && !(item.draft.conditions && item.draft.conditions.foodOnly)}}" class="ai-food-box">
+              <block wx:if="{{draftFoods[item.id] && draftFoods[item.id].open}}">
+                <view class="ai-food-head">
+                  <text class="jm-label" style="margin:0">沿途当地美食参考（可跳过）</text>
+                  <text class="ai-food-skip" bindtap="skipDraftFoods" data-id="{{item.id}}">暂不需要</text>
+                </view>
+                <view class="jm-s-note"><readable-text value="区域代表风味，非具体营业门店或导航坐标；不选也可直接保存行程。"/></view>
+                <view wx:if="{{draftFoods[item.id].loading}}" class="jm-s-note"><readable-text value="加载当地美食…"/></view>
+                <view wx:if="{{draftFoods[item.id].error}}" class="warning">{{draftFoods[item.id].error}}</view>
+                <view wx:for="{{draftFoods[item.id].days}}" wx:for-item="fday" wx:key="dayIndex" class="ai-food-day">
+                  <view class="jm-s-note" style="font-weight:700;color:#333"><readable-text value="{{fday.dayLabel}}"/></view>
+                  <view wx:if="{{fday.items.length}}" class="opts" style="margin-top:8rpx">
+                    <view wx:for="{{fday.items}}" wx:for-item="fi" wx:key="id"
+                      class="opt {{fi.checked ? 'on' : ''}}"
+                      bindtap="toggleDraftFood" data-id="{{item.id}}" data-di="{{fday.dayIndex}}" data-fid="{{fi.id}}">{{fi.name}}</view>
+                  </view>
+                  <view wx:else class="jm-s-note"><readable-text value="当天区域暂无收录美食主题"/></view>
+                </view>
+              </block>
+              <view wx:else class="ai-food-trigger" bindtap="loadDraftFoods" data-id="{{item.id}}">＋ 顺便挑选沿途当地美食参考（可跳过）</view>
+            </view>
+            <picker wx:if="{{!item.draft.target}}" mode="date" value="{{dates[item.id]}}" disabled="{{busy || pending || lockedDates[item.id]}}" bindchange="dateChange" data-id="{{item.id}}"><view class="date"><text class="ic ic-xs ic-calendar ic-gap"></text>出发日期：{{dates[item.id] || '点击选择'}}</view></picker>
+            <button type="primary" bindtap="saveDraft" data-id="{{item.id}}" disabled="{{busy || stale[item.id]}}">{{item.draft.target ? '确认应用修改' : '保存为行程'}}</button>
+          </block>
+          <button class="btn-ghost" bindtap="adjustDraft" data-id="{{item.id}}" disabled="{{busy || pending}}">再调整一下</button>
+        </view>
+      </view>
+    </view>
+    <view wx:if="{{plan && ready && !target}}" id="plan-card" class="ai-card plan-card">
+      <view class="ac-title">{{plan.status === 'ready' ? '请确认出游需求' : '还需要补充条件'}}</view>
+      <view class="jm-s-note" wx:for="{{plan.lines}}" wx:key="*this"><readable-text value="{{item}}"/></view>
+      <view wx:if="{{plan.spanBad}}" class="warning">时长超出支持范围，请选择半天至 3 天。</view>
+      <block wx:if="{{plan.status === 'clarify'}}">
+        <block wx:if="{{plan.needSpan}}">
+          <view class="jm-label">游玩时长</view>
+          <view class="opts"><view class="opt {{answers.span === o.v ? 'on' : ''}}" wx:for="{{spanOptions}}" wx:for-item="o" wx:key="v" bindtap="pickSpan" data-v="{{o.v}}">{{o.t}}</view></view>
+        </block>
+        <block wx:if="{{plan.needDate}}">
+          <view class="jm-label">出发日期</view>
+          <view class="opts">
+            <picker mode="date" value="{{answers.startDate || plan.defaultDate}}" bindchange="pickPlanDate"><view class="opt {{answers.startDate ? 'on' : ''}}">{{answers.startDate || '选择日期'}}</view></picker>
+            <view class="opt {{answers.datePending ? 'on' : ''}}" bindtap="pickDatePending">日期待定</view>
+          </view>
+        </block>
+        <block wx:if="{{plan.needTransport}}">
+          <view class="jm-label">交通方式</view>
+          <view class="opts"><view class="opt {{answers.transport === o.v ? 'on' : ''}}" wx:for="{{transportOptions}}" wx:for-item="o" wx:key="v" bindtap="pickTransport" data-v="{{o.v}}">{{o.t}}</view></view>
+        </block>
+        <view class="origin-box">
+          <view class="jm-label">出发点（可选，用于顺路排站和地图预演）</view>
+          <view class="opts">
+            <view class="opt {{answers.origin === '当前定位' ? 'on' : ''}}" bindtap="locatePlanOrigin">当前定位</view>
+            <view class="opt {{answers.origin === p.name ? 'on' : ''}}" wx:for="{{originPresets}}" wx:for-item="p" wx:key="name" wx:for-index="oi" bindtap="pickOriginPreset" data-i="{{oi}}">{{p.name}}</view>
+            <view wx:if="{{answers.origin}}" class="opt" bindtap="clearPlanOrigin">清除</view>
+          </view>
+          <view class="origin-search-row">
+            <input class="origin-ipt" placeholder="或搜酒店/商圈作为出发点" value="{{originQuery}}" bindinput="onOriginInput" disabled="{{busy || pending}}" />
+            <button size="mini" class="btn-ghost origin-search-btn" bindtap="searchPlanOrigin" loading="{{originSearching}}" disabled="{{busy || pending || originSearching}}">搜索</button>
+          </view>
+          <view wx:if="{{answers.origin}}" class="jm-s-note" style="color:#1b507a">已选出发点：{{answers.origin}}</view>
+          <view wx:if="{{originTip}}" class="jm-s-note" style="color:#9c3d1e">{{originTip}}</view>
+          <view wx:if="{{originResults.length}}" class="origin-results">
+            <view wx:for="{{originResults}}" wx:for-item="res" wx:key="id" wx:for-index="ri" class="origin-res-item" bindtap="chooseOriginCandidate" data-i="{{ri}}">
+              <view class="origin-res-name">{{res.name}}</view>
+              <view class="origin-res-addr">{{res.address || res.district}}</view>
+            </view>
+          </view>
+        </view>
+        <view wx:if="{{clarifyTip}}" class="warning">{{clarifyTip}}</view>
+        <view class="jm-s-note" style="margin-top:14rpx"><readable-text value="出发点可不填。核对出游条件后再生成行程草稿。"/></view>
+        <button type="primary" bindtap="submitClarify" disabled="{{busy || (plan.needSpan && !answers.span) || (plan.needDate && !answers.startDate && !answers.datePending) || (plan.needTransport && !answers.transport)}}">核对出游条件</button>
+      </block>
+      <block wx:else>
+        <view class="opts" style="margin-top:14rpx">
+          <view class="opt {{wantFoodRecommend ? 'on' : ''}}" bindtap="toggleWantFood">顺便展示沿途当地美食参考（可跳过）</view>
+        </view>
+        <button type="primary" bindtap="confirmPlan" disabled="{{busy}}"><text class="ic ic-xs ic-sparkle-w ic-gap"></text>确认生成</button>
+        <button class="btn-ghost" bindtap="editPlan" disabled="{{busy || pending}}">修改条件</button>
+      </block>
+    </view>
+    <view wx:if="{{busy}}" class="status">正在处理，请稍候…</view>
+    </block>
+<view wx:if="{{!chatOpen}}" class="home-tools"><view class="home-section-title">旅行百宝箱<text>出发前，再添一点灵感</text></view><view class="home-tool-grid">
+<view class="home-tool pref-card" bindtap="goQuiz"><view class="tool-icon"><text class="ic ic-sliders"></text></view><view class="tool-name">喜好偏好</view><view class="tool-description"><readable-text value="告诉我你喜欢的旅行方式"/></view><text class="tool-arrow">↗</text></view>
+<view class="home-tool dialect-card" bindtap="openDialect"><view class="tool-icon"><text class="ic ic-headphone"></text></view><view class="tool-name">方言对话</view><view class="tool-description"><readable-text value="实地参访，面对面翻译交流"/></view><text class="tool-arrow">↗</text></view>
+<view class="home-tool tool-tone-{{index}}" wx:for="{{tools}}" wx:key="url" bindtap="tapTool" data-url="{{item.url}}"><view class="tool-icon"><text class="ic {{item.icon}}"></text></view><view class="tool-name">{{item.name}}</view><view class="tool-description"><readable-text value="{{item.description}}"/></view><text class="tool-arrow">↗</text></view></view>
+</view>
+    <view class="msg-pad" id="chat-bottom"></view>
+  </scroll-view>
+  <view wx:if="{{showLatest && msgs.length}}" class="latest-float" bindtap="goLatest">↓ 回到最新</view>
+  </view>
+  <view wx:if="{{foodSync}}" class="operation-error"><text class="op-err-text">{{foodSync.error}}</text><view class="op-err-acts"><button wx:if="{{foodSync.canRetry}}" size="mini" bindtap="retryFoodSync" disabled="{{busy}}">{{foodSync.uncertain ? '重试确认同步' : '重试同步美食'}}</button><button size="mini" bindtap="openSavedTrip" data-id="{{foodSync.tripId}}" disabled="{{busy}}">查看行程</button></view></view>
+  <view wx:if="{{operationError}}" class="operation-error"><text class="op-err-text">{{operationError}}</text><button size="mini" class="op-err-btn" bindtap="retry" disabled="{{busy}}">{{retryLabel || '重试'}}</button></view>
+  <view wx:if="{{chatOpen}}" class="input-bar">
+    <textarea focus="{{chatInputFocus}}" class="ipt" auto-height maxlength="1000" placeholder="问问江门，或描述希望怎样调整行程" value="{{input}}" disabled="{{busy || pending}}" adjust-position="{{false}}" show-confirm-bar="{{false}}" bindfocus="inputFocus" bindblur="inputBlur" bindkeyboardheightchange="keyboardHeightChange" bindinput="onInput" />
+    <button size="mini" class="btn-primary" bindtap="send" disabled="{{busy || loading || !ready}}">发送</button>
+  </view>
+
+  <view class="history-mask" wx:if="{{showHistory}}" bindtap="closeHistory">
+    <view class="history-panel" catchtap="keepHistoryOpen">
+      <block wx:if="{{viewingArchive}}">
+        <view class="history-heading"><text class="history-back" bindtap="closeArchive">‹ 返回</text><text class="history-arc-title">{{viewingArchive.title}}</text><button size="mini" class="history-close" bindtap="closeHistory">关闭</button></view>
+        <view class="history-description">{{viewingArchive.timeText}} 的对话记录（仅文字摘要）</view>
+        <scroll-view class="history-list" scroll-y>
+          <view class="history-arc-msg {{m.role === 'user' ? 'history-arc-user' : ''}}" wx:for="{{viewingArchive.items}}" wx:for-item="m" wx:key="index">
+            <view class="history-arc-role">{{m.role === 'user' ? '我' : '小Goo'}}</view>
+            <text class="history-arc-text" selectable>{{m.text}}</text>
+          </view>
+        </scroll-view>
+      </block>
+      <block wx:else>
+        <view class="history-heading"><text>历史对话</text><button size="mini" class="history-close" bindtap="closeHistory">关闭</button></view>
+        <view class="history-description">当前对话可点击直达对应消息；点击「新对话」前的记录会归档在下方。</view>
+        <scroll-view class="history-list" scroll-y>
+          <view wx:if="{{!historyEntries.length && !archivedChats.length}}" class="history-empty">{{ready ? '还没有对话，先和小Goo聊聊吧。' : '当前没有可查看的消息，请稍后重试。'}}</view>
+          <block wx:if="{{historyEntries.length}}">
+            <view class="history-group-title">当前对话</view>
+            <view class="history-item" wx:for="{{historyEntries}}" wx:key="id" bindtap="selectHistory" data-id="{{item.id}}"><view class="history-question">{{item.title}}</view><view class="history-preview"><readable-text value="{{item.preview}}"/></view><text class="history-jump">回到此处 ›</text></view>
+          </block>
+          <block wx:if="{{archivedChats.length}}">
+            <view class="history-group-title">更早的对话</view>
+            <view class="history-item" wx:for="{{archivedChats}}" wx:key="id" bindtap="openArchive" data-id="{{item.id}}"><view class="history-question">{{item.title}}</view><view class="history-preview"><readable-text value="{{item.preview}}"/></view><text class="history-jump">{{item.timeText}} · 查看完整记录 ›</text></view>
+          </block>
+        </scroll-view>
+      </block>
+    </view>
+  </view>
+  <view class="mask" wx:if="{{showNotice}}"><view class="notice">
+    <view class="n-title">使用旅行助手前</view>
+    <view class="n-body">回答由 AI 生成，仅供参考，出行信息以景区现场公告为准。问题、回答与草稿会保存在云端，恢复最近 50 条；你可随时清空历史。回答使用最近 10 条上下文；助手会结合近期对话和当前或所选草稿理解问题。提问时会向云端发送你选择的受支持偏好标签，调整已有行程时会发送该行程路线。Agent 可按你的需求查询本人创建的行程、账单和清单，相关资料将用于生成本次回答。请勿输入敏感个人信息。</view>
+    <view class="n-link" bindtap="about">查看隐私与数据说明</view>
+    <button bindtap="closeNotice">我已了解</button>
+  </view></view>
+</view>

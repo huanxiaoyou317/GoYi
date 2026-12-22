@@ -1,0 +1,76 @@
+<view class="stage">
+  <view wx:if="{{error}}" class="center-card">
+    <text class="card-text">{{error}}</text>
+    <button size="mini" class="replay-btn" bindtap="retry">重新加载</button>
+  </view>
+  <view wx:elif="{{loading}}" class="center-card">
+    <text class="card-text">正在准备行程预演…</text>
+  </view>
+  <view wx:elif="{{empty}}" class="center-card">
+    <text class="card-text">当前行程暂无可展示的景点路线（纯美食主题可在行程中搜索具体餐厅或添加景点后再预演）</text>
+  </view>
+  <block wx:else>
+    <map
+      id="filmMap"
+      class="map"
+      longitude="{{center.longitude}}"
+      latitude="{{center.latitude}}"
+      scale="{{scale}}"
+      skew="{{skew}}"
+      markers="{{markers}}"
+      polyline="{{lines}}"
+      enable-3D="{{true}}"
+      enable-building="{{true}}"
+      enable-overlooking="{{true}}"
+      enable-rotate="{{false}}"
+      show-location="{{false}}"
+      bindinterpolatepoint="onInterpolatePoint"
+    />
+    <view class="hud-top">
+      <view class="pill">
+        <text wx:if="{{statusDay}}" class="pill-day">{{statusDay}}</text>
+        <text class="pill-text">{{statusText}}</text>
+      </view>
+    </view>
+    <view wx:if="{{segment}}" class="hud-segment">
+      <view class="segment-card segment-{{segmentState}}">
+        <view class="segment-route">
+          <text class="segment-stop">{{segment.from}}</text>
+          <text class="segment-arrow">→</text>
+          <text class="segment-stop">{{segment.to}}</text>
+        </view>
+        <view class="segment-estimate">{{segment.estimate}}</view>
+      </view>
+    </view>
+    <view class="hud-origin">
+      <button class="origin-fab" bindtap="openOriginPanel">{{originLabel ? '起点：' + originLabel : '设出发点'}}</button>
+    </view>
+    <view wx:if="{{finished}}" class="hud-bottom">
+      <button class="replay-btn" bindtap="replay">重新播放</button>
+    </view>
+    <view wx:if="{{showOriginPanel}}" class="origin-mask" bindtap="closeOriginPanel">
+      <view class="origin-sheet" catchtap="noop">
+        <view class="origin-head">
+          <text class="origin-title">设置路线预演出发点</text>
+          <text class="origin-close" bindtap="closeOriginPanel">关闭</text>
+        </view>
+        <view class="origin-chips">
+          <view class="origin-chip origin-chip-primary" bindtap="locateOrigin">使用当前定位</view>
+          <view wx:for="{{originPresets}}" wx:key="name" wx:for-index="oi" class="origin-chip" bindtap="pickOriginPreset" data-i="{{oi}}">{{item.name}}</view>
+          <view wx:if="{{originLabel}}" class="origin-chip origin-chip-clear" bindtap="clearCustomOrigin">清除出发点</view>
+        </view>
+        <view class="origin-search">
+          <input class="origin-input" placeholder="输入出发地名称（如酒店、车站）" value="{{originQuery}}" bindinput="onOriginInput" />
+          <button size="mini" class="origin-search-btn" bindtap="searchOrigin" loading="{{originSearching}}" disabled="{{originSearching}}">搜索</button>
+        </view>
+        <view wx:if="{{originError}}" class="origin-err">{{originError}}</view>
+        <scroll-view wx:if="{{originResults.length}}" scroll-y class="origin-list">
+          <view wx:for="{{originResults}}" wx:key="id" wx:for-index="ri" class="origin-row" bindtap="chooseOriginCandidate" data-i="{{ri}}">
+            <view class="origin-row-name">{{item.name}}</view>
+            <view class="origin-row-addr">{{item.address || item.district}}</view>
+          </view>
+        </scroll-view>
+      </view>
+    </view>
+  </block>
+</view>

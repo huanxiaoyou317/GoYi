@@ -1,0 +1,14 @@
+page { background: #f5f7fa; color: #213345; }
+.page { padding: 36rpx 32rpx 80rpx; line-height: 1.65; font-size: 29rpx; }
+.title { font-size: 44rpx; font-weight: 700; line-height: 1.3; margin: 12rpx 0; }
+.section { margin-top: 32rpx; font-weight: 700; font-size: 34rpx; }
+.place { background: #fff; border-radius: 18rpx; padding: 26rpx; margin: 18rpx 0; }
+.place-head { display: flex; align-items: baseline; justify-content: space-between; font-weight: 650; }
+.meta, .district, .source { color: #526473; font-size: 25rpx; }
+.explanation { margin: 14rpx 0; border-left: 5rpx solid #3b9fe8; padding-left: 15rpx; }
+.notice, .picker, .status { margin: 16rpx 0; padding: 14rpx 18rpx; background: #fff5e0; border-radius: 10rpx; }
+.source, button { margin: 14rpx 0; }
+.picker, .status { background: #e6f3fc; }
+.choices { display: flex; gap: 14rpx; flex-wrap: wrap; }
+
+.fact-alert { color: #ad2525; }

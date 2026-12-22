@@ -1,0 +1,86 @@
+const {test}=require('node:test')
+const assert=require('node:assert/strict')
+const {collectModel,describe}=require('../../cloudfunctions/api/shared/planning')
+const {enrichDraft}=require('../../cloudfunctions/api/shared/itinerary')
+const previous={region:'蓬江区',span:1,startDate:'2026-12-01',transport:'drive',origin:'旧出发地',notes:'旧备注',preferences:{family:true}}
+const parse=(decision,form={},before=previous)=>collectModel(before,decision,form,undefined,'summary')
+const two={intent:'resize',totalDays:2}
+const daily=(day,...regions)=>({day,regions})
+
+
+test('replanning discards old conditions without resetting conversation; ordinary edits retain unchanged fields',()=>{
+  const reset=parse({restart:true,totalDays:2})
+  assert.equal(reset.status,'clarify')
+  assert.deepEqual(reset.missing,['startDate','transport'])
+  assert.equal(reset.conditions.region,'江门全市')
+  assert.equal(reset.conditions.origin,undefined)
+  assert.equal(reset.conditions.notes,undefined)
+  assert.equal(reset.conditions.preferences.family,false)
+  const edit=parse(two)
+  assert.equal(edit.conditions.startDate,previous.startDate)
+  assert.equal(edit.conditions.transport,'drive')
+  assert.deepEqual(edit.inherited,['startDate','transport'])
+  assert.equal(parse(two).conditions.startDate,previous.startDate)
+  assert.equal(parse(two,{restart:true}).status,'clarify')
+  assert.throws(()=>parse(two,{restart:'yes'}),e=>e.safeCode==='INVALID_INPUT')
+})
+
+test('explicit pending conditions cannot silently inherit; date undecided remains a supported choice',()=>{
+  assert.deepEqual(parse({fields:{unset:['startDate','transport']}}).missing,['startDate','transport'])
+  const pending=parse({fields:{startDate:null,transport:'transit'}})
+  assert.equal(pending.status,'ready')
+  assert.equal(pending.conditions.startDate,null)
+  assert.equal(pending.conditions.transport,'transit')
+  assert.equal(describe(pending).includes('日期待定'),true)
+})
+
+test('multiple regions and day-specific regions survive follow-ups, appear in summary and constrain output',()=>{
+  const first=parse({restart:true,totalDays:2,fields:{dayRegions:[daily(1,'蓬江区'),daily(2,'新会区')],startDate:'2026-12-02',transport:'drive'}})
+  assert.equal(first.conditions.regions,undefined,'daily constraints must not invent a whole-trip region limit')
+  assert.equal(first.conditions.region,'江门全市')
+  assert.deepEqual(first.conditions.dayRegions,[{day:1,region:'蓬江区'},{day:2,region:'新会区'}])
+  assert.match(describe(first),/第1天.*蓬江区.*第2天.*新会区/)
+  const next=parse({fields:{transport:'transit'}},{},first.conditions)
+  assert.deepEqual(next.conditions.dayRegions,first.conditions.dayRegions)
+  const route=regions=>({warnings:[],draft:{days:regions.map((district,i)=>({day:i+1,items:[{poiId:district==='蓬江区'?'changdi':district==='新会区'?'chencun':'zilicun',district,name:'地点',period:'下午',durationMinutes:60}]}))}})
+  assert.doesNotThrow(()=>enrichDraft(route(['蓬江区','新会区']),next.conditions))
+  assert.throws(()=>enrichDraft(route(['新会区','蓬江区']),next.conditions),e=>e.safeCode==='AI_INVALID_OUTPUT')
+  const general=parse({...two,fields:{regions:['蓬江区','新会区'],transport:'drive',startDate:null}},{},undefined)
+  assert.throws(()=>enrichDraft(route(['开平市','新会区']),general.conditions),e=>e.safeCode==='AI_INVALID_OUTPUT')
+  const broaden=parse({fields:{region:'江门全市'}},{},first.conditions)
+  assert.equal(broaden.conditions.regions,undefined)
+  assert.equal(broaden.conditions.dayRegions,undefined)
+  const shorter=parse({intent:'resize',totalDays:1},{},first.conditions)
+  assert.equal(shorter.status,'clarify')
+  assert.ok(shorter.issues.includes('REGION_DAY_OUT_OF_RANGE'))
+  const longer=parse({intent:'resize',totalDays:3},{},first.conditions)
+  assert.equal(longer.conditions.regions,undefined,'extra days must not inherit a whole-trip region limit from a complete two-day map')
+  assert.doesNotThrow(()=>enrichDraft(route(['蓬江区','新会区','开平市']),longer.conditions))
+})
+
+test('adding one daily constraint retains an explicit whole-trip region limit',()=>{
+  const first=parse({...two,fields:{regions:['蓬江区','新会区'],transport:'drive',startDate:null}},{},undefined)
+  const next=parse({fields:{dayRegions:[daily(1,'蓬江区')]}},{},first.conditions)
+  assert.deepEqual(next.conditions.regions,['蓬江区','新会区'])
+  assert.deepEqual(next.conditions.dayRegions,[{day:1,region:'蓬江区'}])
+  assert.throws(()=>enrichDraft({warnings:[],draft:{days:[{day:2,items:[{district:'开平市'}]}]}},next.conditions),e=>e.safeCode==='AI_INVALID_OUTPUT')
+  const conflicting=parse({fields:{dayRegions:[daily(2,'开平市')]}},{},next.conditions)
+  assert.equal(conflicting.status,'clarify')
+  assert.ok(conflicting.issues.includes('REGION_CONFLICT'))
+})
+
+test('a whole-trip limit before the first daily clause is retained in a single message',()=>{
+  const result=parse({restart:true,totalDays:2,fields:{regions:['蓬江区','新会区'],dayRegions:[daily(1,'蓬江区')],transport:'drive',startDate:null}})
+  assert.deepEqual(result.conditions.regions,['蓬江区','新会区'])
+  assert.throws(()=>enrichDraft({warnings:[],draft:{days:[{day:2,items:[{district:'开平市'}]}]}},result.conditions),e=>e.safeCode==='AI_INVALID_OUTPUT')
+})
+
+test('multiple regions on one day remain visible and are allowed on that day',()=>{
+  const planning=parse({restart:true,totalDays:2,fields:{dayRegions:[daily(1,'蓬江区','新会区'),daily(2,'开平市')],transport:'drive',startDate:null}})
+  assert.deepEqual(planning.conditions.dayRegions[0].regions,['蓬江区','新会区'])
+  assert.match(describe(planning),/第1天：蓬江区、新会区/)
+  const route=()=>({warnings:[],draft:{days:[{day:1,items:[{poiId:'changdi',district:'蓬江区',period:'下午',durationMinutes:60},{poiId:'chencun',district:'新会区',period:'下午',durationMinutes:60}]},{day:2,items:[{poiId:'zilicun',district:'开平市',period:'下午',durationMinutes:60}]}]}})
+  assert.doesNotThrow(()=>enrichDraft(route(),planning.conditions))
+  const bad=route();bad.draft.days[0].items[1].district='台山市'
+  assert.throws(()=>enrichDraft(bad,planning.conditions),e=>e.safeCode==='AI_INVALID_OUTPUT')
+})

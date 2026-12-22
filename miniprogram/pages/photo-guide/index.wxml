@@ -1,0 +1,23 @@
+<view class="guide">
+  <view class="label">GO 邑　/　五邑实景导览</view>
+  <view class="title">拍下眼前风景，听见五邑故事</view>
+  <image wx:if="{{path}}" src="{{path}}" mode="aspectFit" />
+  <view wx:else class="intro">把建筑和周围环境一起拍进来。没有牌匾也可以试试。</view>
+  <view class="row">
+    <button data-source="camera" bindtap="pick" disabled="{{!!busy}}">{{path?'重新拍摄':'拍照'}}</button>
+    <button class="light" data-source="album" bindtap="pick" disabled="{{!!busy}}">从相册选</button>
+  </view>
+  <button wx:if="{{path && !result && !busy}}" bindtap="recognize">{{error?'重试识别':'识别并生成讲解'}}</button>
+  <view class="note" wx:if="{{busy}}">{{busy}}</view>
+  <view class="error" wx:if="{{error}}">{{error}}</view>
+  <view class="card" wx:if="{{result}}">
+    <view class="name">{{result.name || '画面解读'}}</view>
+    <block wx:if="{{result.scope==='jiangmen'}}">
+      <view class="row"><button class="{{lang==='yue'?'':'light'}}" data-lang="yue" bindtap="language">粤语</button><button class="{{lang==='zh'?'':'light'}}" data-lang="zh" bindtap="language">普通话</button></view>
+      <button bindtap="play" loading="{{player==='loading'}}">{{player==='playing'?'暂停':player==='paused'?'继续播放':player==='loading'?'正在合成':'播放讲解'}}</button>
+    </block>
+    <view class="body">{{result.message}}</view>
+    <block wx:if="{{result.place && result.place.summary!==result.message}}"><view class="label">本地资料 · {{result.place.district}}</view><view class="body">{{result.place.summary}}</view></block>
+    <view class="note">AI 识别与讲解仅供参考，请以现场说明为准。</view>
+  </view>
+</view>

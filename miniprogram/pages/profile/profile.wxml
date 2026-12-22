@@ -1,0 +1,41 @@
+<view class="page safe-bottom">
+  <!-- 头像区 -->
+  <view class="me">
+    <view class="av-frame"><image class="me-av" src="/assets/img/IP.jpg" mode="aspectFill"/></view>
+    <view class="me-name" bindtap="editName">{{displayName}}<text wx:if="{{connected}}" class="ic ic-xs ic-edit" style="margin-left:10rpx"></text></view><view class="sub" style="margin-top:6rpx"><readable-text value="{{connection}}"/></view>
+  </view>
+
+  <view wx:if="{{editingName && connected}}" class="card">
+    <view class="h2">修改显示名</view><input value="{{nameDraft}}" maxlength="20" bindinput="nameInput" disabled="{{nameSaving}}" />
+    <view wx:if="{{nameError}}" class="sub"><readable-text value="{{nameError}}"/></view>
+    <view class="row" style="gap:16rpx;margin-top:16rpx"><button class="grow" type="primary" bindtap="saveName" loading="{{nameSaving}}" disabled="{{nameSaving}}">保存</button><button class="grow btn-ghost" bindtap="cancelName" disabled="{{nameSaving}}">取消</button></view>
+  </view>
+  <!-- 菜单 -->
+  <view class="card menu">
+    <view class="m-item" wx:for="{{menus}}" wx:key="name" bindtap="tapMenu" data-k="{{item.name}}">
+      <view class="stamp-box-sm" style="margin-right:22rpx"><text class="ic {{item.ic}}"></text></view>
+      <text class="grow mi-name">{{item.name}}</text>
+      <text class="mi-arrow">›</text>
+    </view>
+  </view>
+
+  <!-- 说明与关于 -->
+  <view class="card menu">
+    <view class="m-item" wx:for="{{aboutMenus}}" wx:key="name" bindtap="tapMenu" data-k="{{item.name}}">
+      <view class="stamp-box-sm" style="margin-right:22rpx"><text class="ic {{item.ic}}"></text></view>
+      <text class="grow mi-name">{{item.name}}</text>
+      <text class="mi-arrow">›</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="h2">隐私与数据</view>
+    <view class="sub"><readable-text value="确认后清除本机缓存；云端收到请求后撤销访问并分批清理。断网时云端结果未确认，可恢复网络后继续。清理期间不能创建或修改内容。"/></view>
+    <view wx:if="{{photoCleanup}}">{{photoCleanup}}<button bindtap="resumePhotoCleanup" disabled="{{clearBusy || cleanupBusy}}" loading="{{cleanupBusy}}">继续清理已删除内容</button></view>
+    <view wx:if="{{clearMessage}}">{{clearMessage}}</view>
+    <view wx:if="{{clearError}}">{{clearError}}</view>
+    <button wx:if="{{clearError}}" type="warn" bindtap="resumeClear" disabled="{{clearBusy}}" loading="{{clearBusy}}">继续清理</button>
+    <button wx:else type="warn" bindtap="clearData" disabled="{{clearBusy}}" loading="{{clearBusy}}">清除我的数据</button>
+  </view>
+  <view class="foot sub"><readable-text value="Go 邑 · 五邑影视粤语导览与行程助手"/></view>
+</view>

@@ -1,0 +1,47 @@
+.page { padding-top: 20rpx; }
+.dog { margin: 0 40rpx 10rpx 0; }
+.dog-ip { width: 96rpx; height: 96rpx; border-radius: 18rpx; display: block; margin-left: auto; }
+
+.f-row {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 0;
+  border-bottom: 2rpx solid #F7F8FA;
+}
+.f-label { width: 204rpx; flex-shrink: 0; white-space: nowrap; color: #666; }
+.f-small { font-size:26rpx;  line-height:1.6; letter-spacing:0.4rpx;}
+.f-arrow { color: #C9D2DA; font-size: 30rpx; }
+.f-col { padding: 20rpx 0 24rpx; }
+.f-input {
+  width: 100%;
+  height: 84rpx;
+  line-height: 84rpx;
+  box-sizing: border-box;
+  background: #F7F8FA;
+  border-radius: 16rpx;
+  padding: 0 24rpx;
+  font-size: 28rpx;
+  color: #1F2937;
+}
+.add-r {
+  background: #E8F4FB;
+  color: #2E86D9;
+  border-radius: 999rpx;
+  padding: 10rpx 26rpx;
+  font-size:26rpx;
+  font-weight: 600;
+ line-height:1.6; letter-spacing:0.4rpx;}
+.empty { text-align: center; color: #999; padding: 30rpx 0; }
+
+.r-item {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 20rpx;
+  border-radius: 20rpx;
+  margin-bottom: 16rpx;
+  background: #F7F8FA;
+}
+.r-item.r-on { background: #DFF1FB; }
+.r-plan { font-weight: 700; }
+.r-del { margin-left: 16rpx; font-size: 30rpx; }
+.tip-card { background: #FDF6DC; }

@@ -1,0 +1,8 @@
+<view class="page">
+ <view class="eyebrow">GO 邑 · 出行工具</view><view class="title">{{title}}</view><view class="intro"><readable-text value="{{kind === 'bill' ? '选一段行程，记录支出、查看分类统计和剩余预算。' : '选一段行程，整理必带物品，逐项确认是否准备齐全。'}}"/></view>
+ <view wx:if="{{kind === 'packing'}}" class="hint"><text class="ic ic-bag"></text><view class="hint-copy"><readable-text value="进入清单后，可导入证件、数码、衣物、洗护等 30 项常用模板，也可按需添加物品。"/></view></view>
+ <view class="section-title">选择我的行程</view>
+ <view wx:if="{{loading}}" class="state">正在读取行程…</view><view wx:elif="{{error}}" class="state error">{{error}}<button size="mini" bindtap="load">重试</button></view>
+ <view wx:elif="{{!items.length}}" class="state"><view>先创建一段旅程吧</view><view class="empty-note">{{kind === 'bill' ? '每笔账单都会归入对应行程。' : '每段旅程都有独立的出行清单。'}}</view><button bindtap="create">新建行程</button></view>
+ <view class="trip-card" wx:for="{{items}}" wx:key="id" bindtap="open" data-id="{{item.id}}"><view class="trip-main"><view class="trip-name"><readable-text value="{{item.name}}"/></view><view class="trip-meta">{{item.city}} · {{item.startDate || '日期待补充'}} · {{item.daysCount}} 天</view></view><text class="trip-action">{{kind === 'bill' ? '看账单' : '备行李'}} ›</text></view>
+</view>

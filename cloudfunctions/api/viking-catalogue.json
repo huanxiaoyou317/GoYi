@@ -1,0 +1,6158 @@
+[
+  {
+    "kind": "food",
+    "pointOrder": 102,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "店铺、食材和出品以商家当日信息为准。",
+    "id": "baihe-dumplings",
+    "name": "百合饺子",
+    "district": "开平市",
+    "tags": [
+      "饺子",
+      "小吃"
+    ],
+    "summary": "开平百合镇北郊路的小吃，饺子小巧，皮薄透亮。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：江门特色美食街区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3135210.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：江门特色美食街区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3135210.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/baihe-dumplings.md",
+    "body": "# 百合饺子\n\n开平百合镇北郊路的小吃，饺子小巧，皮薄透亮。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 88,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "chaolian-roast-goose",
+    "name": "潮连烧鹅",
+    "district": "蓬江区",
+    "tags": [
+      "潮连烧鹅"
+    ],
+    "summary": "潮连地方烧鹅，报道介绍用荔枝木烤制。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：潮连烧鹅相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3565713.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：潮连烧鹅相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3565713.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/chaolian-roast-goose.md",
+    "body": "# 潮连烧鹅\n\n潮连地方烧鹅，报道介绍用荔枝木烤制。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 81,
+    "id": "chenpiyan",
+    "sources": [
+      {
+        "label": "江门市商务局：新会陈皮宴等地方菜",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmsswj/zwgk/sjfb/content/post_2969280.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市商务局：新会陈皮宴等地方菜",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmsswj/zwgk/sjfb/content/post_2969280.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "name": "陈皮宴 · 柑普茶",
+    "district": "新会区",
+    "cat": "food",
+    "tags": [
+      "陈皮",
+      "手信",
+      "柑普茶"
+    ],
+    "summary": "新会陈皮宴是江门地方特色菜主题，将陈皮用于餐饮；具体餐厅、菜式与价格需另行核实。",
+    "tip": "选定具体商家后核对菜单、餐位与价格，不保证未核实的试吃或优惠。",
+    "uri": "viking://resources/goyi/foods/chenpiyan.md",
+    "body": "# 陈皮宴 · 柑普茶\n\n新会陈皮宴是江门地方特色菜主题，将陈皮用于餐饮；具体餐厅、菜式与价格需另行核实。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 103,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "chikan-claypot-rice",
+    "name": "赤坎煲仔饭",
+    "district": "开平市",
+    "tags": [
+      "赤坎煲仔饭"
+    ],
+    "summary": "开平赤坎镇的地方饭食，可和骑楼游览同程安排。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：赤坎煲仔饭相关资料",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3133/post_3133126.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：赤坎煲仔饭相关资料",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3133/post_3133126.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/chikan-claypot-rice.md",
+    "body": "# 赤坎煲仔饭\n\n开平赤坎镇的地方饭食，可和骑楼游览同程安排。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 104,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "chikan-tofu",
+    "name": "赤坎马仔豆腐角",
+    "district": "开平市",
+    "tags": [
+      "赤坎马仔豆腐角"
+    ],
+    "summary": "开平赤坎地方小吃，曾在江门乡村文旅嘉年华亮相。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：赤坎马仔豆腐角相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_3559733.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：赤坎马仔豆腐角相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_3559733.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/chikan-tofu.md",
+    "body": "# 赤坎马仔豆腐角\n\n开平赤坎地方小吃，曾在江门乡村文旅嘉年华亮相。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 79,
+    "id": "duruanliangua",
+    "sources": [
+      {
+        "label": "江门市政府：杜阮凉瓜等侨乡美食",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3112301.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：杜阮凉瓜等侨乡美食",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3112301.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "name": "杜阮凉瓜",
+    "district": "蓬江区",
+    "cat": "food",
+    "tags": [
+      "凉瓜",
+      "时令",
+      "凉瓜宴"
+    ],
+    "summary": "杜阮凉瓜是江门地方特色食材，可用于凉瓜主题菜肴；本条不是已核实的餐厅地址。",
+    "tip": "选定具体餐厅后再确认菜单、时令供应与价格。",
+    "uri": "viking://resources/goyi/foods/duruanliangua.md",
+    "body": "# 杜阮凉瓜\n\n杜阮凉瓜是江门地方特色食材，可用于凉瓜主题菜肴；本条不是已核实的餐厅地址。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 108,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "enping-flatbread",
+    "name": "恩平烧饼",
+    "district": "恩平市",
+    "tags": [
+      "恩平烧饼"
+    ],
+    "summary": "恩平地方小吃，米仓村簕菜文化创意园的文旅介绍列有烧饼制作体验。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：恩平烧饼相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：恩平烧饼相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/enping-flatbread.md",
+    "body": "# 恩平烧饼\n\n恩平地方小吃，米仓村簕菜文化创意园的文旅介绍列有烧饼制作体验。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 85,
+    "id": "enping-laifen",
+    "name": "恩平濑粉",
+    "district": "恩平市",
+    "tags": [
+      "濑粉",
+      "米食"
+    ],
+    "summary": "恩平地方传统粉食，以软韧的口感为特点；本条不指代某一家粉店。",
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "sources": [
+      {
+        "label": "江门市政府：江门揾食宝典（2024年7月）",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3137985.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：江门揾食宝典（2024年7月）",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3137985.html",
+        "verifiedOn": "2026-12-01"
+      }
+    },
+    "tip": "这是美食类别，不是餐厅推荐。请在其他App选定商家，再确认地址、菜单、食材与营业安排；有忌口或过敏时向商家核对。",
+    "uri": "viking://resources/goyi/foods/enping-laifen.md",
+    "body": "# 恩平濑粉\n\n恩平地方传统粉食，以软韧的口感为特点；本条不指代某一家粉店。\n\n牛江镇出产的牛江濑粉是当地传统米制品。 [补充资料来源](https://www.jiangmen.gov.cn/newzjqx/lyzy/mytc/content/post_3548644.html)"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 97,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "guishui-rice-noodles",
+    "name": "桂水濑粉",
+    "district": "台山市",
+    "tags": [
+      "濑粉",
+      "米食"
+    ],
+    "summary": "台山台城街道桂水村的传统米食。可与桂水村侨韵老街和田园游览一起了解。",
+    "sources": [
+      {
+        "label": "江门市政府：桂水村与桂水濑粉",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/tszx/content/post_3377176.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：桂水村与桂水濑粉",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/tszx/content/post_3377176.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/guishui-rice-noodles.md",
+    "body": "# 桂水濑粉\n\n台山台城街道桂水村的传统米食。可与桂水村侨韵老街和田园游览一起了解。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 91,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "gujing-wonton",
+    "name": "古井云吞",
+    "district": "新会区",
+    "tags": [
+      "古井云吞"
+    ],
+    "summary": "新会古井镇地方小吃。 曾列入新会区名小吃评选公示。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：古井云吞相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：古井云吞相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/gujing-wonton.md",
+    "body": "# 古井云吞\n\n新会古井镇地方小吃。 曾列入新会区名小吃评选公示。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 78,
+    "id": "gujingshae",
+    "sources": [
+      {
+        "label": "江门市政府：古井烧鹅等侨乡美食",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3112301.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：古井烧鹅等侨乡美食",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3112301.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "name": "古井烧鹅",
+    "district": "新会区",
+    "cat": "food",
+    "tags": [
+      "烧鹅",
+      "老字号",
+      "荔枝木"
+    ],
+    "summary": "新会古井镇的特色烧鹅，是江门侨乡美食之一；本条介绍美食类别，不指代某一家餐厅。",
+    "tip": "选定具体商家后再核实地址、营业时间与消费金额，不以美食名直接导航。",
+    "uri": "viking://resources/goyi/foods/gujingshae.md",
+    "body": "# 古井烧鹅\n\n新会古井镇的特色烧鹅，是江门侨乡美食之一；本条介绍美食类别，不指代某一家餐厅。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 105,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "店铺、食材和出品以商家当日信息为准。",
+    "id": "gulao-zongzi",
+    "name": "古劳柴火粽",
+    "district": "鹤山市",
+    "tags": [
+      "粽子",
+      "手信"
+    ],
+    "summary": "鹤山古劳的地方粽子，曾入选粤港澳大湾区旅游手信。",
+    "sources": [
+      {
+        "label": "江门市政府：粤港澳大湾区食材推介会",
+        "url": "https://www.jiangmen.gov.cn/newygadwq/xw/content/post_2509296.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：粤港澳大湾区食材推介会",
+        "url": "https://www.jiangmen.gov.cn/newygadwq/xw/content/post_2509296.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/gulao-zongzi.md",
+    "body": "# 古劳柴火粽\n\n鹤山古劳的地方粽子，曾入选粤港澳大湾区旅游手信。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 84,
+    "id": "heshan-yupijiao",
+    "name": "古劳鱼皮角",
+    "district": "鹤山市",
+    "tags": [
+      "鱼肉",
+      "点心"
+    ],
+    "summary": "鹤山古劳特色小吃，以鱼肉加工制皮并包馅，适合按名称寻找当地供应商家。",
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "sources": [
+      {
+        "label": "江门市政府：江门揾食宝典（2024年7月）",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3137985.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：江门揾食宝典（2024年7月）",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3137985.html",
+        "verifiedOn": "2026-12-01"
+      }
+    },
+    "tip": "这是美食类别，不是餐厅推荐。请在其他App选定商家，再确认地址、菜单、食材与营业安排；有忌口或过敏时向商家核对。",
+    "uri": "viking://resources/goyi/foods/heshan-yupijiao.md",
+    "body": "# 古劳鱼皮角\n\n鹤山古劳特色小吃，以鱼肉加工制皮并包馅，适合按名称寻找当地供应商家。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 89,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "hetang-fish-cake",
+    "name": "荷塘煎鱼饼",
+    "district": "蓬江区",
+    "tags": [
+      "荷塘煎鱼饼"
+    ],
+    "summary": "荷塘煎鱼饼是蓬江区非遗，高村村设有鱼饼工坊。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：荷塘煎鱼饼相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3424424.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：荷塘煎鱼饼相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3424424.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/hetang-fish-cake.md",
+    "body": "# 荷塘煎鱼饼\n\n荷塘煎鱼饼是蓬江区非遗，高村村设有鱼饼工坊。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 106,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "huangdong-rice-snacks",
+    "name": "黄洞米点",
+    "district": "鹤山市",
+    "tags": [
+      "黄洞米点"
+    ],
+    "summary": "鹤山雅瑶镇黄洞村的米点包括鸡屎藤糕和白水角。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：黄洞米点相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_3300046.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：黄洞米点相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_3300046.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/huangdong-rice-snacks.md",
+    "body": "# 黄洞米点\n\n鹤山雅瑶镇黄洞村的米点包括鸡屎藤糕和白水角。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 83,
+    "id": "kaiping-magangge",
+    "name": "开平马冈鹅",
+    "district": "开平市",
+    "tags": [
+      "鹅肉",
+      "地方菜"
+    ],
+    "summary": "马冈鹅是开平的特色食材，可见烧、卤等不同做法；本条介绍地方饮食主题。",
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "sources": [
+      {
+        "label": "江门市政府：江门揾食宝典（2024年7月）",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3137985.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：江门揾食宝典（2024年7月）",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3137985.html",
+        "verifiedOn": "2026-12-01"
+      }
+    },
+    "tip": "这是美食类别，不是餐厅推荐。请在其他App选定商家，再确认地址、菜单、食材与营业安排；有忌口或过敏时向商家核对。",
+    "uri": "viking://resources/goyi/foods/kaiping-magangge.md",
+    "body": "# 开平马冈鹅\n\n马冈鹅是开平的特色食材，可见烧、卤等不同做法；本条介绍地方饮食主题。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 109,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "店铺、食材和出品以商家当日信息为准。",
+    "id": "le-vegetable",
+    "name": "恩平簕菜",
+    "district": "恩平市",
+    "tags": [
+      "簕菜",
+      "鲫鱼汤",
+      "茶"
+    ],
+    "summary": "恩平地方食材，可煮簕菜鲫鱼汤，也可制成簕菜茶。",
+    "sources": [
+      {
+        "label": "江门市政府：《三餐四季》烹热侨都江门",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3298086.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：《三餐四季》烹热侨都江门",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3298086.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/le-vegetable.md",
+    "body": "# 恩平簕菜\n\n恩平地方食材，可煮簕菜鲫鱼汤，也可制成簕菜茶。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 87,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "店铺、食材和出品以商家当日信息为准。",
+    "id": "lile-cured-meat",
+    "name": "礼乐腊味",
+    "district": "江海区",
+    "tags": [
+      "腊味"
+    ],
+    "summary": "江海礼乐的地方腊味。",
+    "sources": [
+      {
+        "label": "江门市政府：一起吃遍江门",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3112301.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：一起吃遍江门",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3112301.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/lile-cured-meat.md",
+    "body": "# 礼乐腊味\n\n江海礼乐的地方腊味。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 98,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "ludici",
+    "name": "台山炉底糍",
+    "district": "台山市",
+    "tags": [
+      "台山炉底糍"
+    ],
+    "summary": "侨乡模具烘制小吃，报道介绍过萝卜干、咸蛋黄和腊肠的咸馅做法。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：台山炉底糍相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3596319.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：台山炉底糍相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3596319.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/ludici.md",
+    "body": "# 台山炉底糍\n\n侨乡模具烘制小吃，报道介绍过萝卜干、咸蛋黄和腊肠的咸馅做法。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 92,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "店铺、食材和出品以商家当日信息为准。",
+    "id": "muzhou-clams",
+    "name": "睦洲黄沙蚬",
+    "district": "新会区",
+    "tags": [
+      "河鲜"
+    ],
+    "summary": "新会睦洲的特色河鲜。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：踏青来江门",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3482117.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：踏青来江门",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3482117.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/muzhou-clams.md",
+    "body": "# 睦洲黄沙蚬\n\n新会睦洲的特色河鲜。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 93,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "muzhou-mooncake",
+    "name": "睦洲豆沙月饼",
+    "district": "新会区",
+    "tags": [
+      "睦洲豆沙月饼"
+    ],
+    "summary": "新会睦洲镇的地方月饼。 曾列入新会区名小吃评选公示。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：睦洲豆沙月饼相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：睦洲豆沙月饼相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/muzhou-mooncake.md",
+    "body": "# 睦洲豆沙月饼\n\n新会睦洲镇的地方月饼。 曾列入新会区名小吃评选公示。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 94,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "sanjiang-crunch",
+    "name": "三江牛耳壳",
+    "district": "新会区",
+    "tags": [
+      "三江牛耳壳"
+    ],
+    "summary": "新会三江镇的地方小吃。 曾列入新会区名小吃评选公示。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：三江牛耳壳相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：三江牛耳壳相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/sanjiang-crunch.md",
+    "body": "# 三江牛耳壳\n\n新会三江镇的地方小吃。 曾列入新会区名小吃评选公示。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 99,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "shenjing-oyster",
+    "name": "深井蚝",
+    "district": "台山市",
+    "tags": [
+      "深井蚝"
+    ],
+    "summary": "台山深井镇的地方海产，产区位于咸淡水交汇的沿海水域。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：深井蚝相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3538177.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：深井蚝相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3538177.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/shenjing-oyster.md",
+    "body": "# 深井蚝\n\n台山深井镇的地方海产，产区位于咸淡水交汇的沿海水域。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 107,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "shuanghe-vietnamese-food",
+    "name": "双合归侨美食",
+    "district": "鹤山市",
+    "tags": [
+      "双合归侨美食"
+    ],
+    "summary": "鹤山双合镇的越南归侨饮食包括生菜包、越南春卷。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：双合归侨美食相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3099508.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：双合归侨美食相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3099508.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/shuanghe-vietnamese-food.md",
+    "body": "# 双合归侨美食\n\n鹤山双合镇的越南归侨饮食包括生菜包、越南春卷。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 95,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "shuangshui-majai",
+    "name": "双水马仔",
+    "district": "新会区",
+    "tags": [
+      "双水马仔"
+    ],
+    "summary": "新会双水镇的地方糕点。 曾列入新会区名小吃评选公示。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：双水马仔相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：双水马仔相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/shuangshui-majai.md",
+    "body": "# 双水马仔\n\n新会双水镇的地方糕点。 曾列入新会区名小吃评选公示。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 96,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "siqian-egg",
+    "name": "司前温蛋",
+    "district": "新会区",
+    "tags": [
+      "司前温蛋"
+    ],
+    "summary": "新会司前镇的甜咸风味蛋品。 曾列入新会区名小吃评选公示。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：司前温蛋相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：司前温蛋相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/xhzx/content/post_3222109.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/siqian-egg.md",
+    "body": "# 司前温蛋\n\n新会司前镇的甜咸风味蛋品。 曾列入新会区名小吃评选公示。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 82,
+    "id": "taishan-huangshanfan",
+    "name": "台山黄鳝饭",
+    "district": "台山市",
+    "tags": [
+      "黄鳝",
+      "米饭"
+    ],
+    "summary": "台山特色饭食，以黄鳝与米饭搭配制作，可作为了解当地饮食的搜索主题。",
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "sources": [
+      {
+        "label": "江门市政府：江门揾食宝典（2024年7月）",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3137985.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：江门揾食宝典（2024年7月）",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3137985.html",
+        "verifiedOn": "2026-12-01"
+      }
+    },
+    "tip": "这是美食类别，不是餐厅推荐。请在其他App选定商家，再确认地址、菜单、食材与营业安排；有忌口或过敏时向商家核对。",
+    "uri": "viking://resources/goyi/foods/taishan-huangshanfan.md",
+    "body": "# 台山黄鳝饭\n\n台山特色饭食，以黄鳝与米饭搭配制作，可作为了解当地饮食的搜索主题。\n\n台山水步镇有黄鳝饭饮食传统，台山黄鳝饭制作技艺列入江门市级非遗。 [补充资料来源](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3145/post_3145158.html)"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 86,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "店铺、食材和出品以商家当日信息为准。",
+    "id": "waihai-peanut-cake",
+    "name": "外海花生饼",
+    "district": "江海区",
+    "tags": [
+      "花生",
+      "手信"
+    ],
+    "summary": "江海外海的传统花生点心，可作为地方小吃或手信。",
+    "sources": [
+      {
+        "label": "江门市政府：一起吃遍江门",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3112301.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：一起吃遍江门",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3112301.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/waihai-peanut-cake.md",
+    "body": "# 外海花生饼\n\n江海外海的传统花生点心，可作为地方小吃或手信。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 80,
+    "id": "waihaimian",
+    "sources": [
+      {
+        "label": "江门市政府：外海面等侨乡美食",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3298086.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：外海面等侨乡美食",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3298086.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "name": "外海面",
+    "district": "江海区",
+    "cat": "food",
+    "tags": [
+      "竹升面",
+      "早餐",
+      "小吃"
+    ],
+    "summary": "江海区的传统面食，以细面制作工艺为特色；本条介绍美食类别，不代表一家具体面店。",
+    "tip": "面店营业安排各异，选定商家后再核实，不保证某个时段一定营业。",
+    "uri": "viking://resources/goyi/foods/waihaimian.md",
+    "body": "# 外海面\n\n江海区的传统面食，以细面制作工艺为特色；本条介绍美食类别，不代表一家具体面店。\n\n找外海面时也可留意同属外海地方小吃的花生饼。 [补充资料来源](https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3112301.html)"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 100,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "wedding-cake",
+    "name": "台山嫁女饼",
+    "district": "台山市",
+    "tags": [
+      "台山嫁女饼"
+    ],
+    "summary": "地方传统饼食，制作技艺见市级非遗传承人推荐公示。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：台山嫁女饼相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/tzgg/content/post_3546559.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：台山嫁女饼相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/tzgg/content/post_3546559.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/wedding-cake.md",
+    "body": "# 台山嫁女饼\n\n地方传统饼食，制作技艺见市级非遗传承人推荐公示。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 90,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "店铺、食材和出品以商家当日信息为准。",
+    "id": "wudong-beef",
+    "name": "五洞牛肉火锅",
+    "district": "蓬江区",
+    "tags": [
+      "牛肉",
+      "火锅"
+    ],
+    "summary": "五洞牛肉街以牛肉火锅等牛肉菜式为特色。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：江门特色美食街区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3135210.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：江门特色美食街区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3135210.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/wudong-beef.md",
+    "body": "# 五洞牛肉火锅\n\n五洞牛肉街以牛肉火锅等牛肉菜式为特色。"
+  },
+  {
+    "kind": "food",
+    "pointOrder": 101,
+    "cat": "food",
+    "planning": {
+      "interests": [
+        "food"
+      ]
+    },
+    "tip": "这是地方美食主题，不是具体餐厅推荐；选定商家后再核实地址、菜单与营业安排。",
+    "id": "wufeng-southeast-asian-food",
+    "name": "五丰村东南亚小吃",
+    "district": "台山市",
+    "tags": [
+      "五丰村东南亚小吃"
+    ],
+    "summary": "台山海宴五丰村的归侨风味包括斑斓点心、印尼咖喱、越南春卷和越南捞粉。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：五丰村东南亚小吃相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3250173.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站：五丰村东南亚小吃相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2993496.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：五丰村东南亚小吃相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3250173.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "uri": "viking://resources/goyi/foods/wufeng-southeast-asian-food.md",
+    "body": "# 五丰村东南亚小吃\n\n台山海宴五丰村的归侨风味包括斑斓点心、印尼咖喱、越南春卷和越南捞粉。"
+  },
+  {
+    "kind": "guide",
+    "id": "changdi-walk-and-food",
+    "name": "长堤骑楼逛吃步行线",
+    "district": "蓬江区",
+    "cat": "food",
+    "tags": [
+      "长堤",
+      "步行",
+      "早茶",
+      "肠粉",
+      "绿豆饼"
+    ],
+    "summary": "蓬江长堤历史文化街区的骑楼步行线路，搭配近旁文博点、茶楼和地方小吃。",
+    "sources": [
+      {
+        "label": "江门市文旅局：秋假长堤步行线路",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3586798.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市文旅局：长堤美食及街道",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3506437.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/guides/changdi-walk-and-food.md",
+    "body": "# 长堤骑楼逛吃步行线\n\n蓬江长堤历史文化街区的骑楼步行线路，搭配近旁文博点、茶楼和地方小吃。\n\n民国茶楼 → 长堤河畔 → 钓台故址 → 江门市博物馆长堤分馆 → 徐记面馆 → 墟顶人家。[江门市文旅局：秋假长堤步行线路](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3586798.html)\n\n太平路可留意河记肠粉，公开资料提及咸蛋牛肉肠、猪肝瘦肉肠和生滚粥；兴宁路可留意郑师傅绿豆饼，报道提及咸甜口现烤绿豆饼。门店营业、供应和价格出发前另查。[江门市文旅局：长堤美食及街道](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3506437.html)\n\n## 门店导航线索\n\n- **河记肠粉店**。蓬江区太平路78号。可找肠粉和生滚粥；地址由门店页面补充，菜品见文旅资料。 [江门文旅局：长堤街区美食](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3506437.html) · [Trip.com：河记肠粉地址](https://hk.trip.com/restaurant/china/jiangmen/detail/restaurant-171993/)\n- **民国茶楼**。蓬江区新椰路2、4、6号（报道所载建筑门牌）。地图可搜完整店名。建筑门牌与实际进店入口分别核对。 [南方+：民国茶楼建筑地址](https://static.nfnews.com/content/202408/22/c9677710.html) · [江门文旅局：长堤街区美食](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3506437.html)\n- **郑师傅绿豆饼总店（兴宁路店）**。蓬江区兴宁路，近强盛猪脚面。文旅资料提到咸甜口现烤绿豆饼。门牌未核，按兴宁路店全名搜索。 [江门文旅局：长堤街区美食](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3506437.html) · [Trip.com：郑师傅绿豆饼兴宁路店](https://hk.trip.com/restaurant/china/jiangmen/detail/restaurant-78484254/)\n\n营业时间、人均与当天供应另查。"
+  },
+  {
+    "kind": "guide",
+    "id": "jiangmen-bus-stops",
+    "name": "江门景点公交站点与铁路接驳",
+    "district": "交通",
+    "cat": "traffic",
+    "tags": [
+      "公交",
+      "车站",
+      "景点接驳",
+      "川岛"
+    ],
+    "summary": "江门七区市的景点公交站名、已公布线路与铁路换乘点。旧公告中的运营情况需在出行前复核。",
+    "sources": [
+      {
+        "label": "蓬江：25路接驳资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmsjtysj/zwgk/gzdt/content/post_3013961.html",
+        "status": "verified"
+      },
+      {
+        "label": "江海：42路接驳资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmsfzhggj/zdlyxxgk/jghsfxxgk/fwsf/content/post_2730385.html",
+        "status": "verified"
+      },
+      {
+        "label": "新会：208路转209路或218路接驳资料",
+        "url": "https://www.xinhui.gov.cn/zlxh/yzxh/lylx/content/post_3346133.html",
+        "status": "verified"
+      },
+      {
+        "label": "开平：609路接驳资料",
+        "url": "https://www.kaiping.gov.cn/jmkpsfgj/gkmlpt/content/3/3438/post_3438514.html",
+        "status": "verified"
+      },
+      {
+        "label": "开平：5A旅游专线接驳资料",
+        "url": "https://www.kaiping.gov.cn/ckzrmzf/xwdt/content/post_3165118.html",
+        "status": "verified"
+      },
+      {
+        "label": "台山：江门市区至山咀码头定制旅游专线接驳资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3140386.html",
+        "status": "verified"
+      },
+      {
+        "label": "鹤山：505路、521路接驳资料",
+        "url": "https://www.heshan.gov.cn/zwgk/xxgk/hssjtysj/content/post_221707.html",
+        "status": "verified"
+      },
+      {
+        "label": "恩平：铁路换乘公交接驳资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmsjtysj/zwgk/gzdt/content/post_3036252.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门公汽：2026年7月公交线路优化",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_3514767.html",
+        "status": "verified"
+      },
+      {
+        "label": "2026年长堤节庆出行指南",
+        "url": "https://www.sohu.com/a/1080106372_121106875",
+        "status": "verified"
+      },
+      {
+        "label": "第三方站表：恩平907路",
+        "url": "https://zh.wikipedia.org/wiki/%E6%81%A9%E5%B9%B3%E7%AB%99",
+        "status": "pending"
+      },
+      {
+        "label": "第三方站表：恩平906路",
+        "url": "https://www.modiauto.com.cn/cx/bus_30183.html",
+        "status": "pending"
+      }
+    ],
+    "uri": "viking://resources/goyi/guides/jiangmen-bus-stops.md",
+    "body": "# 江门景点公交站点与铁路接驳\n\n- **蓬江｜公汽中心站、体育场、蓬江大桥北（市皮肤医院）**。25路。2024年交通局发布资料列出这些站。长堤、启明里的最佳下车点和步行距离待核。 [公告](https://www.jiangmen.gov.cn/bmpd/jmsjtysj/zwgk/gzdt/content/post_3013961.html)\n- **江海｜白水带牌坊、江门儿童公园、城轨江门东站北、外海站、礼乐车站**。42路。2022年批复列出这些站。白水带牌坊、江门儿童公园可按目的地查站，当日经停需复核。 [公告](https://www.jiangmen.gov.cn/bmpd/jmsfzhggj/zdlyxxgk/jghsfxxgk/fwsf/content/post_2730385.html)\n- **新会｜小鸟天堂**。208路转209路或218路。2025年区政府游览指南曾列208路换乘方案。由于208路在2026年7月改线，该方案仅作历史参考，换乘站与方向需按出行日重新查询。陈皮村与梁启超故居最近站待核。 [公告](https://www.xinhui.gov.cn/zlxh/yzxh/lylx/content/post_3346133.html)\n- **开平｜开平南站、赤坎江南桥头、赤坎华侨古镇景区南门、侨海华韵停车场**。609路。2026年批复列出这些站。去古镇可按景区南门站名查询。 [公告](https://www.kaiping.gov.cn/jmkpsfgj/gkmlpt/content/3/3438/post_3438514.html)\n- **开平｜自力村、立园、赤坎华侨古镇、马降龙**。5A旅游专线。2024年开通公告所列游览点，现行运营待核。 [公告](https://www.kaiping.gov.cn/ckzrmzf/xwdt/content/post_3165118.html)\n- **台山｜都斛客运站、广海客运站、山咀码头客运站**。江门市区至山咀码头定制旅游专线。2024年开通公告所列站点。可关联都斛海鲜街、广海渔人码头及川岛换船，现行运营及船班待核。 [公告](https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3140386.html)\n- **鹤山｜鹤山汽车总站、雁山西门、新水乡码头**。505路、521路。2016年批复列有505路往雁山西门、521路往新水乡码头，现行路线待核。 [公告](https://www.heshan.gov.cn/zwgk/xxgk/hssjtysj/content/post_221707.html)\n- **恩平｜恩平站**。铁路换乘公交。2024年交通局春运资料有接驳记录。泉林、米仓村与温泉的下车站仍待核。 [公告](https://www.jiangmen.gov.cn/bmpd/jmsjtysj/zwgk/gzdt/content/post_3036252.html)\n\n## 铁路站名和川岛换船\n\n江门站（珠西枢纽）、江门东站、新会站为不同车站；另有双水站、礼乐站、江海站、台山站、开平南站和恩平站等换乘点。按车票核对站名和公交上下车点。[铁路接驳资料](https://www.jiangmen.gov.cn/bmpd/jmsjtysj/zwgk/gzdt/content/post_3036252.html)\n\n上川岛、下川岛可在山咀码头安排船运接驳。末班车、船班、票价与步行距离按出行日另查。\n\n## 2026年公告补充\n\n- 208路首末站调整为江门站和崖门公交站。229路、252路、212路改从崖门公交站发车，公告提到保留古兜、台山都斛方向接驳。往荷塘中嘉广场方向的107路、119路新增天宝大厦站。[江门公汽调整公告](https://www.jiangmen.gov.cn/home/bmdt/content/post_3514767.html)\n\n- 2026年中秋、国庆长堤出行指南把蓬江大桥北站列为启明里入口的下车点；节庆加开班次只适用于公布时段。[长堤出行指南](https://www.sohu.com/a/1080106372_121106875)\n\n- 恩平待核线索：907路西门车站至恩平站，906路实验中学至泉林那金谷。两条均需以运营方或站牌核对。[907路第三方站表](https://zh.wikipedia.org/wiki/%E6%81%A9%E5%B9%B3%E7%AB%99) · [906路第三方站表](https://www.modiauto.com.cn/cx/bus_30183.html)"
+  },
+  {
+    "kind": "guide",
+    "id": "jiangmen-food-and-sights",
+    "name": "江门景点与地方美食搭配",
+    "district": "江门市",
+    "cat": "food",
+    "tags": [
+      "美食",
+      "非遗",
+      "研学"
+    ],
+    "summary": "江门七区市的地方美食与对应游览点。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3565713.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2857/post_2857929.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/cytj/content/post_3545931.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3596319.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3133/post_3133126.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3099508.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3424424.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/tzgg/content/post_3546559.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_3559733.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_3300046.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3143978.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/guides/jiangmen-food-and-sights.md",
+    "body": "# 江门景点与地方美食搭配\n\n- **蓬江** 荷塘高村配荷塘煎鱼饼，潮连卢边可找潮连烧鹅、酿鱩。 [出处](https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3565713.html)\n- **江海** 外海面制作工艺为市级非遗；外海花生饼手工制作技艺、礼乐腊味制作技艺为区级非遗。 [出处](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2857/post_2857929.html)\n- **新会** 睦洲码头乘船到石板沙疍家风情岛，可搭配当地黄沙蚬。出发前核对船班。 [出处](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/cytj/content/post_3545931.html)\n- **台山** 在黄鳝饭和海鲜之外，可找侨乡小吃炉底糍与传统饼食嫁女饼。 [出处](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3596319.html)\n- **开平** 赤坎骑楼配煲仔饭、马仔豆腐角；马降龙碉楼村落可配百合饺子。 [出处](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3133/post_3133126.html)\n- **鹤山** 雅瑶黄洞村可找鸡屎藤糕、白水角；双合镇可找归侨风味的生菜包和越南春卷。 [出处](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3099508.html)\n- **恩平** 文旅部门亲子线路串联歇马举人村、鳌峰山冯如航空文化纪念馆和米仓村簕菜文化创意园。体验项目和场次出行前另查。 [出处](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html)"
+  },
+  {
+    "kind": "guide",
+    "id": "jiangmen-food-streets",
+    "name": "江门七区市美食街区",
+    "district": "江门市",
+    "cat": "food",
+    "tags": [
+      "美食街",
+      "本地小吃",
+      "七区市"
+    ],
+    "summary": "江门七区市的逛吃线索，涵盖凉瓜宴、牛肉火锅、田园农庄、烧鹅、陈皮宴、海鲜和下午茶小吃。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：江门特色美食街区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/xwjm/content/post_3135210.html",
+        "status": "verified"
+      }
+    ],
+    "tip": "短期活动及各门店的营业、菜单和价格需要出发前确认。",
+    "uri": "viking://resources/goyi/guides/jiangmen-food-streets.md",
+    "body": "# 江门七区市美食街区\n\n- **蓬江区** 杜阮上巷村凉瓜美食街、五洞牛肉街、九中街。可分别找凉瓜宴、牛肉火锅和糖水点心。\n- **江海区** 礼乐食街。礼东一带聚集田园农庄。\n- **新会区** 古井烧鹅街、新会陈皮村。古井镇霞路村可找烧鹅，陈皮村可找陈皮宴。\n- **台山市** 都斛海鲜街。可询问市场周边餐饮门店当天是否提供加工。\n- **开平市** 百合饺子街、月山“三点三”小吃街。分别可找百合饺子和下午茶点。\n- **鹤山市** 竹树坡特色食街。当地粤菜餐厅集中。\n- **恩平市** 恩情大地侨乡特色小吃街。文旅报道介绍过当地摊档。"
+  },
+  {
+    "kind": "guide",
+    "id": "jiangmen-indoor-alternatives",
+    "name": "江门雨天室内游览备选",
+    "district": "江门市",
+    "cat": "spot",
+    "tags": [
+      "雨天",
+      "博物馆",
+      "亲子研学"
+    ],
+    "summary": "江门七区市的雨天室内场馆、常规开放与顺路吃喝线索。",
+    "sources": [
+      {
+        "label": "江门市文旅局：江门博物馆参观指南",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3521/post_3521346.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府：江门市文化馆开闭馆时间",
+        "url": "https://www.jiangmen.gov.cn/gzhd/lywh/content/post_3497740.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市文旅局：长堤漫游和启明里天桥",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3506/mpost_3506438.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府：龙溪湖阅读中心",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3564297.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府：江海区科技馆预约",
+        "url": "https://www.jiangmen.gov.cn/gzhd/msrx/wqhg/content/post_2856967.html",
+        "status": "verified"
+      },
+      {
+        "label": "新会区文旅局：新会区博物馆简介",
+        "url": "https://www.xinhui.gov.cn/zwgk/zdlyxxgk/whjgxxgk/ggwhjgqk/content/post_3391322.html",
+        "status": "verified"
+      },
+      {
+        "label": "新会区政府：新会陈皮古道",
+        "url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/tpxw/content/post_3441692.html",
+        "status": "verified"
+      },
+      {
+        "label": "新会区政府：葵博园",
+        "url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/gzdt/content/post_2865407.html",
+        "status": "verified"
+      },
+      {
+        "label": "开平市博物馆官网",
+        "url": "https://www.kaiping.gov.cn/kpswhgdlytyj/kpbwg/gzww/mryw",
+        "status": "verified"
+      },
+      {
+        "label": "开平市美术馆官网",
+        "url": "https://www.kaiping.gov.cn/kpswhgdlytyj/kpmsg",
+        "status": "verified"
+      },
+      {
+        "label": "台山市政府：塘口先锋书店",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3495112.html",
+        "status": "verified"
+      },
+      {
+        "label": "南方+：外海美食",
+        "url": "https://static.nfnews.com/content/202504/30/c11247019.html?enterColumnId=83",
+        "status": "verified"
+      },
+      {
+        "label": "江门文旅局：新会美食",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3118/post_3118661.html",
+        "status": "verified"
+      },
+      {
+        "label": "南方+：江门咖啡走访",
+        "url": "https://static.nfnews.com/content/202607/27/c12664050.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/guides/jiangmen-indoor-alternatives.md",
+    "body": "# 江门雨天室内游览备选\n\n按区市记录雨天可选的室内场馆。出发前核对预约、日常闭馆和临时公告。\n\n- 蓬江：侨博馆、江门市美术馆或江门市文化馆。市文化馆公开问答列出的常规开放为周二至周日9:00–17:00，周一闭馆。[江门市文旅局：江门博物馆参观指南](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3521/post_3521346.html) · [江门市政府：江门市文化馆开闭馆时间](https://www.jiangmen.gov.cn/gzhd/lywh/content/post_3497740.html) · [江门市文旅局：长堤漫游和启明里天桥](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3506/mpost_3506438.html)\n- 台山：台山市华侨文化博物馆，了解侨乡与华侨历史。[江门市文旅局：江门博物馆参观指南](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3521/post_3521346.html)\n- 鹤山：鹤山市博物馆，了解迁徙史与水乡民俗。[江门市文旅局：江门博物馆参观指南](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3521/post_3521346.html)\n- 恩平：恩平市博物馆，了解地方历史、侨史与民俗。[江门市文旅局：江门博物馆参观指南](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3521/post_3521346.html)\n\n## 江海、新会和开平\n\n- **江海**：龙溪湖阅读中心或江海区科技馆。另可往外海找外海面、花生饼和江门排粉，下雨时请按场馆与餐饮点实际位置安排。[江门市政府：龙溪湖阅读中心](https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3564297.html) · [江门市政府：江海区科技馆预约](https://www.jiangmen.gov.cn/gzhd/msrx/wqhg/content/post_2856967.html) · [南方+：外海美食](https://static.nfnews.com/content/202504/30/c11247019.html?enterColumnId=83)\n- **新会**：新会区博物馆就在新会学宫；亦可选陈皮文化博物馆或核对葵博园葵艺馆开放情况。陈皮古道有陈皮餐饮，可留意陈皮水鸭汤、陈皮面和柑普茶。[新会区文旅局：新会区博物馆简介](https://www.xinhui.gov.cn/zwgk/zdlyxxgk/whjgxxgk/ggwhjgqk/content/post_3391322.html) · [新会区政府：新会陈皮古道](https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/tpxw/content/post_3441692.html) · [新会区政府：葵博园](https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/gzdt/content/post_2865407.html) · [江门文旅局：新会美食](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3118/post_3118661.html)\n- **开平**：开平市博物馆、开平市美术馆或塘口先锋天下粮仓书店。塘口有腐乳风味咖啡，自力村片区可查方氏咖啡自力村店，当日供应另查。[开平市博物馆官网](https://www.kaiping.gov.cn/kpswhgdlytyj/kpbwg/gzww/mryw) · [开平市美术馆官网](https://www.kaiping.gov.cn/kpswhgdlytyj/kpmsg) · [台山市政府：塘口先锋书店](https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3495112.html) · [南方+：江门咖啡走访](https://static.nfnews.com/content/202607/27/c12664050.html)"
+  },
+  {
+    "kind": "guide",
+    "id": "jiangmen-local-food-shops",
+    "name": "江门地方美食门店导航",
+    "district": "江门市",
+    "cat": "food",
+    "tags": [
+      "餐厅",
+      "导航",
+      "烧鹅",
+      "黄鳝饭",
+      "外海面",
+      "濑粉"
+    ],
+    "summary": "长堤肠粉、江华外海面、新会古井烧鹅、台山水步黄鳝饭、鹤山古劳鱼皮角和恩平濑粉的门店与分店定位。",
+    "sources": [
+      {
+        "label": "Trip.com：河记肠粉店地址",
+        "url": "https://hk.trip.com/restaurant/china/jiangmen/detail/restaurant-171993/",
+        "status": "verified"
+      },
+      {
+        "label": "江门市文旅局：长堤美食",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3506437.html",
+        "status": "verified"
+      },
+      {
+        "label": "携程：财记外海面江华店",
+        "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/362/8607396.html",
+        "status": "verified"
+      },
+      {
+        "label": "澎湃：江门探店资料",
+        "url": "https://www.thepaper.cn/newsDetail_forward_21835690",
+        "status": "verified"
+      },
+      {
+        "label": "恒益官网：恒益御品楼",
+        "url": "https://m.hengyishaoe.com/news/421.html",
+        "status": "verified"
+      },
+      {
+        "label": "高德：平香烧鹅首创总行",
+        "url": "https://www.amap.com/place/B0FFFQ2OQT",
+        "status": "verified"
+      },
+      {
+        "label": "水步镇人民政府：水步黄鳝饭",
+        "url": "https://www.cnts.gov.cn/zjzc/sbzrmzf/zjgk/lswh/content/post_3140749.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市文旅局：鹤山镇街美食",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3099504.html",
+        "status": "verified"
+      },
+      {
+        "label": "携程游记：古劳福兴酒楼鱼皮角",
+        "url": "https://you.ctrip.com/travels/Jiangmen362/4087174.html",
+        "status": "verified"
+      },
+      {
+        "label": "广东省侨办：恩平濑粉与财记老牌礼粉",
+        "url": "https://www.qb.gd.gov.cn/jrqx/content/post_582705.html",
+        "status": "verified"
+      },
+      {
+        "label": "携程：财记老牌礼粉店环市路店",
+        "url": "https://you.ctrip.com/food/623/13726234.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/guides/jiangmen-local-food-shops.md",
+    "body": "# 江门地方美食门店导航\n\n长堤肠粉、江华外海面、新会古井烧鹅、台山水步黄鳝饭、鹤山古劳鱼皮角和恩平濑粉的门店与分店定位。\n\n- **蓬江｜河记肠粉店**。太平路78号。咸蛋牛肉肠、猪肝瘦肉肠、生滚粥。 [Trip.com：河记肠粉店地址](https://hk.trip.com/restaurant/china/jiangmen/detail/restaurant-171993/) · [江门市文旅局：长堤美食](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3506437.html)\n- **蓬江｜财记外海面（江华店）**。按江华店完整名称搜索，门牌待核。外海面、云吞面、牛腩面。 [携程：财记外海面江华店](https://gs.ctrip.com/html5/you/foods/fooddetail/362/8607396.html) · [澎湃：江门探店资料](https://www.thepaper.cn/newsDetail_forward_21835690)\n- **新会｜恒益御品楼**。古井镇新建路61–63号，古井交警中队旁。古井烧鹅。 [恒益官网：恒益御品楼](https://m.hengyishaoe.com/news/421.html)\n- **新会｜平香烧鹅首创总行**。古井镇新建路建设银行对面。按首创总行全名导航，当地另有使用平香名称的门店。 [高德：平香烧鹅首创总行](https://www.amap.com/place/B0FFFQ2OQT)\n- **台山｜步步牛酒楼／述哥黄鳝饭**。水步镇原横水中学。水步黄鳝饭、水步牛肉。 [水步镇人民政府：水步黄鳝饭](https://www.cnts.gov.cn/zjzc/sbzrmzf/zjgk/lswh/content/post_3140749.html)\n- **台山｜双宝楼餐厅**。水步镇下洞村委会宝兴圩白山。黄鳝饭、走地鸡、手工沙琪玛。 [水步镇人民政府：水步黄鳝饭](https://www.cnts.gov.cn/zjzc/sbzrmzf/zjgk/lswh/content/post_3140749.html)\n- **台山｜木头黄鳝饭**。水步镇台鹤南路工业区1号第9幢商铺5–7卡。黄鳝饭、台山五味鹅、酱爆鹅肠头。 [水步镇人民政府：水步黄鳝饭](https://www.cnts.gov.cn/zjzc/sbzrmzf/zjgk/lswh/content/post_3140749.html)\n- **台山｜上棠茶楼**。水步镇甘边村委会西侧约180米。黄鳝饭，可搭配新娘房农场。镇政府资料提到应提前订位，当前安排另查。 [水步镇人民政府：水步黄鳝饭](https://www.cnts.gov.cn/zjzc/sbzrmzf/zjgk/lswh/content/post_3140749.html)\n- **鹤山｜古劳福兴酒楼**。按鹤山古劳福兴酒楼全名搜索，门牌待核。古劳鱼皮角。 [江门市文旅局：鹤山镇街美食](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3099504.html) · [携程游记：古劳福兴酒楼鱼皮角](https://you.ctrip.com/travels/Jiangmen362/4087174.html)\n- **恩平｜财记老牌礼粉店（环市路店）**。按环市路店及「礼粉」店名搜索，门牌待核。恩平老火汤礼粉。 [广东省侨办：恩平濑粉与财记老牌礼粉](https://www.qb.gd.gov.cn/jrqx/content/post_582705.html) · [携程：财记老牌礼粉店环市路店](https://you.ctrip.com/food/623/13726234.html)\n\n出发前按门店全名核对入口、营业和当日供应。门店线索不包含未核验坐标、营业时刻和人均价格。"
+  },
+  {
+    "kind": "guide",
+    "id": "jiangmen-rated-scenic-areas",
+    "name": "江门A级旅游景区名录对照",
+    "district": "江门市",
+    "cat": "spot",
+    "tags": [
+      "A级景区",
+      "景区全称",
+      "景区关联"
+    ],
+    "summary": "对照江门市文旅局2026年11月发布的43项A级景区名录，对综合景区及已收录的游览点保留对应关系。景区等级与经营状态分别核对。",
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "开平碉楼文化旅游区相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3595425.html",
+        "status": "verified"
+      },
+      {
+        "label": "启超故里·小鸟天堂文化旅游区相关资料",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3169/post_3169135.html",
+        "status": "verified"
+      },
+      {
+        "label": "冯如故里文化旅游区相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/epzx/content/post_3430253.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/guides/jiangmen-rated-scenic-areas.md",
+    "body": "# 江门A级旅游景区名录对照\n\n对照江门市文旅局2026年11月发布的43项A级景区名录，对综合景区及已收录的游览点保留对应关系。景区等级与经营状态分别核对。\n\n- **开平碉楼文化旅游区** 开平自力村碉楼群、开平立园、马降龙碉楼村落和锦江里瑞石楼。[相关资料](https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3595425.html)\n- **启超故里·小鸟天堂文化旅游区** 已有梁启超故居和小鸟天堂两个独立条目。[相关资料](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3169/post_3169135.html)\n- **冯如故里文化旅游区** 已有恩平牛江镇冯如故居条目；鳌峰山纪念馆和泉林航空科技馆可分别查询。[相关资料](https://www.jiangmen.gov.cn/home/sqdt/epzx/content/post_3430253.html)\n\n## 本批补录景区\n\n- 蓬江区 · 杜阮凉瓜田园综合体旅游景区\n- 江海区 · 长廊生态园\n- 江海区 · 白水带缤纷乐园景区\n- 新会区 · 新会古典家具城\n- 新会区 · 宝骏小冈香业城\n- 新会区 · 新会泓达堂陈皮庄园\n- 新会区 · 无限极养生文化基地景区\n- 台山市 · 台山康桥温泉\n- 台山市 · 台山颐和温泉养生度假区\n- 台山市 · 台山喜运来温泉度假区\n- 台山市 · 台山市华侨文化博物馆\n- 台山市 · 林基路红色教育基地\n- 台山市 · 瑷露德玛芦荟庄园\n- 台山市 · 台山桂水村旅游景区\n- 开平市 · 周文雍陈铁军烈士纪念园\n- 开平市 · 大沙里欢茶谷\n- 开平市 · 开平凤仪里旅游区\n- 鹤山市 · 香草地\n- 恩平市 · 江门恒大泉都旅游度假区\n\n## 开平碉楼四景区年卡\n\n2026年12月2日报道列出的年卡覆盖立园、自力村、马降龙、锦江里。售价188元/人，适用于成人及身高1.2米（含）以上未成年人；低于1.2米儿童免票。售卖与激活截止2027年3月31日，自激活起有效365天。部分高峰时段不可用，另有身份核验与退换规则。可通过「开平碉楼」官方小程序查询。[江门市政府门户网站：开平碉楼年卡](https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3595425.html)"
+  },
+  {
+    "kind": "guide",
+    "id": "jiangmen-scenic-entrances",
+    "name": "江门重点景区入口与停车导航",
+    "district": "江门市",
+    "cat": "traffic",
+    "tags": [
+      "景区入口",
+      "停车",
+      "游客服务中心"
+    ],
+    "summary": "开平赤坎华侨古镇及碉楼、新会崖门渔港、鹤山古劳水乡的地图搜索词和抵达提示。",
+    "sources": [
+      {
+        "label": "开平赤坎镇：古镇出行指南",
+        "url": "https://www.kaiping.gov.cn/ckzrmzf/ckly/ckgzxm/content/post_3291527.html",
+        "status": "verified"
+      },
+      {
+        "label": "南方+：开平碉楼自驾与景区入口",
+        "url": "https://static.nfnews.com/content/202604/17/c12345349.html?enterColumnId=30829",
+        "status": "verified"
+      },
+      {
+        "label": "鹤山市文旅局：古劳水乡游客服务中心",
+        "url": "https://www.heshan.gov.cn/jmhswhgdj/gkmlpt/content/3/3502/post_3502779.html?jump=true",
+        "status": "verified"
+      },
+      {
+        "label": "携程：古劳水乡停车和游船码头",
+        "url": "https://you.ctrip.com/sight/heshan1182/50794.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门文旅局：崖门渔港游客服务中心",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3427/post_3427963.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/guides/jiangmen-scenic-entrances.md",
+    "body": "# 江门重点景区入口与停车导航\n\n- **赤坎华侨古镇**。赤坎镇古镇大道18号。镇政府出行指南建议一日游优先搜索「赤坎华侨古镇南门停车场」，入住景区酒店优先搜索「北门停车场」。南北门均有游客服务中心，实际进门按当日指引。 [开平赤坎镇：古镇出行指南](https://www.kaiping.gov.cn/ckzrmzf/ckly/ckgzxm/content/post_3291527.html)\n- **立园**。地图搜索「开平碉楼文化旅游区—立园景区」。出游攻略记载景区入口有停车场。 [南方+：开平碉楼自驾与景区入口](https://static.nfnews.com/content/202604/17/c12345349.html?enterColumnId=30829)\n- **自力村**。地图搜索「自力村景区」并确认目的地为开平塘口镇。停车入口和临时绕行按景区当日指示。 [南方+：开平碉楼自驾与景区入口](https://static.nfnews.com/content/202604/17/c12345349.html?enterColumnId=30829)\n- **马降龙**。地图搜索「马降龙景区」并确认目的地为开平百合镇。具体车场入口以景区指示为准。 [南方+：开平碉楼自驾与景区入口](https://static.nfnews.com/content/202604/17/c12345349.html?enterColumnId=30829)\n- **古劳水乡**。优先搜索「古劳水乡游客服务中心」。第三方游览指南列出「古劳水乡接驾花园停车场」及游客中心码头，实际入口和游船安排以现场为准。 [鹤山市文旅局：古劳水乡游客服务中心](https://www.heshan.gov.cn/jmhswhgdj/gkmlpt/content/3/3502/post_3502779.html?jump=true) · [携程：古劳水乡停车和游船码头](https://you.ctrip.com/sight/heshan1182/50794.html)\n- **崖门渔港**。可搜索「崖门渔港游客服务中心」，地址为新会区崖门镇冲边路24号。若仅去灯塔，地图可单独搜索「崖南灯塔公园」。 [江门文旅局：崖门渔港游客服务中心](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3427/post_3427963.html)"
+  },
+  {
+    "kind": "guide",
+    "id": "jiangmen-walks-and-connections",
+    "name": "江门步行短线与长线接驳",
+    "district": "江门市",
+    "cat": "traffic",
+    "tags": [
+      "步行",
+      "半日",
+      "古驿道",
+      "碧道"
+    ],
+    "summary": "江门老城步行短线和侨乡长距离步行线路，含公开里程、适用范围与接驳说明。",
+    "sources": [
+      {
+        "label": "江门市文旅局：江门老城漫游路线",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_2903901.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市文旅局：长堤漫游和启明里天桥",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3506/mpost_3506438.html",
+        "status": "verified"
+      },
+      {
+        "label": "新会区政府：小鸟天堂段碧道",
+        "url": "https://www.xinhui.gov.cn/zwgk/ztzl/qmtxhcz/content/post_2485200.html",
+        "status": "verified"
+      },
+      {
+        "label": "台山市政府：银信博物馆及海口埠古驿道",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3175763.html",
+        "status": "verified"
+      },
+      {
+        "label": "台山市政府：台山旅游线路与浮月村",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/guides/jiangmen-walks-and-connections.md",
+    "body": "# 江门步行短线与长线接驳\n\n江门老城步行短线和侨乡长距离步行线路，含公开里程、适用范围与接驳说明。\n\n- **蓬江长堤短线**。长堤分馆、钓台故址、墟顶老街、启明里适合在老街区内步行串联。启明里广场可经天桥步行到江边里一带。侨博馆与江门市美术馆可另作一个片区。 [江门市文旅局：长堤漫游和启明里天桥](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3506/mpost_3506438.html) · [江门市文旅局：江门老城漫游路线](https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_2903901.html)\n- **新会老城短线**。新会步行街 → 景堂图书馆 → 知政路永佑坊 → 新会学宫。图书馆和学宫的开馆安排须按出行日核对。 [江门市文旅局：江门老城漫游路线](https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_2903901.html)\n- **新会小鸟天堂段碧道**。新会区政府公开资料记载该段碧道全长约16.8公里，串联梅江生态园、小鸟天堂、梁启超故居与陈皮村。这是整段公布长度，按体力选段，其余路段另作接驳。 [新会区政府：小鸟天堂段碧道](https://www.xinhui.gov.cn/zwgk/ztzl/qmtxhcz/content/post_2485200.html)\n- **台山海口埠与梅家大院**。台山公开资料列出海口埠至梅家大院6.3公里河堤观光道与7.5公里陆路古驿道，两者是不同路线。可按长距离步行安排，或到景点后分段游览。斗山浮月村是同程游览候选，需另安排交通。 [台山市政府：银信博物馆及海口埠古驿道](https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3175763.html) · [台山市政府：台山旅游线路与浮月村](https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html)"
+  },
+  {
+    "kind": "guide",
+    "pointOrder": 110,
+    "id": "shanzui-port",
+    "name": "山咀港",
+    "district": "台山市",
+    "cat": "traffic",
+    "tags": [
+      "码头",
+      "川岛"
+    ],
+    "summary": "川岛镇大陆侧水陆换乘点。往上川、下川分别乘船，需另核当天班次。",
+    "location": {
+      "lat": 21.847562,
+      "lng": 112.692597,
+      "coordinateSystem": "GCJ-02"
+    },
+    "fieldSources": {
+      "summary": {
+        "label": "台山市交通运输局：港航经营与川岛出行指南",
+        "url": "https://www.cnts.gov.cn/zfgzbm/sjtysj/ggqsydwxxgk/content/post_3423601.html",
+        "verifiedOn": "2026-11-29"
+      },
+      "location": {
+        "label": "高德地图：山咀港客运港",
+        "url": "https://www.amap.com/place/B02EE01PNL",
+        "verifiedOn": "2026-12-06"
+      }
+    },
+    "sources": [
+      {
+        "label": "台山市交通运输局：港航经营与川岛出行指南",
+        "url": "https://www.cnts.gov.cn/zfgzbm/sjtysj/ggqsydwxxgk/content/post_3423601.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/guides/shanzui-port.md",
+    "body": "# 山咀港\n\n川岛镇大陆侧水陆换乘点。往上川、下川分别乘船，需另核当天班次。\n\n## 分岛码头和购票\n\n台山交通运输局公开资料列有山咀港往返上川、下川航线。上川岛对应三洲码头，可转飞沙滩景区方向班车；下川岛对应独湾码头，可转王府洲方向班车。\n\n可关注「上下川岛船票官网」，或到山咀港售票大厅购票。航班和岛上接驳以出行当天的售票窗口或运营方公众号通知为准。[台山市交通运输局：台山港航购票及接驳资料](https://www.cnts.gov.cn/zfgzbm/sjtysj/ggqsydwxxgk/content/post_3423601.html)"
+  },
+  {
+    "kind": "guide",
+    "pointOrder": 111,
+    "id": "taishan-coach",
+    "name": "台山汽车总站",
+    "district": "台山市",
+    "cat": "traffic",
+    "tags": [
+      "客运站"
+    ],
+    "summary": "位于台城桥湖路41号的汽车客运站，可作为用户指定的出发地点。",
+    "location": {
+      "lat": 22.263026,
+      "lng": 112.784311,
+      "coordinateSystem": "GCJ-02"
+    },
+    "fieldSources": {
+      "summary": {
+        "label": "台山市交通运输局：台山汽车总站简介",
+        "url": "https://www.cnts.gov.cn/zfgzbm/sjtysj/ggqsydwxxgk/content/post_3423600.html",
+        "verifiedOn": "2026-12-06"
+      },
+      "location": {
+        "label": "高德地图：台山汽车总站",
+        "url": "https://www.amap.com/place/B02EE0O64O",
+        "verifiedOn": "2026-12-06"
+      }
+    },
+    "sources": [],
+    "uri": "viking://resources/goyi/guides/taishan-coach.md",
+    "body": "# 台山汽车总站\n\n位于台城桥湖路41号的汽车客运站，可作为用户指定的出发地点。"
+  },
+  {
+    "kind": "guide",
+    "pointOrder": 112,
+    "id": "traffic-from-gz",
+    "sources": [
+      {
+        "label": "Go邑整理资料，暂无外部链接",
+        "url": "",
+        "status": "pending"
+      }
+    ],
+    "name": "广州/深圳往返江门",
+    "district": "交通",
+    "cat": "traffic",
+    "tags": [
+      "高铁",
+      "城际",
+      "自驾"
+    ],
+    "summary": "往返江门可按出发地选择铁路或公路出行；具体班次、换乘、路况和预计耗时需向运营方或实时地图查询。",
+    "tip": "出发前查询当天班次和实时路线，不使用固定分钟数或固定油费。",
+    "uri": "viking://resources/goyi/guides/traffic-from-gz.md",
+    "body": "# 广州/深圳往返江门\n\n往返江门可按出发地选择铁路或公路出行；具体班次、换乘、路况和预计耗时需向运营方或实时地图查询。"
+  },
+  {
+    "kind": "guide",
+    "pointOrder": 113,
+    "id": "traffic-in-city",
+    "sources": [
+      {
+        "label": "Go邑整理资料，暂无外部链接",
+        "url": "",
+        "status": "pending"
+      }
+    ],
+    "name": "市内出行",
+    "district": "交通",
+    "cat": "traffic",
+    "tags": [
+      "公交",
+      "打车",
+      "自驾"
+    ],
+    "summary": "市内出行应结合出发地与目的地选择交通方式；跨区班次、换乘和耗时尚未形成可核实的逐段资料。",
+    "tip": "规划预留交通时间，缺少逐段依据时不承诺换乘或到达时间。",
+    "uri": "viking://resources/goyi/guides/traffic-in-city.md",
+    "body": "# 市内出行\n\n市内出行应结合出发地与目的地选择交通方式；跨区班次、换乘和耗时尚未形成可核实的逐段资料。"
+  },
+  {
+    "kind": "guide",
+    "pointOrder": 114,
+    "id": "traffic-kaiping",
+    "sources": [
+      {
+        "label": "Go邑整理资料，暂无外部链接",
+        "url": "",
+        "status": "pending"
+      }
+    ],
+    "name": "开平碉楼联票",
+    "district": "交通",
+    "cat": "traffic",
+    "tags": [
+      "门票",
+      "联游",
+      "世界遗产"
+    ],
+    "summary": "开平碉楼游览涉及景区与碉楼检票；票种、联游范围、价格和有效期须按购票规则核对，不能统一认定当天有效。",
+    "tip": "进入碉楼可能需再次验票；联票使用期限以实际购买的票种为准。",
+    "uri": "viking://resources/goyi/guides/traffic-kaiping.md",
+    "body": "# 开平碉楼联票\n\n开平碉楼游览涉及景区与碉楼检票；票种、联游范围、价格和有效期须按购票规则核对，不能统一认定当天有效。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 11,
+    "id": "aofengshan",
+    "name": "鳌峰山森林公园",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "自然",
+      "登山",
+      "城市公园"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ],
+      "avoidLowWalking": true
+    },
+    "summary": "恩平城区山林公园，登山栈道连接龙廊、纪念亭等游览节点，可沿途观赏城区景观。",
+    "address": {
+      "text": "江门市恩平市恩城街道新园路鳌峰山南门",
+      "scope": "entrance"
+    },
+    "location": {
+      "lat": 22.19289,
+      "lng": 112.315388,
+      "coordinateSystem": "GCJ-02"
+    },
+    "fieldSources": {
+      "location": {
+        "label": "腾讯位置服务：恩平市鳌峰山森林公园-南门，用户确认默认点位，POI 4627183794018424336",
+        "url": "https://apis.map.qq.com/ws/place/v1/search",
+        "verifiedOn": "2026-12-02"
+      },
+      "summary": {
+        "label": "江门市政府：鳌峰山游览介绍",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3427055.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "address": {
+        "label": "腾讯位置服务：鳌峰山森林公园南门地址，用户确认默认点位",
+        "url": "https://apis.map.qq.com/ws/place/v1/search",
+        "verifiedOn": "2026-12-02"
+      }
+    },
+    "tip": "默认定位新园路南门，可按游览段改选西门或东门。核对防火、天气、车辆及步行通行安排，步行强度随路线变化。",
+    "uri": "viking://resources/goyi/places/enping/aofengshan.md",
+    "body": "# 鳌峰山森林公园\n\n恩平城区山林公园，登山栈道连接龙廊、纪念亭等游览节点，可沿途观赏城区景观。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 12,
+    "id": "aviation-museum",
+    "name": "恩平航空科技馆",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "恩平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于恩平泉林黄金小镇，展示航空科技，并介绍冯如的航空事迹。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：恩平航空科技馆",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3553147.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：恩平航空科技馆",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3553147.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/enping/aviation-museum.md",
+    "body": "# 恩平航空科技馆\n\n位于恩平泉林黄金小镇，展示航空科技，并介绍冯如的航空事迹。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 13,
+    "id": "enping-museum",
+    "name": "恩平市博物馆",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "恩平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "介绍恩平地方历史、革命历史、拉美华侨与本地民俗，可作室内研学候选。",
+    "sources": [
+      {
+        "label": "江门市文旅局：江门博物馆参观指南",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3521/post_3521346.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文旅局：江门博物馆参观指南",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3521/post_3521346.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放与预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/enping/enping-museum.md",
+    "body": "# 恩平市博物馆\n\n介绍恩平地方历史、革命历史、拉美华侨与本地民俗，可作室内研学候选。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 14,
+    "id": "evergrande-hot-spring",
+    "name": "江门恒大泉都旅游度假区",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "恩平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "官方名录列为3A，现有官方介绍以温泉度假为特色，温泉、住宿及各设施当前开放情况待核。",
+    "address": {
+      "text": "恩平市",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门恒大泉都旅游度假区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/ajjq/content/post_2866396.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门恒大泉都旅游度假区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/ajjq/content/post_2866396.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "江门恒大泉都旅游度假区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/ajjq/content/post_2866396.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/enping/evergrande-hot-spring.md",
+    "body": "# 江门恒大泉都旅游度假区\n\n官方名录列为3A，现有官方介绍以温泉度假为特色，温泉、住宿及各设施当前开放情况待核。\n\n位置：恩平市。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 15,
+    "id": "fengru-memorial-hall",
+    "name": "冯如航空文化纪念馆",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "恩平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "位于恩平恩城北部鳌峰山顶，展示冯如生平与航空史料。与泉林黄金小镇内的航空科技馆是两个地点。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：冯如航空文化纪念馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：冯如航空文化纪念馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约、船班及体验场次以当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/enping/fengru-memorial-hall.md",
+    "body": "# 冯如航空文化纪念馆\n\n位于恩平恩城北部鳌峰山顶，展示冯如生平与航空史料。与泉林黄金小镇内的航空科技馆是两个地点。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 10,
+    "id": "fengru",
+    "name": "冯如故居",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "历史",
+      "航空",
+      "研学"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "牛江镇昌梅村的岭南古宅，与冯如航空历史相关，可结合当地文史资料了解航空先驱的经历。",
+    "address": {
+      "text": "江门市恩平市牛江镇昌梅村冯如故居",
+      "scope": "area"
+    },
+    "location": {
+      "lat": 22.370825,
+      "lng": 112.389002,
+      "coordinateSystem": "GCJ-02"
+    },
+    "fieldSources": {
+      "location": {
+        "label": "腾讯位置服务：冯如故居(冯如文史馆)，用户确认合并点位，POI 754000640686357477",
+        "url": "https://apis.map.qq.com/ws/place/v1/search",
+        "verifiedOn": "2026-12-02"
+      },
+      "summary": {
+        "label": "江门市文广旅体局：冯如故居与航空文化游览介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/ggwh/ggwhzx/content/post_3553149.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "address": {
+        "label": "江门市文广旅体局：冯如故居与航空文化游览介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/ggwh/ggwhzx/content/post_3553149.html",
+        "verifiedOn": "2026-12-02"
+      }
+    },
+    "tip": "默认采用腾讯地图合并标注的“冯如故居(冯如文史馆)”点位，地图地址为宝华街80号。现场确认具体场馆、参观入口及开放预约安排。",
+    "uri": "viking://resources/goyi/places/enping/fengru.md",
+    "body": "# 冯如故居\n\n牛江镇昌梅村的岭南古宅，与冯如航空历史相关，可结合当地文史资料了解航空先驱的经历。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 16,
+    "id": "jinjiang-hot-spring",
+    "name": "锦江温泉旅游度假区",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "恩平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "位于恩平大田镇朗底，江门市景区名录列为4A。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：锦江温泉旅游度假区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站：锦江温泉旅游度假区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2867144.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：锦江温泉旅游度假区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/enping/jinjiang-hot-spring.md",
+    "body": "# 锦江温泉旅游度假区\n\n位于恩平大田镇朗底，江门市景区名录列为4A。\n\n开放、门票和预约安排以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 17,
+    "id": "micang-lecai-park",
+    "name": "米仓村簕菜文化创意园",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "恩平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "位于恩城街道米仓村白沙水村，文旅资料介绍有簕菜茶、烧饼、濑粉制作体验。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：米仓村簕菜文化创意园相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：米仓村簕菜文化创意园相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约、船班及体验场次以当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/enping/micang-lecai-park.md",
+    "body": "# 米仓村簕菜文化创意园\n\n位于恩城街道米仓村白沙水村，文旅资料介绍有簕菜茶、烧饼、濑粉制作体验。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 18,
+    "id": "quanlin",
+    "name": "恩平泉林黄金小镇",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "恩平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "恩平的4A级旅游景区，可结合镇内航空科技馆了解当地航空文化。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：江门市A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市文广旅体局：恩平航空科技馆",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3553147.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：江门市A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/enping/quanlin.md",
+    "body": "# 恩平泉林黄金小镇\n\n恩平的4A级旅游景区，可结合镇内航空科技馆了解当地航空文化。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 19,
+    "id": "shanquanwan",
+    "name": "山泉湾温泉旅游度假区",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "恩平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "位于恩平大田镇朗底，江门市景区名录列为4A。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：山泉湾温泉旅游度假区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府门户网站：山泉湾温泉旅游度假区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2867144.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：山泉湾温泉旅游度假区",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/enping/shanquanwan.md",
+    "body": "# 山泉湾温泉旅游度假区\n\n位于恩平大田镇朗底，江门市景区名录列为4A。\n\n开放、门票和预约安排以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 20,
+    "id": "xiema-village",
+    "name": "歇马举人村",
+    "district": "恩平市",
+    "cat": "spot",
+    "tags": [
+      "恩平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于恩平圣堂镇，有科举文化、古祠堂与壁画。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：歇马举人村相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：歇马举人村相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/jplyxl/content/post_3308890.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约、船班及体验场次以当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/enping/xiema-village.md",
+    "body": "# 歇马举人村\n\n位于恩平圣堂镇，有科举文化、古祠堂与壁画。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 21,
+    "id": "chenshan-village",
+    "name": "雅瑶陈山村",
+    "district": "鹤山市",
+    "cat": "spot",
+    "tags": [
+      "鹤山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "位于雅瑶镇，村内有陈山火龙文化馆、李铁夫故居与铁夫画阁。节庆表演以当年公告为准。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：雅瑶陈山村",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/hszx/content/post_3395985.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：雅瑶陈山村",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/hszx/content/post_3395985.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/heshan/chenshan-village.md",
+    "body": "# 雅瑶陈山村\n\n位于雅瑶镇，村内有陈山火龙文化馆、李铁夫故居与铁夫画阁。节庆表演以当年公告为准。\n\n开放、门票和预约安排以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 9,
+    "id": "dayanshan",
+    "name": "大雁山森林公园",
+    "district": "鹤山市",
+    "cat": "spot",
+    "tags": [
+      "自然",
+      "登山",
+      "森林"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ],
+      "avoidLowWalking": true
+    },
+    "summary": "鹤山的山林游览目的地，设有登山与邀月湖周边休闲体验，可按体力选择游览段。",
+    "address": {
+      "text": "江门市鹤山市广东大雁山森林公园西门",
+      "scope": "entrance"
+    },
+    "location": {
+      "lat": 22.779626,
+      "lng": 113.02108,
+      "coordinateSystem": "GCJ-02"
+    },
+    "parking": {
+      "note": "2026年重阳交通公告列有西门体育公园停车场等停放点，适用节日临时管制期间；日常开放、收费及车位须另核。"
+    },
+    "ticket": {
+      "priceCents": 0,
+      "note": "2026年9月文旅推介标注门票免费；园内体验、餐饮等另行核价，出发前确认现行政策。"
+    },
+    "fieldSources": {
+      "location": {
+        "label": "腾讯位置服务：广东大雁山森林公园-西门，用户确认默认点位，POI 13341916002910670863",
+        "url": "https://apis.map.qq.com/ws/place/v1/search",
+        "verifiedOn": "2026-12-02"
+      },
+      "parking": {
+        "label": "鹤山市公安局：2026年重阳大雁山停车与交通管制公告",
+        "url": "https://www.heshan.gov.cn/zwdt/tzgg/content/post_3570195.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "summary": {
+        "label": "江门市文广旅体局：大雁山游览及西门资讯",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/cytj/content/post_3549853.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "address": {
+        "label": "江门市文广旅体局：大雁山游览及西门资讯",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/cytj/content/post_3549853.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "ticket": {
+        "label": "江门市文广旅体局：大雁山游览及西门资讯",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/cytj/content/post_3549853.html",
+        "verifiedOn": "2026-12-02"
+      }
+    },
+    "tip": "关注防火、天气和登山通行公告；本条地址指向西门，导航时再确认实际入口。",
+    "uri": "viking://resources/goyi/places/heshan/dayanshan.md",
+    "body": "# 大雁山森林公园\n\n鹤山的山林游览目的地，设有登山与邀月湖周边休闲体验，可按体力选择游览段。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 8,
+    "id": "gulaoshuixiang",
+    "name": "江门古劳水乡旅游区",
+    "district": "鹤山市",
+    "cat": "spot",
+    "tags": [
+      "水乡",
+      "湿地",
+      "游船"
+    ],
+    "planning": {
+      "interests": [
+        "nature",
+        "history"
+      ]
+    },
+    "summary": "位于鹤山市古劳镇的水乡旅游区，周边具有河网、鱼塘与围墩聚落景观。",
+    "address": {
+      "text": "江门市鹤山市古劳镇，江门古劳水乡旅游区",
+      "scope": "area"
+    },
+    "location": {
+      "lat": 22.824429,
+      "lng": 112.953318,
+      "coordinateSystem": "GCJ-02"
+    },
+    "fieldSources": {
+      "location": {
+        "label": "腾讯位置服务：江门古劳水乡·宾客中心，用户确认默认点位，POI 18202724299899580735",
+        "url": "https://apis.map.qq.com/ws/place/v1/search",
+        "verifiedOn": "2026-12-02"
+      },
+      "summary": {
+        "label": "鹤山湾区办：华侨城古劳水乡区域介绍",
+        "url": "https://www.jiangmen.gov.cn/newygadwq/fw/content/post_2218237.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "address": {
+        "label": "鹤山湾区办：古劳水乡地理位置",
+        "url": "https://www.jiangmen.gov.cn/newygadwq/fw/content/post_2218237.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "parking": {
+        "label": "江门市文广旅体局：古劳水乡自驾游停车指引（2024年）",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3117/mpost_3117910.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "ticket": {
+        "label": "江门市政府：古劳水乡2025年4月票务公告",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3278333.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "openHours": {
+        "label": "江门市政府：古劳水乡2025年4月运营时间公告",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3278333.html",
+        "verifiedOn": "2026-12-02"
+      }
+    },
+    "ticket": {
+      "note": "2025年4月公告恢复门票收费，后续另有夜游优惠报道；当前票种、价格及游船是否包含须向景区确认。"
+    },
+    "parking": {
+      "note": "2024年文旅指引建议自驾停旅游区停车场后步行至游客中心；现行入口、收费与车位须另核。"
+    },
+    "openHours": "2025年4月公告为周一至周四09:00–18:30、周五至周日09:00–21:00。此为历史公告，出游日期的现行安排待核实。",
+    "tip": "默认定位江门古劳水乡·宾客中心。确认车辆通行、停车入口、票种与游船项目；其他村落点位需分别查询。",
+    "uri": "viking://resources/goyi/places/heshan/gulaoshuixiang.md",
+    "body": "# 江门古劳水乡旅游区\n\n位于鹤山市古劳镇的水乡旅游区，周边具有河网、鱼塘与围墩聚落景观。\n\n## 导航与到达\n\n优先搜索「古劳水乡游客服务中心」。第三方游览指南列出「古劳水乡接驾花园停车场」及游客中心码头，实际入口和游船安排以现场为准。\n\n[鹤山市文旅局：古劳水乡游客服务中心](https://www.heshan.gov.cn/jmhswhgdj/gkmlpt/content/3/3502/post_3502779.html?jump=true) · [携程：古劳水乡停车和游船码头](https://you.ctrip.com/sight/heshan1182/50794.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 22,
+    "id": "heshan-museum",
+    "name": "鹤山市博物馆",
+    "district": "鹤山市",
+    "cat": "spot",
+    "tags": [
+      "鹤山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "可了解鹤山水乡民俗、地方历史与珠玑移民历史。临展内容以场馆当期公告为准。",
+    "sources": [
+      {
+        "label": "江门市文旅局：江门博物馆参观指南",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3521/post_3521346.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文旅局：江门博物馆参观指南",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3521/post_3521346.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放与预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/heshan/heshan-museum.md",
+    "body": "# 鹤山市博物馆\n\n可了解鹤山水乡民俗、地方历史与珠玑移民历史。临展内容以场馆当期公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 23,
+    "id": "liangzan-home",
+    "name": "梁赞故居",
+    "district": "鹤山市",
+    "cat": "spot",
+    "tags": [
+      "鹤山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "位于鹤山市古劳镇东便村，是当地咏春文化相关文物点。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：江门市文物保护单位一览表",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2857/post_2857913.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：江门市文物保护单位一览表",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2857/post_2857913.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/heshan/liangzan-home.md",
+    "body": "# 梁赞故居\n\n位于鹤山市古劳镇东便村，是当地咏春文化相关文物点。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 24,
+    "id": "xiangcaodi",
+    "name": "香草地",
+    "district": "鹤山市",
+    "cat": "spot",
+    "tags": [
+      "鹤山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "以香草种植、花茶和科普研学为主题，开放项目及体验场次以园区公告为准。",
+    "address": {
+      "text": "鹤山市",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "香草地公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2993594.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "香草地公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2993594.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "香草地公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2993594.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/heshan/xiangcaodi.md",
+    "body": "# 香草地\n\n以香草种植、花茶和科普研学为主题，开放项目及体验场次以园区公告为准。\n\n位置：鹤山市。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 25,
+    "id": "baishuidai-amusement",
+    "name": "白水带缤纷乐园景区",
+    "district": "江海区",
+    "cat": "spot",
+    "tags": [
+      "江海",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "白水带风景区内的体育及亲子游玩点，邻近城央绿廊和横坑村。",
+    "address": {
+      "text": "江海区白水带风景名胜区内",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "白水带缤纷乐园景区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3012150.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "白水带缤纷乐园景区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3012150.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "白水带缤纷乐园景区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3012150.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/jianghai/baishuidai-amusement.md",
+    "body": "# 白水带缤纷乐园景区\n\n白水带风景区内的体育及亲子游玩点，邻近城央绿廊和横坑村。\n\n位置：江海区白水带风景名胜区内。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 6,
+    "id": "baishuidai",
+    "name": "白水带风景区",
+    "district": "江海区",
+    "cat": "spot",
+    "tags": [
+      "自然",
+      "绿道",
+      "登山"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ],
+      "avoidLowWalking": true
+    },
+    "summary": "江海区的城市休闲山林片区，可沿白水带大道绿道散步，也有登山步道。",
+    "address": {
+      "text": "江门市江海区江海一路142号白水带公园南门",
+      "scope": "entrance"
+    },
+    "location": {
+      "lat": 22.580806,
+      "lng": 113.108299,
+      "coordinateSystem": "GCJ-02"
+    },
+    "parking": {
+      "note": "2026年9月文旅介绍记载区内设有停车场；入口、现行费率与剩余车位须另核。"
+    },
+    "fieldSources": {
+      "location": {
+        "label": "腾讯位置服务：白水带公园-南门，用户确认默认点位，POI 2026679552284387605",
+        "url": "https://apis.map.qq.com/ws/place/v1/search",
+        "verifiedOn": "2026-12-02"
+      },
+      "parking": {
+        "label": "江门市文广旅体局：白水带配套设施",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/st/content/post_3545757.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "summary": {
+        "label": "江门市文广旅体局：春日公园推荐",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3456227.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "address": {
+        "label": "腾讯位置服务：白水带公园-南门地址，用户确认默认点位",
+        "url": "https://apis.map.qq.com/ws/place/v1/search",
+        "verifiedOn": "2026-12-02"
+      }
+    },
+    "tip": "默认定位南门，可按游览片区改选其他入口。核对防火及天气管制，车辆通行和周边场馆开放安排出发前确认。",
+    "uri": "viking://resources/goyi/places/jianghai/baishuidai.md",
+    "body": "# 白水带风景区\n\n江海区的城市休闲山林片区，可沿白水带大道绿道散步，也有登山步道。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 26,
+    "id": "changlang-eco-park",
+    "name": "长廊生态园",
+    "district": "江海区",
+    "cat": "spot",
+    "tags": [
+      "江海",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "农业与湿地休闲景区，有自然观赏、农耕研学和亲子游乐等区域。",
+    "address": {
+      "text": "江海区东海路，江珠高速礼乐收费站旁",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "长廊生态园公开介绍",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2993/post_2993459.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "长廊生态园公开介绍",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2993/post_2993459.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "长廊生态园公开介绍",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2993/post_2993459.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/jianghai/changlang-eco-park.md",
+    "body": "# 长廊生态园\n\n农业与湿地休闲景区，有自然观赏、农耕研学和亲子游乐等区域。\n\n位置：江海区东海路，江珠高速礼乐收费站旁。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 7,
+    "id": "chenshaobai",
+    "name": "陈少白故居",
+    "district": "江海区",
+    "cat": "spot",
+    "tags": [
+      "历史",
+      "侨乡",
+      "故居"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于外海的近代建筑，由莎萝坪和白园组成，两处以白桥相连，适合了解陈少白及侨乡历史。",
+    "address": {
+      "text": "江门市江海区外海街道南华里1号",
+      "scope": "operator"
+    },
+    "location": {
+      "lat": 22.588697,
+      "lng": 113.148023,
+      "coordinateSystem": "GCJ-02"
+    },
+    "fieldSources": {
+      "location": {
+        "label": "腾讯位置服务：陈少白故居，用户确认默认点位，POI 4308084974389139906",
+        "url": "https://apis.map.qq.com/ws/place/v1/search",
+        "verifiedOn": "2026-12-02"
+      },
+      "summary": {
+        "label": "江门市文广旅体局：陈少白故居",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/qxwh/content/post_3545770.html",
+        "verifiedOn": "2026-12-02"
+      },
+      "address": {
+        "label": "江门市文广旅体局：陈少白故居",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/qxwh/content/post_3545770.html",
+        "verifiedOn": "2026-12-02"
+      }
+    },
+    "tip": "参观前向管理方确认开放日、预约及票务安排；保护文物，按现场参观范围游览。",
+    "uri": "viking://resources/goyi/places/jianghai/chenshaobai.md",
+    "body": "# 陈少白故居\n\n位于外海的近代建筑，由莎萝坪和白园组成，两处以白桥相连，适合了解陈少白及侨乡历史。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 27,
+    "id": "hengkeng",
+    "name": "横坑村（彩虹村）",
+    "district": "江海区",
+    "cat": "spot",
+    "tags": [
+      "江海",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于江海城央绿廊碧道附近，可与白水带等滨水节点一起了解。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：横坑村（彩虹村）",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_3237095.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：横坑村（彩虹村）",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_3237095.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/jianghai/hengkeng.md",
+    "body": "# 横坑村（彩虹村）\n\n位于江海城央绿廊碧道附近，可与白水带等滨水节点一起了解。\n\n开放、门票和预约安排以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 28,
+    "id": "jianghai-science-museum",
+    "name": "江海区科技馆",
+    "district": "江海区",
+    "cat": "spot",
+    "tags": [
+      "江海",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "提供科普展览与体验，已有通过官方公众号预约参观的公开资料，出行前核对场次。",
+    "sources": [
+      {
+        "label": "江门市政府：江海区科技馆预约",
+        "url": "https://www.jiangmen.gov.cn/gzhd/msrx/wqhg/content/post_2856967.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：江海区科技馆预约",
+        "url": "https://www.jiangmen.gov.cn/gzhd/msrx/wqhg/content/post_2856967.html",
+        "verifiedOn": "2026-12-15"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "uri": "viking://resources/goyi/places/jianghai/jianghai-science-museum.md",
+    "body": "# 江海区科技馆\n\n提供科普展览与体验，已有通过官方公众号预约参观的公开资料，出行前核对场次。\n\n[江门市政府：江海区科技馆预约](https://www.jiangmen.gov.cn/gzhd/msrx/wqhg/content/post_2856967.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 29,
+    "id": "longxihu-reading",
+    "name": "龙溪湖阅读中心",
+    "district": "江海区",
+    "cat": "spot",
+    "tags": [
+      "江海",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "位于龙溪湖畔，免费开放的公共阅读空间。具体开馆安排以馆方公告为准。",
+    "sources": [
+      {
+        "label": "江门市政府：龙溪湖阅读中心",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3564297.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：龙溪湖阅读中心",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3564297.html",
+        "verifiedOn": "2026-12-15"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "uri": "viking://resources/goyi/places/jianghai/longxihu-reading.md",
+    "body": "# 龙溪湖阅读中心\n\n位于龙溪湖畔，免费开放的公共阅读空间。具体开馆安排以馆方公告为准。\n\n[江门市政府：龙溪湖阅读中心](https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3564297.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 30,
+    "id": "longxihu",
+    "name": "龙溪湖公园",
+    "district": "江海区",
+    "cat": "spot",
+    "tags": [
+      "江海",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "江海区湖畔公园，龙溪湖阅读中心位于公园核心景观带。",
+    "sources": [
+      {
+        "label": "江门市政府：江门晒太阳好去处",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3427055.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：江门晒太阳好去处",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3427055.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/jianghai/longxihu.md",
+    "body": "# 龙溪湖公园\n\n江海区湖畔公园，龙溪湖阅读中心位于公园核心景观带。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 31,
+    "id": "xiasha-park",
+    "name": "城央绿廊下沙公园",
+    "district": "江海区",
+    "cat": "spot",
+    "tags": [
+      "江海",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "江海城央绿廊碧道的滨水公园，适合散步休憩。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：城央绿廊下沙公园",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3484695.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：城央绿廊下沙公园",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/gxjhzx/content/post_3484695.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/jianghai/xiasha-park.md",
+    "body": "# 城央绿廊下沙公园\n\n江海城央绿廊碧道的滨水公园，适合散步休憩。\n\n开放、门票和预约安排以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 32,
+    "id": "chikan",
+    "name": "赤坎华侨古镇",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "开平侨乡骑楼古镇，建筑沿潭江展开。2026年11月获评国家4A级旅游景区。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：赤坎华侨古镇获评4A",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3589517.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：赤坎华侨古镇获评4A",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3589517.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/kaiping/chikan.md",
+    "body": "# 赤坎华侨古镇\n\n开平侨乡骑楼古镇，建筑沿潭江展开。2026年11月获评国家4A级旅游景区。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。\n\n## 导航与到达\n\n赤坎镇古镇大道18号。镇政府出行指南建议一日游优先搜索「赤坎华侨古镇南门停车场」，入住景区酒店优先搜索「北门停车场」。南北门均有游客服务中心，实际进门按当日指引。\n\n[开平赤坎镇：古镇出行指南](https://www.kaiping.gov.cn/ckzrmzf/ckly/ckgzxm/content/post_3291527.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 33,
+    "id": "dasha-tea-valley",
+    "name": "大沙里欢茶谷",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "茶文化景区，有茶园、制茶体验屋，可了解大沙茶。采茶和制茶场次以景区安排为准。",
+    "address": {
+      "text": "开平市大沙镇",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "大沙里欢茶谷公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2993597.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "大沙里欢茶谷公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2993597.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "大沙里欢茶谷公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2993597.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/kaiping/dasha-tea-valley.md",
+    "body": "# 大沙里欢茶谷\n\n茶文化景区，有茶园、制茶体验屋，可了解大沙茶。采茶和制茶场次以景区安排为准。\n\n位置：开平市大沙镇。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 34,
+    "id": "fengyili",
+    "name": "开平凤仪里旅游区",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "活化后的碉楼古村落，有华侨博物馆、农耕文化馆和村史馆。",
+    "address": {
+      "text": "开平市塘口镇",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "开平凤仪里旅游区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/kpzx/content/post_3538893.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "开平凤仪里旅游区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/kpzx/content/post_3538893.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "开平凤仪里旅游区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/kpzx/content/post_3538893.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/kaiping/fengyili.md",
+    "body": "# 开平凤仪里旅游区\n\n活化后的碉楼古村落，有华侨博物馆、农耕文化馆和村史馆。\n\n位置：开平市塘口镇。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 35,
+    "id": "kaiping-art-museum",
+    "name": "开平市美术馆",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于长沙东兴大道安吉路东2号，馆方页面列为免费开放。具体展览和开馆日期按馆方公告。",
+    "sources": [
+      {
+        "label": "开平市美术馆官网",
+        "url": "https://www.kaiping.gov.cn/kpswhgdlytyj/kpmsg",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "开平市美术馆官网",
+        "url": "https://www.kaiping.gov.cn/kpswhgdlytyj/kpmsg",
+        "verifiedOn": "2026-12-15"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "uri": "viking://resources/goyi/places/kaiping/kaiping-art-museum.md",
+    "body": "# 开平市美术馆\n\n位于长沙东兴大道安吉路东2号，馆方页面列为免费开放。具体展览和开馆日期按馆方公告。\n\n[开平市美术馆官网](https://www.kaiping.gov.cn/kpswhgdlytyj/kpmsg)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 36,
+    "id": "kaiping-museum",
+    "name": "开平市博物馆",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "开平文博场馆，可结合开平碉楼与村落了解侨乡历史。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：开平市博物馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：开平市博物馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约和当期展览以场馆当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/kaiping/kaiping-museum.md",
+    "body": "# 开平市博物馆\n\n开平文博场馆，可结合开平碉楼与村落了解侨乡历史。\n\n## 地址与常规开放\n\n长沙街道金山西路1号之2第1座（梁金山公园内）。馆方列为周二至周日9:00–17:00，免费开放；周一闭馆，节假日以馆方当期安排为准。[开平市博物馆官网](https://www.kaiping.gov.cn/kpswhgdlytyj/kpbwg/gzww/mryw)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 37,
+    "id": "liyuan",
+    "name": "开平立园",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于塘口镇的侨乡园林，是开平碉楼文化旅游区的游览片区之一。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：开平立园",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3523/post_3523534.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：开平立园",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3523/post_3523534.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/kaiping/liyuan.md",
+    "body": "# 开平立园\n\n位于塘口镇的侨乡园林，是开平碉楼文化旅游区的游览片区之一。\n\n开放、门票和预约安排以场馆或景区当日公告为准。\n\n## 导航与到达\n\n地图搜索「开平碉楼文化旅游区—立园景区」。出游攻略记载景区入口有停车场。\n\n[南方+：开平碉楼自驾与景区入口](https://static.nfnews.com/content/202604/17/c12345349.html?enterColumnId=30829)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 38,
+    "id": "majianglong",
+    "name": "马降龙碉楼村落",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于开平百合镇，可结合百合饺子了解当地侨乡风物。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：马降龙碉楼村落相关资料",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3133/post_3133126.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：马降龙碉楼村落相关资料",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3133/post_3133126.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约、船班及体验场次以当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/kaiping/majianglong.md",
+    "body": "# 马降龙碉楼村落\n\n位于开平百合镇，可结合百合饺子了解当地侨乡风物。\n\n## 导航与到达\n\n地图搜索「马降龙景区」并确认目的地为开平百合镇。具体车场入口以景区指示为准。\n\n[南方+：开平碉楼自驾与景区入口](https://static.nfnews.com/content/202604/17/c12345349.html?enterColumnId=30829)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 39,
+    "id": "ruishilou",
+    "name": "锦江里瑞石楼",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于蚬冈镇锦江里，楼体采用钢筋混凝土结构，外部有多种西式穹顶造型。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：锦江里瑞石楼",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/qdqq/hwqq/content/post_3192876.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：锦江里瑞石楼",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/qdqq/hwqq/content/post_3192876.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/kaiping/ruishilou.md",
+    "body": "# 锦江里瑞石楼\n\n位于蚬冈镇锦江里，楼体采用钢筋混凝土结构，外部有多种西式穹顶造型。\n\n开放、门票和预约安排以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 40,
+    "id": "tangkou-old-market",
+    "name": "塘口旧墟旅游区",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "开平塘口的旧墟街区，先锋天下粮仓书店由旧粮仓筒仓改造。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：踏青来江门",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3482117.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：踏青来江门",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3482117.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/kaiping/tangkou-old-market.md",
+    "body": "# 塘口旧墟旅游区\n\n开平塘口的旧墟街区，先锋天下粮仓书店由旧粮仓筒仓改造。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 41,
+    "id": "tangkou-pioneer-bookstore",
+    "name": "先锋天下粮仓书店",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于塘口旧墟，由旧粮仓改造的书店和文化空间。",
+    "sources": [
+      {
+        "label": "台山市政府：塘口先锋书店",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3495112.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "台山市政府：塘口先锋书店",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3495112.html",
+        "verifiedOn": "2026-12-15"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "uri": "viking://resources/goyi/places/kaiping/tangkou-pioneer-bookstore.md",
+    "body": "# 先锋天下粮仓书店\n\n位于塘口旧墟，由旧粮仓改造的书店和文化空间。\n\n[台山市政府：塘口先锋书店](https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3495112.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 42,
+    "id": "zhou-chen-memorial",
+    "name": "周文雍陈铁军烈士纪念园",
+    "district": "开平市",
+    "cat": "spot",
+    "tags": [
+      "开平",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "以周文雍、陈铁军事迹为主题，内有烈士纪念馆，开馆与预约安排见馆方公告。",
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "周文雍陈铁军烈士纪念园公开介绍",
+        "url": "https://www.kaiping.gov.cn/kpszfw/xwdt/tzgg/content/post_3216368.html",
+        "status": "verified"
+      },
+      {
+        "label": "开平市退役军人事务局：关于更改纪念馆开馆时间的通知",
+        "url": "https://www.kaiping.gov.cn/kpstyjrswj/tzgg/content/post_3438342.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "周文雍陈铁军烈士纪念园公开介绍",
+        "url": "https://www.kaiping.gov.cn/kpszfw/xwdt/tzgg/content/post_3216368.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "周文雍陈铁军烈士纪念园公开介绍",
+        "url": "https://www.kaiping.gov.cn/kpszfw/xwdt/tzgg/content/post_3216368.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "openHours": {
+        "label": "开平市退役军人事务局：关于更改纪念馆开馆时间的通知",
+        "url": "https://www.kaiping.gov.cn/kpstyjrswj/tzgg/content/post_3438342.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "address": {
+      "text": "开平市百合镇茅冈路67号",
+      "scope": "exact"
+    },
+    "openHours": "2026年2月馆方公告为周二至周日开馆、周一闭馆，特殊情况或节假日需预约。出行前复核。",
+    "catalogueOnly": [
+      "address",
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/kaiping/zhou-chen-memorial.md",
+    "body": "# 周文雍陈铁军烈士纪念园\n\n以周文雍、陈铁军事迹为主题，内有烈士纪念馆，开馆与预约安排见馆方公告。\n\n位置：开平市百合镇茅冈路67号。\n\n2026年2月馆方公告为周二至周日开馆、周一闭馆，特殊情况或节假日需预约。出行前复核。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 5,
+    "id": "zilicun",
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：自力村碉楼群",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/dl/content/post_3545728.html",
+        "verifiedOn": "2026-12-15"
+      },
+      "address": {
+        "label": "江门市文广旅体局：自力村碉楼群",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/dl/content/post_3545728.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "address": {
+      "text": "开平市塘口镇自力村",
+      "scope": "area"
+    },
+    "planning": {
+      "avoidLowWalking": true,
+      "excludedPeriods": [
+        "晚上"
+      ],
+      "interests": [
+        "history"
+      ]
+    },
+    "sceneCode": "ZL",
+    "name": "开平自力村碉楼群",
+    "district": "开平市",
+    "emoji": "🏰",
+    "summary": "开平塘口镇的碉楼村落，属于世界文化遗产“开平碉楼与村落”。多座碉楼散落在水田和荷塘之间。",
+    "displayWorks": [
+      {
+        "workId": "rangzidanfei",
+        "filmingNote": "影片在自力村碉楼群取景，铭石楼等作为重要场景入镜；从碉楼建筑讲到侨乡历史。",
+        "sources": [
+          {
+            "label": "江门市文旅局：开平碉楼与铭石楼",
+            "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3258/post_3258272.html",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "visitNote": "需购门票进入村落核心区，村内以步行为主，注意防晒补水。",
+    "openHours": "当前营业及停止入园时刻待核实，请查景区当日公告。",
+    "suggestedDuration": "90–120 分钟",
+    "narration": {
+      "language": "yue-CN",
+      "label": "粤语 · AI 合成",
+      "transcript": "欢迎嚟到开平自力村！眼前呢啲高高嘅碉楼，结合咗居住同防御功能，建筑装饰又融合中式同西式特色。过去开平一带受洪灾同匪患影响，出洋谋生嘅华侨有咗积蓄，就返乡或者汇款起楼，希望为家人提供安稳嘅住所。自力村嘅铭石楼，由旅美华侨方润文喺一九二五年回乡兴建，亦係电影《让子弹飞》嘅取景地。睇电影之外，不妨留意楼上嘅装饰、窗户同周围田园，感受侨乡建筑同乡村环境嘅关系。参观时按照景区路线行，进入楼内要留意楼梯同人流，唔好攀爬围栏。门票、可参观楼层同开放时间，请以景区当日公告为准，预留充足时间慢慢欣赏。",
+      "durationSeconds": 47
+    },
+    "topic": 1,
+    "uri": "viking://resources/goyi/places/kaiping/zilicun.md",
+    "body": "# 开平自力村碉楼群\n\n开平塘口镇的碉楼村落，属于世界文化遗产“开平碉楼与村落”。多座碉楼散落在水田和荷塘之间。\n\n## 上楼验票\n\n开平市政府门户网站公开的景区说明提到，进入碉楼参观需出示门票凭证。可开放的楼栋以当天景区安排为准。[开平市人民政府：自力村碉楼检票说明](https://www.kaiping.gov.cn/kpszfw/zwgk/zdlyxxgkzl/lyscjgzfxx/lyts/content/post_3496548.html)\n\n## 导航与到达\n\n地图搜索「自力村景区」并确认目的地为开平塘口镇。停车入口和临时绕行按景区当日指示。\n\n[南方+：开平碉楼自驾与景区入口](https://static.nfnews.com/content/202604/17/c12345349.html?enterColumnId=30829)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 43,
+    "id": "beijie-railway-site",
+    "name": "新宁铁路北街火车站旧址",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "蓬江",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "新宁铁路北街站候车大楼旧址，展示侨办铁路历史。",
+    "sources": [
+      {
+        "label": "江门市文旅局：江门市博物馆服务保障信息",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文旅局：江门市博物馆服务保障信息",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "openHours": {
+        "label": "江门市文旅局：江门市博物馆服务保障信息",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "常规安排为周二至周日9:00–17:00，16:00停止入场，免费开放；节假日以馆方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/pengjiang/beijie-railway-site.md",
+    "body": "# 新宁铁路北街火车站旧址\n\n新宁铁路北街站候车大楼旧址，展示侨办铁路历史。\n\n常规安排为周二至周日9:00–17:00，16:00停止入场，免费开放；节假日以馆方公告为准。\n\n[江门市文旅局：江门市博物馆服务保障信息](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 44,
+    "id": "changdi-museum",
+    "name": "江门市博物馆长堤分馆",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "蓬江",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于长堤历史文化街区，围绕江门商埠与骑楼街区的市井生活展示。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：江门市博物馆长堤分馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：江门市博物馆长堤分馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约和当期展览以场馆当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/pengjiang/changdi-museum.md",
+    "body": "# 江门市博物馆长堤分馆\n\n位于长堤历史文化街区，围绕江门商埠与骑楼街区的市井生活展示。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 1,
+    "id": "changdi",
+    "fieldSources": {
+      "summary": {
+        "label": "蓬江区政府：长堤历史文化街区",
+        "url": "https://www.pjq.gov.cn/jrpj/pjly/content/post_3546953.html",
+        "verifiedOn": "2026-11-29"
+      },
+      "address": {
+        "label": "蓬江区政府：长堤历史文化街区",
+        "url": "https://www.pjq.gov.cn/jrpj/pjly/content/post_3546953.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "address": {
+      "text": "江门市蓬江区长堤历史文化街区，跃进路以南、胜利路以北、蓬莱路以东、蓬江河以西",
+      "scope": "area"
+    },
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "sceneCode": "CD",
+    "name": "长堤历史文化街区",
+    "district": "蓬江区",
+    "emoji": "🏬",
+    "summary": "位于蓬江区的历史街区，以骑楼、侨屋和侨乡街巷风貌为特色。",
+    "displayWorks": [
+      {
+        "workId": "kuangbiao",
+        "filmingNote": "《狂飙》大量街景在长堤历史文化街区取景，中西交融的骑楼构成剧中的街头背景。",
+        "sources": [
+          {
+            "label": "蓬江区政府：百年侨街的新生",
+            "url": "https://www.pjq.gov.cn/jrpj/pjly/content/post_3546953.html",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "visitNote": "建议傍晚前往，骑楼街区适合步行慢逛拍照；周边小吃与咖啡馆集中。",
+    "openHours": "街区公共空间与商户营业需分别核对，暂无已核实的统一开放窗口。",
+    "suggestedDuration": "60–90 分钟",
+    "narration": {
+      "language": "yue-CN",
+      "label": "粤语 · AI 合成",
+      "transcript": "欢迎嚟到长堤历史文化街区！呢度位于江门蓬江区，沿住蓬江河发展起来。上世纪二三十年代，码头客运同商贸好兴旺，旅馆、剧院、商号沿街开设，长堤仲有「小广州」嘅称呼。你眼前嘅骑楼，结合咗中式同西式建筑特色，楼下可以遮阳避雨，楼上就係住屋。好多建筑都同华侨回乡投资有关。电视剧《狂飙》大量街景喺呢度拍摄，熟悉嘅骑楼街，亦係街坊每日生活嘅地方。打卡嗰阵，不妨留意窗框、柱头同招牌，慢慢睇侨乡建筑嘅细节。行街影相记得让开通道，唔好阻住街坊同商铺出入。开放安排同店铺营业时间，请以现场公告为准。",
+      "durationSeconds": 45
+    },
+    "topic": 0,
+    "uri": "viking://resources/goyi/places/pengjiang/changdi.md",
+    "body": "# 长堤历史文化街区\n\n位于蓬江区的历史街区，以骑楼、侨屋和侨乡街巷风貌为特色。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 45,
+    "id": "chaolian-lubian",
+    "name": "潮连卢边社区",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "蓬江",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "潮连街道东部的传统村落社区，有侨乡古宅和烧鹅、鱼饼等西江风味。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：潮连卢边社区相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3143978.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：潮连卢边社区相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3143978.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约、船班及体验场次以当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/pengjiang/chaolian-lubian.md",
+    "body": "# 潮连卢边社区\n\n潮连街道东部的传统村落社区，有侨乡古宅和烧鹅、鱼饼等西江风味。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 46,
+    "id": "chensha-memorial",
+    "name": "陈白沙纪念馆",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "蓬江",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "以陈白沙生平和岭南心学为主题的纪念馆，属于江门市博物馆馆群。",
+    "sources": [
+      {
+        "label": "江门市文旅局：江门市博物馆服务保障信息",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文旅局：江门市博物馆服务保障信息",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "openHours": {
+        "label": "江门市文旅局：江门市博物馆服务保障信息",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "常规安排为周二至周日9:00–17:00，16:00停止入场，免费开放；节假日以馆方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/pengjiang/chensha-memorial.md",
+    "body": "# 陈白沙纪念馆\n\n以陈白沙生平和岭南心学为主题的纪念馆，属于江门市博物馆馆群。\n\n常规安排为周二至周日9:00–17:00，16:00停止入场，免费开放；节假日以馆方公告为准。\n\n[江门市文旅局：江门市博物馆服务保障信息](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 47,
+    "id": "diaotai-site",
+    "name": "钓台故址",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "蓬江",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于蓬江区堤中路与钓台路交接处，现存部分是原三进院落的后座。",
+    "sources": [
+      {
+        "label": "江门市文旅局：江门市博物馆服务保障信息",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文旅局：江门市博物馆服务保障信息",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "openHours": {
+        "label": "江门市文旅局：江门市博物馆服务保障信息",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "常规安排为周二至周日9:00–17:00，16:00停止入场，免费开放；节假日以馆方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/pengjiang/diaotai-site.md",
+    "body": "# 钓台故址\n\n位于蓬江区堤中路与钓台路交接处，现存部分是原三进院落的后座。\n\n常规安排为周二至周日9:00–17:00，16:00停止入场，免费开放；节假日以馆方公告为准。\n\n[江门市文旅局：江门市博物馆服务保障信息](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 48,
+    "id": "duruan-bitter-melon-park",
+    "name": "杜阮凉瓜田园综合体旅游景区",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "蓬江",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "以杜阮凉瓜为主题，串联凉瓜博物馆、农耕研学和亲子游乐，可结合上巷村凉瓜美食街。",
+    "address": {
+      "text": "蓬江区杜阮镇叱石片区",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "杜阮凉瓜田园综合体旅游景区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3589917.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "杜阮凉瓜田园综合体旅游景区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3589917.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "杜阮凉瓜田园综合体旅游景区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3589917.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/pengjiang/duruan-bitter-melon-park.md",
+    "body": "# 杜阮凉瓜田园综合体旅游景区\n\n以杜阮凉瓜为主题，串联凉瓜博物馆、农耕研学和亲子游乐，可结合上巷村凉瓜美食街。\n\n位置：蓬江区杜阮镇叱石片区。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 49,
+    "id": "hetang-gaocun",
+    "name": "荷塘高村",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "蓬江",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "荷塘镇高村村有鱼饼工坊和以村史、本地民俗为题的墙绘。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：荷塘高村相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3424424.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：荷塘高村相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/pkzx/content/post_3424424.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约、船班及体验场次以当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/pengjiang/hetang-gaocun.md",
+    "body": "# 荷塘高村\n\n荷塘镇高村村有鱼饼工坊和以村史、本地民俗为题的墙绘。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 50,
+    "id": "liangxi",
+    "name": "良溪古村",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "蓬江",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "棠下镇的历史文化村落，流传珠玑巷移民落籍良溪的故事。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：良溪古村",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/jmgk/content/post_3461031.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：良溪古村",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/jmgk/content/post_3461031.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/pengjiang/liangxi.md",
+    "body": "# 良溪古村\n\n棠下镇的历史文化村落，流传珠玑巷移民落籍良溪的故事。\n\n开放、门票和预约安排以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 51,
+    "id": "qiaodu-museum",
+    "name": "中国侨都华侨华人博物馆",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "蓬江",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "通过华侨华人历史展了解江门侨乡的移民历史和侨乡建筑。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：踏青来江门",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3482117.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：踏青来江门",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3482117.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/pengjiang/qiaodu-museum.md",
+    "body": "# 中国侨都华侨华人博物馆\n\n通过华侨华人历史展了解江门侨乡的移民历史和侨乡建筑。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。\n\n## 常规开放安排\n\n常规安排为周二至周日9:00–17:00，16:00停止入场，免费开放；节假日以馆方公告为准。\n\n该时段以馆方服务保障信息为依据。[江门市文旅局：江门市博物馆服务保障信息](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/ggwhtyxxgk/fwbzxx/content/post_3435030.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 1,
+    "id": "qimingli",
+    "sources": [
+      {
+        "label": "江门市政府：启明里旅游休闲街区",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3262771.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市文广旅体局：启明里地址与停车资讯（2025年3月发布）",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3262/post_3262826.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：启明里旅游休闲街区",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3262771.html",
+        "verifiedOn": "2026-11-29"
+      },
+      "address": {
+        "label": "江门市文广旅体局：启明里地址与停车资讯（2025年3月发布）",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3262/post_3262826.html",
+        "verifiedOn": "2026-11-30"
+      },
+      "parking": {
+        "label": "江门市文广旅体局：启明里地址与停车资讯（2025年3月发布）",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3262/post_3262826.html",
+        "verifiedOn": "2026-11-30"
+      }
+    },
+    "address": {
+      "text": "江门市蓬江区跃进路启明里2号",
+      "scope": "area"
+    },
+    "parking": {
+      "note": "2025年3月文旅局资讯列有周边咪表泊位及内部停车场；车辆入口、现行收费、余位和临时管制须另核，不表示免费或保证可停。"
+    },
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "name": "启明里",
+    "district": "蓬江区",
+    "cat": "spot",
+    "tags": [
+      "侨屋",
+      "文创街区",
+      "咖啡",
+      "夜游"
+    ],
+    "summary": "江门主城区的侨乡历史街区，保留华侨古屋并发展文旅休闲业态，已入选国家级旅游休闲街区。",
+    "tip": "街区内不同商户的营业安排需分别确认，不能由街区活动推定全天营业。",
+    "uri": "viking://resources/goyi/places/pengjiang/qimingli.md",
+    "body": "# 启明里\n\n江门主城区的侨乡历史街区，保留华侨古屋并发展文旅休闲业态，已入选国家级旅游休闲街区。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 52,
+    "id": "aloe-estate",
+    "name": "瑷露德玛芦荟庄园",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "芦荟种植与农业科普主题庄园，可结合四九镇的乡村游和研学。",
+    "address": {
+      "text": "台山市四九镇",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "瑷露德玛芦荟庄园公开介绍",
+        "url": "https://www.cnts.gov.cn/zfgzbm/skgswj/tpxw/content/post_3082873.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "瑷露德玛芦荟庄园公开介绍",
+        "url": "https://www.cnts.gov.cn/zfgzbm/skgswj/tpxw/content/post_3082873.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "瑷露德玛芦荟庄园公开介绍",
+        "url": "https://www.cnts.gov.cn/zfgzbm/skgswj/tpxw/content/post_3082873.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/aloe-estate.md",
+    "body": "# 瑷露德玛芦荟庄园\n\n芦荟种植与农业科普主题庄园，可结合四九镇的乡村游和研学。\n\n位置：台山市四九镇。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 5,
+    "id": "chuanislands",
+    "roadAccess": {
+      "pointId": "shanzui-port",
+      "transfer": "陆路只到山咀港，还需候船、乘船及岛上接驳；按所选岛核对当天船班。"
+    },
+    "sources": [
+      {
+        "label": "台山市交通运输局：港航经营与川岛出行指南",
+        "url": "https://www.cnts.gov.cn/zfgzbm/sjtysj/ggqsydwxxgk/content/post_3423601.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "台山市交通运输局：港航经营与川岛出行指南",
+        "url": "https://www.cnts.gov.cn/zfgzbm/sjtysj/ggqsydwxxgk/content/post_3423601.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "name": "上下川岛",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "海岛",
+      "沙滩",
+      "夏日"
+    ],
+    "summary": "上川岛和下川岛是不同目的地，往返山咀港有各自航线，岛上码头与景区之间还涉及接驳。",
+    "tip": "先明确上川或下川、出发码头及目标景区，再核对当天船班、天气停航与接驳；本条不提供单一导航坐标。",
+    "uri": "viking://resources/goyi/places/taishan/chuanislands.md",
+    "body": "# 上下川岛\n\n上川岛和下川岛是不同目的地，往返山咀港有各自航线，岛上码头与景区之间还涉及接驳。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 53,
+    "id": "fuyue-village",
+    "name": "浮月村",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "位于斗山镇，以风格各异的侨乡洋楼闻名，可与梅家大院和海口埠安排同程。",
+    "sources": [
+      {
+        "label": "台山市政府：台山旅游线路与浮月村",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "台山市政府：台山旅游线路与浮月村",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放与预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/fuyue-village.md",
+    "body": "# 浮月村\n\n位于斗山镇，以风格各异的侨乡洋楼闻名，可与梅家大院和海口埠安排同程。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 54,
+    "id": "guanghai-fish-market",
+    "name": "广海水产交易中心",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "位于台山广海镇，可结合当地渔港和海鲜风味了解渔业集市。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：广海水产交易中心相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3538177.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：广海水产交易中心相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3538177.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约和当期展览以场馆当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/guanghai-fish-market.md",
+    "body": "# 广海水产交易中心\n\n位于台山广海镇，可结合当地渔港和海鲜风味了解渔业集市。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 55,
+    "id": "guishui-village",
+    "name": "台山桂水村旅游景区",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "传统侨村，保留侨韵老街和乡村景观，有稻田、荷塘及桂水濑粉。花期和市集按日期另查。",
+    "address": {
+      "text": "台山市台城街道桂水村",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "台山桂水村旅游景区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/tszx/content/post_3377176.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "台山桂水村旅游景区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/tszx/content/post_3377176.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "台山桂水村旅游景区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/tszx/content/post_3377176.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/guishui-village.md",
+    "body": "# 台山桂水村旅游景区\n\n传统侨村，保留侨韵老街和乡村景观，有稻田、荷塘及桂水濑粉。花期和市集按日期另查。\n\n位置：台山市台城街道桂水村。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 56,
+    "id": "haikoubu",
+    "name": "海口埠",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "台山侨乡旧墟，设有台山银信博物馆，可了解华侨书信与汇款历史。",
+    "sources": [
+      {
+        "label": "江门市工信局：江门工业旅游",
+        "url": "https://www.jiangmen.gov.cn/jmgxj/gkmlpt/content/3/3533/post_3533028.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市工信局：江门工业旅游",
+        "url": "https://www.jiangmen.gov.cn/jmgxj/gkmlpt/content/3/3533/post_3533028.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/haikoubu.md",
+    "body": "# 海口埠\n\n台山侨乡旧墟，设有台山银信博物馆，可了解华侨书信与汇款历史。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 57,
+    "id": "huanghuali-museum",
+    "name": "伍炳亮黄花梨艺博馆",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "台山的木作主题展馆，可了解黄花梨家具和中式榫卯。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：伍炳亮黄花梨艺博馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：伍炳亮黄花梨艺博馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约和当期展览以场馆当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/huanghuali-museum.md",
+    "body": "# 伍炳亮黄花梨艺博馆\n\n台山的木作主题展馆，可了解黄花梨家具和中式榫卯。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 58,
+    "id": "kangqiao-hot-spring",
+    "name": "台山康桥温泉",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "白沙镇温泉度假景区，官方名录列为4A。",
+    "address": {
+      "text": "台山市白沙镇朗南铜锣地村",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "台山康桥温泉公开介绍",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "台山康桥温泉公开介绍",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "台山康桥温泉公开介绍",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/kangqiao-hot-spring.md",
+    "body": "# 台山康桥温泉\n\n白沙镇温泉度假景区，官方名录列为4A。\n\n位置：台山市白沙镇朗南铜锣地村。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 59,
+    "id": "langqinwan",
+    "name": "浪琴湾渔村",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "位于台山北陡镇浪琴湾一带，沿海分布多个滨海渔村。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：浪琴湾渔村相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3538177.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：浪琴湾渔村相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/qxms/content/post_3538177.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约和当期展览以场馆当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/langqinwan.md",
+    "body": "# 浪琴湾渔村\n\n位于台山北陡镇浪琴湾一带，沿海分布多个滨海渔村。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 60,
+    "id": "linjilu-education",
+    "name": "林基路红色教育基地",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "介绍台山籍林基路的生平事迹，可与都斛镇的其他文旅点一起安排。",
+    "address": {
+      "text": "台山市都斛镇大纲村",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "林基路红色教育基地公开介绍",
+        "url": "https://www.cnts.gov.cn/zjzc/dzzrmzf/zjgk/lyjd/content/post_3459147.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "林基路红色教育基地公开介绍",
+        "url": "https://www.cnts.gov.cn/zjzc/dzzrmzf/zjgk/lyjd/content/post_3459147.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "林基路红色教育基地公开介绍",
+        "url": "https://www.cnts.gov.cn/zjzc/dzzrmzf/zjgk/lyjd/content/post_3459147.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/linjilu-education.md",
+    "body": "# 林基路红色教育基地\n\n介绍台山籍林基路的生平事迹，可与都斛镇的其他文旅点一起安排。\n\n位置：台山市都斛镇大纲村。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 6,
+    "id": "meijiayuan",
+    "fieldSources": {
+      "summary": {
+        "label": "台山市政府：梅家大院介绍",
+        "url": "https://www.cnts.gov.cn/jmtssrfz/gkmlpt/content/3/3472/post_3472478.html",
+        "verifiedOn": "2026-12-15"
+      },
+      "location": {
+        "label": "高德地图：梅家大院，端芬镇六乡村（景点中心）",
+        "url": "https://www.amap.com/place/B02EE01XLY",
+        "verifiedOn": "2026-12-06"
+      }
+    },
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "sceneCode": "MJ",
+    "name": "台山梅家大院",
+    "district": "台山市",
+    "emoji": "🏘️",
+    "summary": "台山端芬镇的侨乡建筑群，二至三层骑楼成排围合成长方形集市空地，保留近代商埠空间。",
+    "displayWorks": [
+      {
+        "workId": "rangzidanfei",
+        "filmingNote": "大院是影片取景地之一，骑楼式商铺及广场构成侨乡商埠风貌；从建筑讲到华侨返乡建屋的故事。",
+        "sources": [
+          {
+            "label": "江门市政府：跟着影视游江门",
+            "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3301774.html",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "visitNote": "游览范围、商户收费及车辆停放应分别核对，不把临时优惠或活动安排视为长期规则。",
+    "openHours": "公共空间、店铺与活动场地需分别确认，暂无已核实的统一开放窗口。",
+    "suggestedDuration": "45–60 分钟",
+    "narration": {
+      "language": "yue-CN",
+      "label": "粤语 · AI 合成",
+      "transcript": "你而家见到嘅，係台山梅家大院。根据江门市政府介绍，大院由一百零八座骑楼式商铺组成，係华侨返乡建屋嘅代表。行喺广场同骑楼之间，你可以留意中式建筑细节同西式立柱点样结合，感受侨乡商埠嘅特色。电影《让子弹飞》曾经喺呢度拍摄，镜头入面嘅建筑，亦承载住街坊真实嘅生活。大院仍然保留传统茶楼同杂货铺，参观时不妨放慢脚步，睇下商铺同骑楼嘅关系，想象以前人来人往嘅圩市。影相记得尊重居民，唔好擅自走入私人房屋；入店参观或者上楼，要先征得同意。开放范围同商铺营业时间，以现场指示为准，带走照片，亦记得保持环境整洁。",
+      "durationSeconds": 47
+    },
+    "topic": 1,
+    "location": {
+      "lat": 22.041529,
+      "lng": 112.747211,
+      "coordinateSystem": "GCJ-02"
+    },
+    "uri": "viking://resources/goyi/places/taishan/meijiayuan.md",
+    "body": "# 台山梅家大院\n\n台山端芬镇的侨乡建筑群，二至三层骑楼成排围合成长方形集市空地，保留近代商埠空间。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 61,
+    "id": "nanyang-returnee-museum",
+    "name": "台山市南洋归侨文化博物馆",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "位于海宴镇五丰村，参观可和东南亚风情小食街同程安排。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：台山市南洋归侨文化博物馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/tszx/content/post_3445904.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：台山市南洋归侨文化博物馆相关资料",
+        "url": "https://www.jiangmen.gov.cn/home/sqdt/tszx/content/post_3445904.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约和当期展览以场馆当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/nanyang-returnee-museum.md",
+    "body": "# 台山市南洋归侨文化博物馆\n\n位于海宴镇五丰村，参观可和东南亚风情小食街同程安排。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 62,
+    "id": "naqin",
+    "name": "那琴半岛地质海洋公园",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "位于台山北陡镇，可陆路前往的滨海景区。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：那琴半岛地质海洋公园",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2867144.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：那琴半岛地质海洋公园",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2867144.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/naqin.md",
+    "body": "# 那琴半岛地质海洋公园\n\n位于台山北陡镇，可陆路前往的滨海景区。\n\n开放、门票和预约安排以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 63,
+    "id": "taicheng-old-town",
+    "name": "台城历史文化街区",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "台山老城的骑楼街区，可结合西门墟了解侨乡建筑及非遗。",
+    "sources": [
+      {
+        "label": "江门市工信局：江门工业旅游",
+        "url": "https://www.jiangmen.gov.cn/jmgxj/gkmlpt/content/3/3533/post_3533028.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市工信局：江门工业旅游",
+        "url": "https://www.jiangmen.gov.cn/jmgxj/gkmlpt/content/3/3533/post_3533028.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/taicheng-old-town.md",
+    "body": "# 台城历史文化街区\n\n台山老城的骑楼街区，可结合西门墟了解侨乡建筑及非遗。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 64,
+    "id": "taishan-overseas-chinese-museum",
+    "name": "台山市华侨文化博物馆",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "以台山侨乡历史、华侨人物和侨乡文物为主题的专题博物馆，与海宴五丰村南洋归侨文化博物馆为不同场所。",
+    "address": {
+      "text": "台山市",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "台山市华侨文化博物馆公开介绍",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "台山市华侨文化博物馆公开介绍",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "台山市华侨文化博物馆公开介绍",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/ztbd/qylyzt/content/post_3026710.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/taishan-overseas-chinese-museum.md",
+    "body": "# 台山市华侨文化博物馆\n\n以台山侨乡历史、华侨人物和侨乡文物为主题的专题博物馆，与海宴五丰村南洋归侨文化博物馆为不同场所。\n\n位置：台山市。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 65,
+    "id": "wufeng-village",
+    "name": "五丰村东南亚风情旅游区",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "位于台山海宴镇，有东南亚归侨文化、特色小食街和主题庭院。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：五丰村东南亚风情旅游区相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2993496.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：五丰村东南亚风情旅游区相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2993496.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约和当期展览以场馆当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/wufeng-village.md",
+    "body": "# 五丰村东南亚风情旅游区\n\n位于台山海宴镇，有东南亚归侨文化、特色小食街和主题庭院。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 66,
+    "id": "xiyunlai-hot-spring",
+    "name": "台山喜运来温泉度假区",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "台山温泉度假点，官方名录列为3A，具体开放的泡池和票务以运营方公告为准。",
+    "address": {
+      "text": "台山市",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "台山喜运来温泉度假区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2867144.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "台山喜运来温泉度假区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2867144.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "台山喜运来温泉度假区公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/ajjq/content/post_2867144.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/xiyunlai-hot-spring.md",
+    "body": "# 台山喜运来温泉度假区\n\n台山温泉度假点，官方名录列为3A，具体开放的泡池和票务以运营方公告为准。\n\n位置：台山市。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 67,
+    "id": "yihe-hot-spring",
+    "name": "台山颐和温泉养生度假区",
+    "district": "台山市",
+    "cat": "spot",
+    "tags": [
+      "台山",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "summary": "台山温泉度假景区，名录列为3A，可与三合镇乡村休闲点搭配。",
+    "address": {
+      "text": "台山市三合镇",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "台山颐和温泉养生度假区公开介绍",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3298718.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "台山颐和温泉养生度假区公开介绍",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3298718.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "台山颐和温泉养生度假区公开介绍",
+        "url": "https://www.cnts.gov.cn/tssrmzf/tsyw/tskx/content/post_3298718.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/taishan/yihe-hot-spring.md",
+    "body": "# 台山颐和温泉养生度假区\n\n台山温泉度假景区，名录列为3A，可与三合镇乡村休闲点搭配。\n\n位置：台山市三合镇。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 4,
+    "id": "chencun",
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：奔跑吧陈皮村取景",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3572462.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "planning": {
+      "excludedPeriods": [
+        "晚上"
+      ],
+      "interests": [
+        "history"
+      ]
+    },
+    "sceneCode": "CC",
+    "name": "新会陈皮村",
+    "district": "新会区",
+    "emoji": "🍊",
+    "summary": "《奔跑吧》取景的陈皮主题文旅地标，可了解陈皮工坊与地方风味。",
+    "displayWorks": [
+      {
+        "workId": "benpaoba",
+        "filmingNote": "节目曾在陈皮村录制；从《粤旅玩家》实地取景的冈州古巷切入，讲新会陈皮的晒制与陈化。",
+        "sources": [
+          {
+            "label": "江门市政府门户网站录制报道",
+            "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3572462.html",
+            "status": "verified"
+          },
+          {
+            "label": "新会区文旅局取景报道",
+            "url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/gzdt/content/post_3524054.html",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "workId": "yuelvwanjia",
+        "filmingNote": "栏目在冈州古巷等地实地取景，展示陈皮晒制与陈化过程。",
+        "sources": [
+          {
+            "label": "新会区文旅局取景报道",
+            "url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/gzdt/content/post_3524054.html",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "visitNote": "陈皮批发与体验店集中，可试饮陈皮茶；节假日人多。",
+    "openHours": "园区商户与体验项目营业安排可能不同，暂无已核实的统一开放窗口。",
+    "suggestedDuration": "60–90 分钟",
+    "narration": {
+      "language": "yue-CN",
+      "label": "粤语 · AI 合成",
+      "transcript": "一齐嚟行新会陈皮村！呢度以陈皮文化为主题，可以从一片柑皮，认识晒制、存放同陈化嘅过程。喺陈皮文化体验馆，你可以了解产区、年份同传统工艺，慢慢睇陈皮点样随时间变化。园区嘅冈州古巷有青砖石板路同文创商铺，亦係《粤旅玩家》重点取景嘅地方。综艺节目《奔跑吧》同样嚟过新会陈皮村录制，想跟住镜头游新会，呢度就係其中一站。除咗睇展览，现场仲有陈皮手作同特色餐食，可以按当日安排选择体验。买手信之前，记得问清楚产地、年份同价钱，按自己需要选择。店铺营业、体验项目同开放时间，都以现场公布为准，唔使赶，慢慢感受陈皮村嘅风味。",
+      "durationSeconds": 48
+    },
+    "topic": 1,
+    "uri": "viking://resources/goyi/places/xinhui/chencun.md",
+    "body": "# 新会陈皮村\n\n《奔跑吧》取景的陈皮主题文旅地标，可了解陈皮工坊与地方风味。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 68,
+    "id": "chenpi-culture-museum",
+    "name": "新会陈皮文化博物馆",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于丽宫新会陈皮产业园打造的新会陈皮古道，展示陈皮文化，可与园内陈皮餐饮一起安排。",
+    "sources": [
+      {
+        "label": "新会区政府：新会陈皮古道",
+        "url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/tpxw/content/post_3441692.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "新会区政府：新会陈皮古道",
+        "url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/tpxw/content/post_3441692.html",
+        "verifiedOn": "2026-12-15"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "uri": "viking://resources/goyi/places/xinhui/chenpi-culture-museum.md",
+    "body": "# 新会陈皮文化博物馆\n\n位于丽宫新会陈皮产业园打造的新会陈皮古道，展示陈皮文化，可与园内陈皮餐饮一起安排。\n\n[新会区政府：新会陈皮古道](https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/tpxw/content/post_3441692.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 69,
+    "id": "classic-furniture-city",
+    "name": "新会古典家具城",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "以古典家具展销和木作展示为特色，可结合家具博览中心了解材料和传统工艺。",
+    "address": {
+      "text": "新会区大泽镇",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "新会古典家具城公开介绍",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_2775529.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "新会古典家具城公开介绍",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_2775529.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "新会古典家具城公开介绍",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_2775529.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/xinhui/classic-furniture-city.md",
+    "body": "# 新会古典家具城\n\n以古典家具展销和木作展示为特色，可结合家具博览中心了解材料和传统工艺。\n\n位置：新会区大泽镇。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 4,
+    "id": "gudou",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：古兜温泉综合度假区",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/wq/content/post_3545750.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：古兜温泉综合度假区",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/wq/content/post_3545750.html",
+        "verifiedOn": "2026-11-29"
+      },
+      "address": {
+        "label": "江门市文广旅体局：古兜温泉综合度假区",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyjd/wq/content/post_3545750.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "address": {
+      "text": "江门市新会区崖门镇古兜山",
+      "scope": "area"
+    },
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "name": "古兜温泉小镇",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "温泉",
+      "度假",
+      "山海"
+    ],
+    "summary": "位于新会区崖门镇的综合温泉度假区，具有不同类型的温泉及休闲配套。",
+    "tip": "温泉、住宿及其他项目可能分别收费，当前未核实统一票价或全区营业时间。",
+    "uri": "viking://resources/goyi/places/xinhui/gudou.md",
+    "body": "# 古兜温泉小镇\n\n位于新会区崖门镇的综合温泉度假区，具有不同类型的温泉及休闲配套。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 3,
+    "id": "guifengshan",
+    "sources": [
+      {
+        "label": "江门市政府：圭峰山游览片区与观光车报道",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3504039.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：圭峰山游览片区与观光车报道",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3504039.html",
+        "verifiedOn": "2026-11-29"
+      },
+      "parking": {
+        "label": "新会区政府：圭峰山配套停车场2023年收费公告",
+        "url": "https://www.xinhui.gov.cn/jmxhqhcj/gkmlpt/content/2/2934/post_2934946.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "parking": {
+      "note": "2023年公告涉及儿童公园和龙山路入口停车场收费，不能推定整个景区停车免费；现行费率与车位另核。"
+    },
+    "planning": {
+      "avoidLowWalking": true,
+      "interests": [
+        "nature"
+      ]
+    },
+    "name": "圭峰山国家森林公园",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "登山",
+      "玉湖",
+      "绿护屏"
+    ],
+    "summary": "新会国家森林公园，包含登山线路与石涧等休闲片区。不同片区的路况与体力需求不同，不能以同一强度概括。",
+    "tip": "先选择具体入口与游览段，再核对防火、节假日管制和交通安排；少步行筛选仍属于规划策略。",
+    "uri": "viking://resources/goyi/places/xinhui/guifengshan.md",
+    "body": "# 圭峰山国家森林公园\n\n新会国家森林公园，包含登山线路与石涧等休闲片区。不同片区的路况与体力需求不同，不能以同一强度概括。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 70,
+    "id": "hongdatang-chenpi",
+    "name": "新会泓达堂陈皮庄园",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "新会陈皮主题庄园，位于区文旅部门推出的陈皮工业旅游线路中。",
+    "address": {
+      "text": "新会区",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "新会泓达堂陈皮庄园公开介绍",
+        "url": "https://www.xinhui.gov.cn/jmxhqwgj/gkmlpt/content/3/3452/post_3452673.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "新会泓达堂陈皮庄园公开介绍",
+        "url": "https://www.xinhui.gov.cn/jmxhqwgj/gkmlpt/content/3/3452/post_3452673.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "新会泓达堂陈皮庄园公开介绍",
+        "url": "https://www.xinhui.gov.cn/jmxhqwgj/gkmlpt/content/3/3452/post_3452673.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/xinhui/hongdatang-chenpi.md",
+    "body": "# 新会泓达堂陈皮庄园\n\n新会陈皮主题庄园，位于区文旅部门推出的陈皮工业旅游线路中。\n\n位置：新会区。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 71,
+    "id": "infinitus-culture-base",
+    "name": "无限极养生文化基地景区",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "工业参观和中医药文化主题场所，可了解生产基地与文化展陈。",
+    "address": {
+      "text": "新会区潭江江心岛",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "无限极养生文化基地景区公开介绍",
+        "url": "https://www.xinhui.gov.cn/jmxhqwgj/gkmlpt/content/3/3452/post_3452673.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "无限极养生文化基地景区公开介绍",
+        "url": "https://www.xinhui.gov.cn/jmxhqwgj/gkmlpt/content/3/3452/post_3452673.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "无限极养生文化基地景区公开介绍",
+        "url": "https://www.xinhui.gov.cn/jmxhqwgj/gkmlpt/content/3/3452/post_3452673.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/xinhui/infinitus-culture-base.md",
+    "body": "# 无限极养生文化基地景区\n\n工业参观和中医药文化主题场所，可了解生产基地与文化展陈。\n\n位置：新会区潭江江心岛。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 72,
+    "id": "jingmei",
+    "name": "京梅功夫侨村",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "位于崖门镇，是蔡李佛拳发源地，有陈享故居、洪圣始祖馆等。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：京梅功夫侨村",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2993/post_2993611.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：京梅功夫侨村",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2993/post_2993611.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、门票和预约安排以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/xinhui/jingmei.md",
+    "body": "# 京梅功夫侨村\n\n位于崖门镇，是蔡李佛拳发源地，有陈享故居、洪圣始祖馆等。\n\n开放、门票和预约安排以场馆或景区当日公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 73,
+    "id": "kuiboyuan",
+    "name": "葵博园",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "可了解新会蒲葵、葵扇及火画葵扇技艺；手作安排以当期公告为准。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：葵博园相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：葵博园相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约和当期展览以场馆当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/xinhui/kuiboyuan.md",
+    "body": "# 葵博园\n\n可了解新会蒲葵、葵扇及火画葵扇技艺；手作安排以当期公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 74,
+    "id": "liangqichao-home",
+    "name": "梁启超故居",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "新会的梁启超纪念点，适合了解梁氏家风及其历史背景。",
+    "sources": [
+      {
+        "label": "江门市文广旅体局：影视机构实地采风",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/ggwh/ggwhzx/content/post_3188446.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市文广旅体局：影视机构实地采风",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/ggwh/ggwhzx/content/post_3188446.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约及票务安排待核实，请以场馆或景区当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/xinhui/liangqichao-home.md",
+    "body": "# 梁启超故居\n\n新会的梁启超纪念点，适合了解梁氏家风及其历史背景。\n\n开放、预约及票务安排待核实，请以场馆或景区当日公告为准。\n\n## 预约与停车步行接驳\n\n可通过「梁启超故居纪念馆」微信公众号核对开放和预约安排。[江门市政府门户网站：梁启超故居预约](https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_2850733.html)\n\n按2026年10月23日起施行的通告，P2停车场通往景区的主干道、鱼塘周边和荷花池侧道路等指定路段，每天8:30–18:30禁止机动车通行和停放。[江门市文旅局：梁启超故居景区周边道路通行通告](https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/ggwh/ggwhzx/content/post_3575540.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 2,
+    "id": "renminhuitang",
+    "fieldSources": {
+      "summary": {
+        "label": "新会发布政务报道：新会人民会堂取景",
+        "url": "https://www.thepaper.cn/newsDetail_forward_30367831",
+        "verifiedOn": "2026-12-15"
+      }
+    },
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "sceneCode": "RM",
+    "name": "新会人民会堂",
+    "district": "新会区",
+    "emoji": "🏛️",
+    "summary": "位于新会会城惠民西路的会堂建筑，前有宽阔广场，曾作为《狂飙》的取景点。",
+    "displayWorks": [
+      {
+        "workId": "kuangbiao",
+        "filmingNote": "剧集部分镜头在会堂及周边广场取景，从外观与广场切入，讲这座地方会堂的建筑特色与日常用途。",
+        "sources": [
+          {
+            "label": "新会发布取景报道",
+            "url": "https://www.thepaper.cn/newsDetail_forward_30367831",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "visitNote": "会堂正常使用，外观与广场实际可进入范围请以会务和现场安排为准。",
+    "openHours": "会堂会务和活动安排可能影响参观，实际可进入范围与时段待核实。",
+    "suggestedDuration": "20–30 分钟",
+    "narration": {
+      "language": "yue-CN",
+      "label": "粤语 · AI 合成",
+      "transcript": "而家你嚟到新会人民会堂，位置喺会城惠民西路。呢座会堂喺上世纪五十年代兴建，一直承担会议、表演同公共活动嘅用途，亦係新会地方会堂建筑嘅代表。会堂前面有一个宽阔广场，平时会举办唔同活动。电视剧《狂飙》曾经喺呢度取景，影迷可以从外观同广场，寻找熟悉嘅画面。睇建筑嘅时候，试下留意整体布局同入口细节，感受公共建筑嘅庄重气氛。呢度至今仲正常使用，参观要尊重会务安排，唔好自行进入未开放嘅区域。影相时留意来往行人，避开车辆通道。开放范围同活动安排，以现场指示为准；就算唔入内部，喺外围慢慢欣赏一样有意思。",
+      "durationSeconds": 47
+    },
+    "topic": 0,
+    "uri": "viking://resources/goyi/places/xinhui/renminhuitang.md",
+    "body": "# 新会人民会堂\n\n位于新会会城惠民西路的会堂建筑，前有宽阔广场，曾作为《狂飙》的取景点。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 75,
+    "id": "shibansha",
+    "name": "石板沙疍家风情岛",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "summary": "新会睦洲镇的西江小岛，可从睦洲码头乘船到达；石板沙黄沙蚬烹饪技艺为江门市级非遗。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：石板沙疍家风情岛相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/cytj/content/post_3545931.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：石板沙疍家风情岛相关资料",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/lyzx/cytj/content/post_3545931.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约、船班及体验场次以当日公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/xinhui/shibansha.md",
+    "body": "# 石板沙疍家风情岛\n\n新会睦洲镇的西江小岛，可从睦洲码头乘船到达；石板沙黄沙蚬烹饪技艺为江门市级非遗。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 76,
+    "id": "xiaogang-incense",
+    "name": "宝骏小冈香业城",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "围绕小冈香的地方传统产业，展示香文化和岭南民俗。",
+    "address": {
+      "text": "新会区双水镇",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文旅局：2026年11月A级旅游景区名录",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/lyml/content/post_3590773.html",
+        "status": "verified"
+      },
+      {
+        "label": "宝骏小冈香业城公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/ajjq/content/post_2866195.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "宝骏小冈香业城公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/ajjq/content/post_2866195.html",
+        "verifiedOn": "2026-12-09"
+      },
+      "address": {
+        "label": "宝骏小冈香业城公开介绍",
+        "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/zdlyxxgk/lyscjgzfxxgk/ajjq/content/post_2866195.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "当前开放、票务和预约以运营方公告为准。",
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/xinhui/xiaogang-incense.md",
+    "body": "# 宝骏小冈香业城\n\n围绕小冈香的地方传统产业，展示香文化和岭南民俗。\n\n位置：新会区双水镇。\n\n当前开放、票务和预约以运营方公告为准。"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 2,
+    "id": "xiaoniaotiantang",
+    "address": {
+      "text": "江门市新会区会城银湖大道中22号",
+      "scope": "area"
+    },
+    "sources": [
+      {
+        "label": "江门市文广旅体局：小鸟天堂2026年7月营业调整公告",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3514/post_3514818.html",
+        "status": "verified"
+      },
+      {
+        "label": "江门市政府：小鸟天堂2026年4月临时票务调整",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3480031.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府：小鸟天堂榕树与鸟类景观",
+        "url": "https://www.jiangmen.gov.cn/home/bmdt/content/post_2817680.html",
+        "verifiedOn": "2026-12-15"
+      },
+      "openHours": {
+        "label": "江门市文广旅体局：小鸟天堂2026年7月营业调整公告",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3514/post_3514818.html",
+        "verifiedOn": "2026-11-29"
+      },
+      "address": {
+        "label": "新会区文广旅体局：中山新会联游指南（地址字段）",
+        "url": "https://www.xinhui.gov.cn/zlxh/yzxh/lyjd/content/post_3346134.html",
+        "verifiedOn": "2026-11-29"
+      },
+      "ticket": {
+        "label": "江门市政府：小鸟天堂临时票务调整",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3480031.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "openHours": "2026年7月公告自7月1日起为08:00–18:30；该公告按季节调整，出游日期的现行安排仍须另核。",
+    "ticket": {
+      "note": "2026年4月曾因维修临时调整游船及套票，不能把该优惠直接认定为现价；门票、船票与套票应分别核对。"
+    },
+    "planning": {
+      "interests": [
+        "nature"
+      ]
+    },
+    "name": "小鸟天堂",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "观鸟",
+      "巴金",
+      "湿地",
+      "亲子"
+    ],
+    "summary": "巴金散文《鸟的天堂》原型地。榕树独木成林，形成树岛，榕须垂入水中，白鹭栖息其间。",
+    "tip": "观鸟与游船受季节、天气及航线安排影响，出发前核对景区当日公告。",
+    "uri": "viking://resources/goyi/places/xinhui/xiaoniaotiantang.md",
+    "body": "# 小鸟天堂\n\n巴金散文《鸟的天堂》原型地。榕树独木成林，形成树岛，榕须垂入水中，白鹭栖息其间。\n\n## 2026年12月起儿童游船票\n\n2026年12月1日起，身高0.8米及以下儿童免景区门票和游船票；超过0.8米至1.2米（含）的儿童免景区门票，选乘游船需购25元儿童船票。现场实测身高，登船须由购票成人陪同。游船是自选项目，儿童门票与游船票分别计算。[江门市政府门户网站：小鸟天堂儿童游船票调整](https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3580343.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 77,
+    "id": "xinhui-confucian-temple",
+    "name": "新会学宫",
+    "district": "新会区",
+    "cat": "spot",
+    "tags": [
+      "新会",
+      "侨乡"
+    ],
+    "planning": {
+      "interests": [
+        "history"
+      ]
+    },
+    "summary": "新会历史文化地标，保留泮池、大成殿等传统建筑格局。",
+    "sources": [
+      {
+        "label": "江门市政府门户网站：新会学宫相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "status": "verified"
+      }
+    ],
+    "fieldSources": {
+      "summary": {
+        "label": "江门市政府门户网站：新会学宫相关资料",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3524618.html",
+        "verifiedOn": "2026-12-09"
+      }
+    },
+    "tip": "开放时间、预约及票务安排出发前请以景区或场馆当日公告为准。",
+    "openHours": "开放、预约和当期展览以场馆当日公告为准。",
+    "aliases": [
+      "新会区博物馆",
+      "新会博物馆"
+    ],
+    "catalogueOnly": [
+      "openHours"
+    ],
+    "uri": "viking://resources/goyi/places/xinhui/xinhui-confucian-temple.md",
+    "body": "# 新会学宫\n\n新会历史文化地标，保留泮池、大成殿等传统建筑格局。\n\n## 新会区博物馆参观\n\n新会区博物馆的馆址就是新会学宫。常规免费开放时间为周二至周日9:00–17:00，16:30停止进馆，周一闭馆，法定节假日除外。[新会区文旅局：新会区博物馆简介](https://www.xinhui.gov.cn/zwgk/zdlyxxgk/whjgxxgk/ggwhjgqk/content/post_3391322.html)"
+  },
+  {
+    "kind": "place",
+    "pointOrder": 3,
+    "id": "yamen",
+    "fieldSources": {
+      "summary": {
+        "label": "新会区政府：崖南灯塔公园与渔港取景",
+        "url": "https://www.xinhui.gov.cn/zwgk/xhdt/zjdt/content/post_2825069.html",
+        "verifiedOn": "2026-11-29"
+      }
+    },
+    "planning": {
+      "interests": [
+        "history",
+        "nature"
+      ]
+    },
+    "sceneCode": "YM",
+    "name": "崖门渔港 · 崖南灯塔公园",
+    "district": "新会区",
+    "emoji": "🗼",
+    "summary": "崖门渔港附近有崖南灯塔公园和渔船停泊区，《狂飙》部分场景在附近取景。",
+    "displayWorks": [
+      {
+        "workId": "kuangbiao",
+        "filmingNote": "第 35、36 集部分镜头在崖门渔港附近船只停泊处取景，可从渔港风貌讲到崖南的渔业与海味。",
+        "sources": [
+          {
+            "label": "新会区政府取景介绍",
+            "url": "https://www.xinhui.gov.cn/zwgk/xhdt/zjdt/content/post_2825069.html",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "visitNote": "港区注意脚下安全；傍晚看灯塔与日落最佳，海味店可顺路逛。",
+    "openHours": "渔港与灯塔公园并非同一出入口，开放范围和现场通行安排待核实。",
+    "suggestedDuration": "45–60 分钟",
+    "narration": {
+      "language": "yue-CN",
+      "label": "粤语 · AI 合成",
+      "transcript": "欢迎嚟到崖门渔港附近嘅崖南灯塔公园！白色灯塔、海风同渔船，构成咗呢度嘅滨海风景。根据新会区政府介绍，离灯塔公园唔远有大船停泊，电视剧《狂飙》第三十五、三十六集嘅部分镜头，就係喺附近拍摄。取景点同灯塔并唔係同一个位置，打卡时可以留意周边环境，唔好为咗搵镜头而走入作业区域。游览之后，仲可以去崖南社区中心路，睇下售卖鱼干、虾干等海味嘅店铺，了解渔港生活嘅另一面。海边风势同天气变化快，记得带水，留意堤岸同脚下安全。想影渔船，喺公众可以通行嘅地方欣赏就好；现场开放情况，以当地指示为准。",
+      "durationSeconds": 44
+    },
+    "topic": 0,
+    "uri": "viking://resources/goyi/places/xinhui/yamen.md",
+    "body": "# 崖门渔港 · 崖南灯塔公园\n\n崖门渔港附近有崖南灯塔公园和渔船停泊区，《狂飙》部分场景在附近取景。\n\n## 导航与到达\n\n可搜索「崖门渔港游客服务中心」，地址为新会区崖门镇冲边路24号。若仅去灯塔，地图可单独搜索「崖南灯塔公园」。\n\n[江门文旅局：崖门渔港游客服务中心](https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3427/post_3427963.html)"
+  },
+  {
+    "kind": "relation",
+    "id": "benpaoba-chencun",
+    "type": "filmed_at",
+    "workId": "benpaoba",
+    "placeId": "chencun",
+    "status": "pending",
+    "verifiedOn": null,
+    "evidence": [
+      {
+        "sourceId": "source-f63f11993b6f",
+        "locator": "benpaoba-chencun"
+      },
+      {
+        "sourceId": "source-bdd0ddf60e99",
+        "locator": "benpaoba-chencun"
+      }
+    ],
+    "legacySources": [
+      {
+        "label": "江门市政府门户网站录制报道",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3572462.html",
+        "status": "verified"
+      },
+      {
+        "label": "新会区文旅局取景报道",
+        "url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/gzdt/content/post_3524054.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/benpaoba-chencun.md",
+    "body": "# 《奔跑吧》与新会陈皮村\n\n旧资料说明（待复核）：节目曾在陈皮村录制；从《粤旅玩家》实地取景的冈州古巷切入，讲新会陈皮的晒制与陈化。"
+  },
+  {
+    "kind": "relation",
+    "id": "kuangbiao-changdi",
+    "type": "filmed_at",
+    "workId": "kuangbiao",
+    "placeId": "changdi",
+    "status": "pending",
+    "verifiedOn": null,
+    "evidence": [
+      {
+        "sourceId": "source-80a9932cc5db",
+        "locator": "kuangbiao-changdi"
+      }
+    ],
+    "legacySources": [
+      {
+        "label": "蓬江区政府：百年侨街的新生",
+        "url": "https://www.pjq.gov.cn/jrpj/pjly/content/post_3546953.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/kuangbiao-changdi.md",
+    "body": "# 《狂飙》与长堤历史文化街区\n\n旧资料说明（待复核）：《狂飙》大量街景在长堤历史文化街区取景，中西交融的骑楼构成剧中的街头背景。"
+  },
+  {
+    "kind": "relation",
+    "id": "kuangbiao-meijiayuan",
+    "type": "filmed_at",
+    "workId": "kuangbiao",
+    "placeId": "meijiayuan",
+    "status": "verified",
+    "verifiedOn": "2026-12-09",
+    "evidence": [
+      {
+        "sourceId": "source-jiangmen-film-scouting",
+        "locator": "kuangbiao-meijiayuan"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/kuangbiao-meijiayuan.md",
+    "body": "# 《狂飙》与梅家大院\n\n江门市文化广电旅游体育局发布的现场采风报道附图注明该作品在此取景。"
+  },
+  {
+    "kind": "relation",
+    "id": "kuangbiao-renminhuitang",
+    "type": "filmed_at",
+    "workId": "kuangbiao",
+    "placeId": "renminhuitang",
+    "status": "pending",
+    "verifiedOn": null,
+    "evidence": [
+      {
+        "sourceId": "xinhui-30367831",
+        "locator": "hall-caption"
+      }
+    ],
+    "legacySources": [
+      {
+        "label": "新会发布取景报道",
+        "url": "https://www.thepaper.cn/newsDetail_forward_30367831",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/kuangbiao-renminhuitang.md",
+    "body": "# 《狂飙》与新会人民会堂\n\n旧资料说明（待复核）：剧集部分镜头在会堂及周边广场取景，从外观与广场切入，讲这座地方会堂的建筑特色与日常用途。"
+  },
+  {
+    "kind": "relation",
+    "id": "kuangbiao-yamen",
+    "type": "filmed_at",
+    "workId": "kuangbiao",
+    "placeId": "yamen",
+    "status": "pending",
+    "verifiedOn": null,
+    "evidence": [
+      {
+        "sourceId": "source-a60ac9e962f8",
+        "locator": "kuangbiao-yamen"
+      }
+    ],
+    "legacySources": [
+      {
+        "label": "新会区政府取景介绍",
+        "url": "https://www.xinhui.gov.cn/zwgk/xhdt/zjdt/content/post_2825069.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/kuangbiao-yamen.md",
+    "body": "# 《狂飙》与崖门渔港 · 崖南灯塔公园\n\n旧资料说明（待复核）：第 35、36 集部分镜头在崖门渔港附近船只停泊处取景，可从渔港风貌讲到崖南的渔业与海味。"
+  },
+  {
+    "kind": "relation",
+    "id": "rangzidanfei-meijiayuan",
+    "type": "filmed_at",
+    "workId": "rangzidanfei",
+    "placeId": "meijiayuan",
+    "status": "verified",
+    "verifiedOn": "2026-12-09",
+    "evidence": [
+      {
+        "sourceId": "source-95132e07c65b",
+        "locator": "rangzidanfei-meijiayuan"
+      },
+      {
+        "sourceId": "source-jiangmen-film-scouting",
+        "locator": "rangzidanfei-meijiayuan"
+      }
+    ],
+    "legacySources": [
+      {
+        "label": "江门市政府：跟着影视游江门",
+        "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3301774.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/rangzidanfei-meijiayuan.md",
+    "body": "# 《让子弹飞》与台山梅家大院\n\n旧资料说明（待复核）：大院是影片取景地之一，骑楼式商铺及广场构成侨乡商埠风貌；从建筑讲到华侨返乡建屋的故事。\n\n江门市文化广电旅游体育局发布的现场采风报道附图注明该作品在此取景。"
+  },
+  {
+    "kind": "relation",
+    "id": "rangzidanfei-zilicun",
+    "type": "filmed_at",
+    "workId": "rangzidanfei",
+    "placeId": "zilicun",
+    "status": "pending",
+    "verifiedOn": null,
+    "evidence": [
+      {
+        "sourceId": "source-b6d23b240a62",
+        "locator": "rangzidanfei-zilicun"
+      }
+    ],
+    "legacySources": [
+      {
+        "label": "江门市文旅局：开平碉楼与铭石楼",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3258/post_3258272.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/rangzidanfei-zilicun.md",
+    "body": "# 《让子弹飞》与开平自力村碉楼群\n\n旧资料说明（待复核）：影片在自力村碉楼群取景，铭石楼等作为重要场景入镜；从碉楼建筑讲到侨乡历史。"
+  },
+  {
+    "kind": "relation",
+    "id": "wusha2-changdi",
+    "type": "filmed_at",
+    "workId": "wusha2",
+    "placeId": "changdi",
+    "status": "verified",
+    "verifiedOn": "2026-12-09",
+    "evidence": [
+      {
+        "sourceId": "source-jiangmen-film-scouting",
+        "locator": "wusha2-changdi"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/wusha2-changdi.md",
+    "body": "# 《误杀2》与长堤历史文化街区\n\n江门市文化广电旅游体育局发布的现场采风报道附图注明该作品在此取景。"
+  },
+  {
+    "kind": "relation",
+    "id": "yidaizongshi-chikan",
+    "type": "filmed_at",
+    "workId": "yidaizongshi",
+    "placeId": "chikan",
+    "status": "verified",
+    "verifiedOn": "2026-12-09",
+    "evidence": [
+      {
+        "sourceId": "source-jiangmen-film-scouting",
+        "locator": "yidaizongshi-chikan"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/yidaizongshi-chikan.md",
+    "body": "# 《一代宗师》与赤坎华侨古镇\n\n江门市文化广电旅游体育局发布的现场采风报道附图注明该作品在此取景。"
+  },
+  {
+    "kind": "relation",
+    "id": "yuelvwanjia-chencun",
+    "type": "filmed_at",
+    "workId": "yuelvwanjia",
+    "placeId": "chencun",
+    "status": "pending",
+    "verifiedOn": null,
+    "evidence": [
+      {
+        "sourceId": "source-bdd0ddf60e99",
+        "locator": "yuelvwanjia-chencun"
+      }
+    ],
+    "legacySources": [
+      {
+        "label": "新会区文旅局取景报道",
+        "url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/gzdt/content/post_3524054.html",
+        "status": "verified"
+      }
+    ],
+    "uri": "viking://resources/goyi/relations/filmed-at/yuelvwanjia-chencun.md",
+    "body": "# 《粤旅玩家》与新会陈皮村\n\n旧资料说明（待复核）：栏目在冈州古巷等地实地取景，展示陈皮晒制与陈化过程。"
+  },
+  {
+    "kind": "rule",
+    "id": "day-capacity",
+    "type": "day",
+    "enabled": true,
+    "description": "普通游 09:00–21:00，轻松游 10:00–19:00，预留午晚餐、路程与转场，按时间安排景点",
+    "conditions": {
+      "scope": "day"
+    },
+    "params": {
+      "normal": [
+        540,
+        1260
+      ],
+      "relaxed": [
+        600,
+        1140
+      ],
+      "lunch": [
+        720,
+        780
+      ],
+      "dinner": [
+        1080,
+        1140
+      ]
+    },
+    "uri": "viking://agent/skills/goyi-planning/day-capacity.md",
+    "body": "# 普通游 09:00–21:00，轻松游 10:00–19:00，预留午晚餐、路程与转场，按时间安排景点"
+  },
+  {
+    "kind": "rule",
+    "id": "half-day",
+    "type": "route",
+    "enabled": true,
+    "description": "新建半天行程只用一个时段",
+    "conditions": {
+      "span": 0.5
+    },
+    "params": {
+      "maxPeriods": 1
+    },
+    "uri": "viking://agent/skills/goyi-planning/half-day.md",
+    "body": "# 新建半天行程只用一个时段"
+  },
+  {
+    "kind": "rule",
+    "id": "late-start",
+    "type": "day",
+    "enabled": true,
+    "description": "晚出发时上午最多一个点",
+    "conditions": {
+      "preference": "lateStart"
+    },
+    "params": {
+      "period": "上午",
+      "max": 1
+    },
+    "uri": "viking://agent/skills/goyi-planning/late-start.md",
+    "body": "# 晚出发时上午最多一个点"
+  },
+  {
+    "kind": "rule",
+    "id": "low-walking",
+    "type": "point",
+    "enabled": true,
+    "description": "少步行时排除带有相应规划标记的点位",
+    "conditions": {
+      "preference": "lowWalking"
+    },
+    "params": {
+      "attribute": "planning.avoidLowWalking"
+    },
+    "uri": "viking://agent/skills/goyi-planning/low-walking.md",
+    "body": "# 少步行时排除带有相应规划标记的点位"
+  },
+  {
+    "kind": "rule",
+    "id": "same-district",
+    "type": "day",
+    "enabled": true,
+    "description": "同区偏好下每天不跨区市",
+    "conditions": {
+      "preference": "sameDistrict"
+    },
+    "params": {
+      "maxDistricts": 1
+    },
+    "uri": "viking://agent/skills/goyi-planning/same-district.md",
+    "body": "# 同区偏好下每天不跨区市"
+  },
+  {
+    "kind": "rule",
+    "id": "theme-score",
+    "type": "preference",
+    "enabled": true,
+    "description": "盲盒按点位规划主题匹配偏好计分",
+    "conditions": {
+      "scope": "blindbox"
+    },
+    "params": {
+      "attribute": "planning.interests",
+      "interests": [
+        "nature",
+        "history"
+      ],
+      "weight": 1
+    },
+    "uri": "viking://agent/skills/goyi-planning/theme-score.md",
+    "body": "# 盲盒按点位规划主题匹配偏好计分"
+  },
+  {
+    "kind": "rule",
+    "id": "visit-category",
+    "type": "point",
+    "enabled": true,
+    "description": "交通资料不能作为游览地点",
+    "conditions": {
+      "scope": "visit"
+    },
+    "params": {
+      "excludedCategories": [
+        "traffic"
+      ]
+    },
+    "uri": "viking://agent/skills/goyi-planning/visit-category.md",
+    "body": "# 交通资料不能作为游览地点"
+  },
+  {
+    "kind": "rule",
+    "id": "visit-period",
+    "type": "point",
+    "enabled": true,
+    "description": "不安排在点位规划策略排除的时段",
+    "conditions": {
+      "scope": "visit"
+    },
+    "params": {
+      "attribute": "planning.excludedPeriods"
+    },
+    "uri": "viking://agent/skills/goyi-planning/visit-period.md",
+    "body": "# 不安排在点位规划策略排除的时段"
+  },
+  {
+    "kind": "rule",
+    "id": "work-theme-match",
+    "appliesWhen": "strict-work-theme",
+    "relationType": "filmed_at",
+    "requiredStatus": "verified",
+    "requires": [
+      "matchingWorkId",
+      "matchingPlaceId",
+      "verifiedOn",
+      "directEvidence"
+    ],
+    "uri": "viking://agent/skills/goyi-planning/work-theme-match.md",
+    "body": "# 严格作品主题\n\n每个主题站都须通过作品和地点双端匹配，并具备已核准的直接依据。"
+  },
+  {
+    "kind": "work",
+    "id": "benpaoba",
+    "title": "奔跑吧",
+    "type": "综艺",
+    "aliases": [
+      "《奔跑吧》"
+    ],
+    "uri": "viking://resources/goyi/works/benpaoba.md",
+    "body": "# 奔跑吧"
+  },
+  {
+    "kind": "work",
+    "id": "kuangbiao",
+    "title": "狂飙",
+    "type": "电视剧",
+    "aliases": [
+      "《狂飙》"
+    ],
+    "uri": "viking://resources/goyi/works/kuangbiao.md",
+    "body": "# 狂飙"
+  },
+  {
+    "kind": "work",
+    "id": "rangzidanfei",
+    "title": "让子弹飞",
+    "type": "电影",
+    "aliases": [
+      "《让子弹飞》"
+    ],
+    "uri": "viking://resources/goyi/works/rangzidanfei.md",
+    "body": "# 让子弹飞"
+  },
+  {
+    "kind": "work",
+    "id": "wusha2",
+    "title": "误杀2",
+    "type": "电影",
+    "aliases": [
+      "《误杀2》"
+    ],
+    "uri": "viking://resources/goyi/works/wusha2.md",
+    "body": "# 误杀2"
+  },
+  {
+    "kind": "work",
+    "id": "yidaizongshi",
+    "title": "一代宗师",
+    "type": "电影",
+    "aliases": [
+      "《一代宗师》"
+    ],
+    "uri": "viking://resources/goyi/works/yidaizongshi.md",
+    "body": "# 一代宗师"
+  },
+  {
+    "kind": "work",
+    "id": "yuelvwanjia",
+    "title": "粤旅玩家",
+    "type": "文旅栏目",
+    "aliases": [
+      "《粤旅玩家》"
+    ],
+    "uri": "viking://resources/goyi/works/yuelvwanjia.md",
+    "body": "# 粤旅玩家"
+  },
+  {
+    "kind": "source",
+    "id": "source-80a9932cc5db",
+    "title": "蓬江区政府：百年侨街的新生",
+    "url": "https://www.pjq.gov.cn/jrpj/pjly/content/post_3546953.html",
+    "excerpts": [
+      {
+        "locator": "kuangbiao-changdi",
+        "position": "流量出圈：新地标迎八方来客，首段，指长堤历史文化街区",
+        "quote": "2023年初热播剧《狂飙》大量街景取景于此"
+      }
+    ],
+    "accessedOn": "2026-12-05",
+    "uri": "viking://resources/goyi/raw/source-80a9932cc5db.md",
+    "body": "# 蓬江区政府：百年侨街的新生"
+  },
+  {
+    "kind": "source",
+    "id": "source-95132e07c65b",
+    "title": "江门市政府：跟着影视游江门",
+    "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3301774.html",
+    "excerpts": [
+      {
+        "locator": "rangzidanfei-meijiayuan",
+        "position": "取景地：梅家大院，小节亮点段",
+        "quote": "姜文执导的《让子弹飞》中不少经典场景是在这里拍摄"
+      }
+    ],
+    "accessedOn": "2026-12-05",
+    "uri": "viking://resources/goyi/raw/source-95132e07c65b.md",
+    "body": "# 江门市政府：跟着影视游江门"
+  },
+  {
+    "kind": "source",
+    "id": "source-a60ac9e962f8",
+    "title": "新会区政府取景介绍",
+    "url": "https://www.xinhui.gov.cn/zwgk/xhdt/zjdt/content/post_2825069.html",
+    "excerpts": [
+      {
+        "locator": "kuangbiao-yamen",
+        "position": "崖南灯塔公园介绍，渔港大船段；范围为公园附近停泊大船处",
+        "quote": "这里是最近超火的《狂飙》电视剧取景地"
+      }
+    ],
+    "accessedOn": "2026-12-05",
+    "uri": "viking://resources/goyi/raw/source-a60ac9e962f8.md",
+    "body": "# 新会区政府取景介绍"
+  },
+  {
+    "kind": "source",
+    "id": "source-b6d23b240a62",
+    "title": "江门市文旅局：开平碉楼与铭石楼",
+    "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/3/3258/post_3258272.html",
+    "excerpts": [
+      {
+        "locator": "rangzidanfei-zilicun",
+        "position": "铭石楼照片图注，下一段说明自力村与铭石楼的关系",
+        "quote": "《让子弹飞》电影中周润发站在铭石楼的露台上。"
+      }
+    ],
+    "accessedOn": "2026-12-05",
+    "uri": "viking://resources/goyi/raw/source-b6d23b240a62.md",
+    "body": "# 江门市文旅局：开平碉楼与铭石楼"
+  },
+  {
+    "kind": "source",
+    "id": "source-bdd0ddf60e99",
+    "title": "新会区文旅局取景报道",
+    "url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwhgdlytyj/gzdt/content/post_3524054.html",
+    "excerpts": [
+      {
+        "locator": "benpaoba-chencun",
+        "position": "旧记录关联来源，原文段落待定位",
+        "quote": null
+      },
+      {
+        "locator": "yuelvwanjia-chencun",
+        "position": "首段，《粤旅玩家》节目与取景点",
+        "quote": "最近热播文旅栏目《粤旅玩家》重磅走进新会陈皮村"
+      }
+    ],
+    "accessedOn": "2026-12-05",
+    "uri": "viking://resources/goyi/raw/source-bdd0ddf60e99.md",
+    "body": "# 新会区文旅局取景报道"
+  },
+  {
+    "kind": "source",
+    "id": "source-f63f11993b6f",
+    "title": "江门市政府门户网站录制报道",
+    "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3572462.html",
+    "excerpts": [
+      {
+        "locator": "benpaoba-chencun",
+        "position": "首段，《奔跑吧》摄制组在江门录制的地点",
+        "quote": "嘉宾与摄制团队走进中国侨都华侨华人博物馆、新会陈皮村、开平自力村碉楼等景点"
+      }
+    ],
+    "accessedOn": "2026-12-05",
+    "uri": "viking://resources/goyi/raw/source-f63f11993b6f.md",
+    "body": "# 江门市政府门户网站录制报道"
+  },
+  {
+    "kind": "source",
+    "id": "source-jiangmen-film-scouting",
+    "title": "江门市文广旅体局：影视机构实地采风",
+    "url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/ztzl/ggwh/ggwhzx/content/post_3188446.html",
+    "accessedOn": "2026-12-09",
+    "excerpts": [
+      {
+        "locator": "rangzidanfei-meijiayuan",
+        "position": "梅家大院现场图片下方的图注",
+        "quote": "《让子弹飞》与《狂飙》均在梅家大院重点取景"
+      },
+      {
+        "locator": "kuangbiao-meijiayuan",
+        "position": "梅家大院现场图片下方的图注",
+        "quote": "《让子弹飞》与《狂飙》均在梅家大院重点取景"
+      },
+      {
+        "locator": "yidaizongshi-chikan",
+        "position": "赤坎剧照下方的图注",
+        "quote": "电影《一代宗师》在开平赤坎取景"
+      },
+      {
+        "locator": "wusha2-changdi",
+        "position": "长堤取景剧照下方的图注",
+        "quote": "电影《误杀2》在长堤历史文化街区拍摄取景"
+      }
+    ],
+    "uri": "viking://resources/goyi/raw/source-jiangmen-film-scouting.md",
+    "body": "# 江门市文广旅体局：影视机构实地采风"
+  },
+  {
+    "kind": "source",
+    "id": "xinhui-30367831",
+    "title": "在新会，一键重返1983！",
+    "url": "https://www.thepaper.cn/newsDetail_forward_30367831",
+    "excerpts": [
+      {
+        "locator": "hall-caption",
+        "position": "新会人民会堂小节，电视剧截图图注",
+        "quote": "新会人民会堂曾为《狂飙》取景地"
+      }
+    ],
+    "publishedOn": "2025-03-11",
+    "accessedOn": "2026-12-05",
+    "uri": "viking://resources/goyi/raw/xinhui-30367831.md",
+    "body": "# 在新会，一键重返1983！"
+  }
+]

@@ -1,0 +1,490 @@
+<template name="routeSnapshot">
+  <view class="diff-line" style="margin-bottom:8rpx">{{route.name}} · {{route.city}} · {{route.startDate}} 出发</view>
+  <view wx:for="{{route.days}}" wx:key="index" wx:for-item="snapshotDay" class="diff-day">
+    <view class="diff-day-head">
+      <text>第 {{index + 1}} 天{{snapshotDay.date ? ' · ' + snapshotDay.date : ''}}</text>
+      <text wx:if="{{snapshotDay.changed}}" class="diff-tag diff-tag-after">有改动</text>
+    </view>
+    <view wx:if="{{snapshotDay.originView}}" class="diff-line {{snapshotDay.originView.diff === 'removed' ? 'diff-del' : snapshotDay.originView.diff === 'added' ? 'diff-add' : ''}}">
+      出发起点 · [{{snapshotDay.originView.kindLabel}}] {{snapshotDay.originView.name}}<text wx:if="{{snapshotDay.originView.addressText}}"> · {{snapshotDay.originView.addressText}}</text><text wx:if="{{snapshotDay.originView.coordText}}">（{{snapshotDay.originView.coordText}}）</text>
+    </view>
+    <view wx:for="{{snapshotDay.items}}" wx:key="index" wx:for-item="stop" class="diff-line {{stop.diff === 'removed' ? 'diff-del' : stop.diff === 'added' ? 'diff-add' : ''}}">
+      {{stop.period}} · <text wx:if="{{stop.kindLabel}}">[{{stop.kindLabel}}{{stop.mealLabel ? '·' + stop.mealLabel : ''}}] </text>{{stop.name}}<text wx:if="{{stop.plannedArrival}}"> · 计划到店 {{stop.plannedArrival}}</text><text wx:if="{{stop.durationMinutes}}"> · {{stop.durationMinutes}} 分钟</text><text wx:if="{{stop.addressText}}"> · {{stop.addressText}}</text><text wx:if="{{stop.coordText}}">（{{stop.coordText}}）</text><text wx:if="{{stop.note}}"> · {{stop.note}}</text>
+    </view>
+    <view wx:if="{{snapshotDay.destinationView}}" class="diff-line {{snapshotDay.destinationView.diff === 'removed' ? 'diff-del' : snapshotDay.destinationView.diff === 'added' ? 'diff-add' : ''}}">
+      结束终点 · [{{snapshotDay.destinationView.kindLabel}}] {{snapshotDay.destinationView.name}}<text wx:if="{{snapshotDay.destinationView.addressText}}"> · {{snapshotDay.destinationView.addressText}}</text><text wx:if="{{snapshotDay.destinationView.coordText}}">（{{snapshotDay.destinationView.coordText}}）</text>
+    </view>
+    <view wx:if="{{snapshotDay.foodSummary}}" class="diff-line {{snapshotDay.foodsDiff === 'removed' ? 'diff-del' : snapshotDay.foodsDiff === 'added' ? 'diff-add' : ''}}">
+      当地美食参考 · {{snapshotDay.foodSummary}}
+    </view>
+    <view wx:if="{{!snapshotDay.items.length && !snapshotDay.originView && !snapshotDay.destinationView}}" class="diff-line">自由安排</view>
+  </view>
+</template>
+<view class="page">
+  <view wx:if="{{slowLoading && !trip}}" class="card sub">加载中…</view>
+  <view wx:elif="{{error}}" class="card err-card"><view>{{error}}</view><button size="mini" bindtap="load">重试</button></view>
+  <block wx:elif="{{trip}}">
+    <view wx:if="{{mutationError}}" class="card err-card sub"><readable-text value="{{mutationError}}"/></view>
+    <view wx:if="{{offline}}" class="card sub">当前显示本人缓存，离线时无法编辑。<text class="blue" bindtap="load"> · 重新连接</text></view>
+    <view class="head card">
+      <view class="row" style="gap:12rpx;flex-wrap:wrap">
+        <view class="t-name grow">{{trip.name}}</view>
+        <text class="role-pill">{{trip.role === 'owner' ? '创建者' : '受邀只读'}}</text>
+      </view>
+      <view class="sub t-date"><text class="ic ic-xs ic-pin ic-gap"></text>{{trip.city}} · {{trip.startDate}} 至 {{endDate}} · 共 {{trip.days.length}} 天</view>
+      <view class="row t-chips">
+        <button wx:if="{{trip.role === 'owner' && !editing}}" size="mini" class="btn-primary" bindtap="adjustWithAI" disabled="{{offline || refreshing || saving || restorePending}}"><text class="ic ic-xs ic-sparkle-w ic-gap"></text>让助手调整</button>
+        <button wx:if="{{trip.role === 'owner' && !editing}}" size="mini" bindtap="edit" disabled="{{offline || refreshing || saving || restorePending}}">编辑路线</button>
+        <button wx:if="{{trip.role === 'owner' && !offline && !editing}}" size="mini" bindtap="openHistory" disabled="{{refreshing || saving || restorePending}}">历史版本</button>
+        <navigator wx:if="{{!editing && !offline}}" class="film-link" url="/playback/index?trip={{trip.id}}">地图预演</navigator>
+      </view>
+    </view>
+    <block wx:if="{{!editing}}">
+      <view wx:if="{{historyOpen && !offline && trip.role === 'owner'}}" class="card">
+        <view class="row"><view class="grow h2">历史版本（{{historyItems.length}} 个）</view><button size="mini" class="btn-ghost" bindtap="closeHistory" disabled="{{saving || restorePending}}">关闭</button></view>
+        <view wx:if="{{historyLoading}}" class="sub" style="margin-top:12rpx"><readable-text value="加载历史版本…"/></view>
+        <view wx:if="{{historyError}}" class="sub" style="color:#8A451A;margin-top:12rpx"><readable-text value="{{historyError}}"/></view>
+        <view wx:if="{{!historyLoading && !historyError && !historyItems.length}}" class="sub" style="margin-top:12rpx"><readable-text value="保存一次路线修改后即可查看原版本。"/></view>
+        <view wx:for="{{historyItems}}" wx:key="version" class="row version-day">
+          <view class="grow"><view style="font-weight:600">版本 {{item.version}} · {{item.savedLabel}}</view><view class="sub">之后修改了 {{item.summaryLabel}}</view></view>
+          <button size="mini" data-version="{{item.version}}" bindtap="previewVersion" disabled="{{saving || restorePending || historyLoading}}">预览</button>
+        </view>
+        <view wx:if="{{historyPreview}}" class="version-day">
+          <view class="row" style="justify-content:space-between;flex-wrap:wrap;gap:10rpx">
+            <view class="h2" style="margin:0">恢复预览 · 版本 {{historyPreview.version}}</view>
+            <text class="diff-tag diff-tag-after">差异 · {{historyPreview.summaryLabel}}</text>
+          </view>
+          <view class="diff-box diff-before">
+            <view class="diff-head">
+              <text class="diff-title">当前安排 · 版本 {{historyPreview.currentVersion}}</text>
+              <text class="diff-tag">变更前</text>
+            </view>
+            <template is="routeSnapshot" data="{{route:historyPreview.beforeView || historyPreview.currentRoute}}"/>
+          </view>
+          <view class="diff-box diff-after">
+            <view class="diff-head">
+              <text class="diff-title diff-title-after">恢复后的安排 · 版本 {{historyPreview.version}}</text>
+              <text class="diff-tag diff-tag-after">目标版本</text>
+            </view>
+            <template is="routeSnapshot" data="{{route:historyPreview.afterView || historyPreview.route}}"/>
+          </view>
+          <button wx:if="{{!restorePending}}" type="primary" bindtap="confirmRestore" disabled="{{saving || historyLoading}}">恢复这个版本</button>
+        </view>
+        <button wx:if="{{restorePending}}" type="primary" bindtap="retryRestore" disabled="{{saving}}">重试确认恢复结果</button>
+      </view>
+      <view id="trip-day-{{index}}" class="day-sec card" wx:for="{{viewDays}}" wx:key="date" wx:for-item="day">
+        <view class="day-title">第 {{index + 1}} 天 · {{day.date}}</view>
+        <view wx:if="{{trip.role === 'owner' && !offline}}" class="day-quick-acts">
+          <button wx:if="{{day.items.length && (!routePreview || routePreview.dayIndex !== index)}}"
+            size="mini" data-day="{{index}}" bindtap="openRoutePreview" disabled="{{refreshing || saving || restorePending}}">{{savedRouteDays[index] ? '查看已保存路线' : '驾车路线预览'}}</button>
+          <button size="mini" data-di="{{index}}" data-kind="restaurant" bindtap="openPlaceEditor" disabled="{{refreshing || saving || restorePending}}">＋ 餐厅</button>
+          <button size="mini" data-di="{{index}}" data-kind="hotel" bindtap="openPlaceEditor" disabled="{{refreshing || saving || restorePending}}">＋ 酒店</button>
+          <button size="mini" data-di="{{index}}" bindtap="openFoodPicker" disabled="{{refreshing || saving || restorePending}}">当地美食</button>
+        </view>
+        <view wx:if="{{routePreview && routePreview.dayIndex === index}}" class="route-preview">
+          <view class="row"><view class="grow h2">驾车路线预览</view><button size="mini" class="btn-ghost" bindtap="closeRoutePreview">关闭</button></view>
+          <view wx:if="{{routePreview.tooMany}}" class="sub"><readable-text value="每次最多规划 6 个中途地点（起点和独立终点不占名额）。"/></view>
+          <block wx:else>
+            <view class="row route-preview-modes">
+              <button size="mini" type="{{routePreview.mode === 'fixed' ? 'primary' : 'default'}}" data-mode="fixed" bindtap="previewMode" disabled="{{routePreview.busy}}">按计划</button>
+              <button size="mini" type="{{routePreview.mode === 'optimize' ? 'primary' : 'default'}}" data-mode="optimize" bindtap="previewMode" disabled="{{routePreview.busy}}">推荐顺序</button>
+            </view>
+            <block wx:for="{{routePreview.rows}}" wx:for-item="point" wx:for-index="pointIndex" wx:key="id">
+              <view wx:if="{{point.id !== 'destination'}}" class="route-preview-point">
+                <view>{{point.label}}<text wx:if="{{point.period}}" class="sub"> · {{point.period}}</text></view>
+                <view class="row route-preview-search">
+                  <input class="grow" value="{{point.keyword}}" placeholder="输入地点或停车场名称" data-index="{{pointIndex}}" bindinput="previewKeyword" disabled="{{routePreview.busy}}" />
+                  <button size="mini" data-index="{{pointIndex}}" bindtap="previewSearch" disabled="{{routePreview.busy}}" loading="{{routePreview.busy && routePreview.searchIndex === pointIndex}}">{{routePreview.busy && routePreview.searchIndex === pointIndex ? '查找中' : '查找地点'}}</button>
+                </view>
+                <view wx:if="{{routePreview.searchIndex === pointIndex && routePreview.searchError}}" class="err-card sub"><readable-text value="{{routePreview.searchError}}"/></view>
+                <view wx:if="{{point.candidate}}" class="sub">已确认 · {{point.candidate.name}}<text wx:if="{{point.candidate.address}}"> · {{point.candidate.address}}</text></view>
+                <view wx:if="{{routePreview.mode === 'optimize' && point.period}}" class="row route-preview-lock">
+                  <block wx:if="{{point.fixedKind}}">
+                    <text class="sub">餐厅与酒店按你安排的位置锁定，不参与自动换序</text>
+                  </block>
+                  <block wx:else>
+                    <text class="grow sub">允许在当前时段调整顺序</text>
+                    <switch color="#2864AE" checked="{{point.movable}}" data-index="{{pointIndex}}" bindchange="previewMovable" disabled="{{routePreview.busy}}" />
+                  </block>
+                </view>
+                <view wx:if="{{routePreview.candidates && routePreview.candidateIndex === pointIndex}}">
+                  <button wx:for="{{routePreview.candidates}}" wx:for-item="candidate" wx:for-index="candidateIndex" wx:key="id"
+                    class="route-preview-candidate" size="mini" data-index="{{candidateIndex}}" bindtap="choosePreviewPoint">{{candidate.name}}<text wx:if="{{candidate.address}}"> · {{candidate.address}}</text></button>
+                </view>
+              </view>
+            </block>
+            <view class="route-preview-point route-preview-end-box">
+              <picker range="{{routePreview.ends}}" range-key="label" value="{{routePreview.endIndex}}" bindchange="previewEnd" disabled="{{routePreview.busy}}">
+                <view class="row route-preview-end">
+                  <text class="grow">{{routePreview.endIndex === 0 ? '选择终点' : '终点：' + routePreview.ends[routePreview.endIndex].label}}</text>
+                  <text>更换 ›</text>
+                </view>
+              </picker>
+              <view wx:if="{{routePreview.endIndex === 1}}" class="sub">在最后一个地点结束，无需额外输入。</view>
+              <view wx:elif="{{routePreview.endIndex === 2}}" class="sub">行程结束后返回上方确认的起点。</view>
+              <block wx:for="{{routePreview.rows}}" wx:for-item="point" wx:for-index="pointIndex" wx:key="id">
+                <view wx:if="{{point.id === 'destination'}}" class="route-preview-dest-input">
+                  <view wx:if="{{point.label && point.label !== '终点'}}" class="sub">{{point.label}}</view>
+                  <view class="row route-preview-search">
+                    <input class="grow" value="{{point.keyword}}" placeholder="输入终点地点或停车场名称" data-index="{{pointIndex}}" bindinput="previewKeyword" disabled="{{routePreview.busy}}" />
+                    <button size="mini" data-index="{{pointIndex}}" bindtap="previewSearch" disabled="{{routePreview.busy}}" loading="{{routePreview.busy && routePreview.searchIndex === pointIndex}}">{{routePreview.busy && routePreview.searchIndex === pointIndex ? '查找中' : '查找地点'}}</button>
+                  </view>
+                  <view wx:if="{{routePreview.searchIndex === pointIndex && routePreview.searchError}}" class="err-card sub"><readable-text value="{{routePreview.searchError}}"/></view>
+                  <view wx:if="{{point.candidate}}" class="sub">已确认 · {{point.candidate.name}}<text wx:if="{{point.candidate.address}}"> · {{point.candidate.address}}</text></view>
+                  <view wx:if="{{routePreview.candidates && routePreview.candidateIndex === pointIndex}}">
+                    <button wx:for="{{routePreview.candidates}}" wx:for-item="candidate" wx:for-index="candidateIndex" wx:key="id"
+                      class="route-preview-candidate" size="mini" data-index="{{candidateIndex}}" bindtap="choosePreviewPoint">{{candidate.name}}<text wx:if="{{candidate.address}}"> · {{candidate.address}}</text></button>
+                  </view>
+                </view>
+              </block>
+            </view>
+            <view class="sub"><readable-text value="请确认上车或停车地点。地图候选未核实具体营业状态与车辆出入口。"/></view>
+            <button type="primary" bindtap="queryRoutePreview" loading="{{routePreview.busy}}" disabled="{{routePreview.busy}}">查询路线</button>
+            <view wx:if="{{routePreview.error}}" class="err-card sub"><readable-text value="{{routePreview.error}}"/></view>
+            <view wx:if="{{routePreview.result}}" class="route-preview-result">
+              <view class="h2">{{routePreview.result.mode === 'optimize' ? '矩阵推荐顺序' : '按计划路线'}}</view>
+              <view wx:if="{{routePreview.result.changed}}" class="sub">原计划 · {{routePreview.result.originalLabel}}</view>
+              <view>{{routePreview.result.orderLabel}}</view>
+              <view class="sub">预计车程 {{routePreview.result.minutes}} 分钟 · {{routePreview.result.km}} 公里</view>
+              <map wx:if="{{routePreview.result.center}}" class="route-preview-map"
+                latitude="{{routePreview.result.center.latitude}}" longitude="{{routePreview.result.center.longitude}}"
+                polyline="{{routePreview.result.lines}}" include-points="{{routePreview.result.includePoints}}" />
+              <view wx:for="{{routePreview.result.legs}}" wx:for-item="leg" wx:key="id" class="row sub route-preview-leg">
+                <view class="grow">{{leg.label}} · {{leg.km}} 公里 · {{leg.minutes}} 分钟<text wx:if="{{leg.sameLocation}}">（同坐标点位，未核实同入口或步行耗时）</text></view>
+                <button size="mini" data-index="{{leg.id}}" bindtap="navigatePreviewLeg">导航到下一站</button>
+              </view>
+              <button wx:if="{{!routePreview.saved}}" bindtap="saveRoutePreview">保存驾车路线</button>
+              <view wx:else class="sub">已保存到本机，可从当天的「查看已保存路线」打开。</view>
+              <button wx:if="{{routePreview.result.changed && routePreview.result.mode === 'optimize'}}"
+                type="primary" bindtap="applyRoutePreview">采用推荐顺序</button>
+            </view>
+          </block>
+        </view>
+        <view wx:if="{{day.originView}}" class="endpoint-card endpoint-origin">
+          <view class="row">
+            <text class="kind-pill kind-hotel">{{day.originView.roleLabel}} · {{day.originView.kindLabel}}</text>
+            <view class="grow endpoint-name">{{day.originView.name}}</view>
+          </view>
+          <view wx:if="{{day.originView.addressText}}" class="sub"><readable-text value="{{day.originView.addressText}}"/></view>
+          <view class="sub place-disclaimer"><readable-text value="用户自选地点 · 未核实酒店入口及入住时间"/></view>
+          <button wx:if="{{day.originView.location}}" size="mini"
+            data-lat="{{day.originView.location.lat}}" data-lng="{{day.originView.location.lng}}"
+            data-name="{{day.originView.name}}" data-address="{{day.originView.addressText}}"
+            bindtap="openPlaceMap">查看地图位置</button>
+        </view>
+        <view wx:for="{{day.groups}}" wx:for-item="group" wx:for-index="groupIndex" wx:key="groupIndex" class="period-group">
+          <view class="period-tag"><readable-text value="{{group.period}}"/></view>
+          <view class="tl-rail">
+            <block wx:for="{{group.items}}" wx:for-item="spot" wx:key="seq">
+              <view wx:if="{{spot.legText}}" class="tl-leg">
+                <view class="tl-leg-dot"></view>
+                <view class="leg-pill">{{spot.legText}}</view>
+              </view>
+              <view class="tl-node">
+                <view class="tl-num">{{spot.seq}}</view>
+                <view class="spot">
+                  <view class="spot-head">
+                    <text wx:if="{{spot.kindLabel}}" class="kind-pill kind-{{spot.kind || 'custom'}}">{{spot.kindLabel}}{{spot.mealLabel ? ' · ' + spot.mealLabel : ''}}</text>
+                    <view class="spot-name">{{spot.name}}</view>
+                  </view>
+                  <view wx:if="{{spot.hasSchedule}}" class="sub">{{spot.timeText}} · <text class="open-badge open-{{spot.openClass}}">{{spot.openText}}</text></view>
+                  <view wx:if="{{spot.openNote}}" class="sub"><readable-text value="{{spot.openNote}}"/></view>
+                  <view wx:if="{{spot.addressText}}" class="sub">地址：{{spot.addressText}}</view>
+                  <view wx:if="{{spot.plannedArrivalText}}" class="sub"><readable-text value="{{spot.plannedArrivalText}}"/></view>
+                  <view wx:if="{{spot.isUserPlace}}" class="sub place-disclaimer"><readable-text value="用户自选地点 · 营业状态、预约与车辆入口请自行核实"/></view>
+                  <view wx:if="{{spot.durationLabel || spot.note}}" class="sub"><readable-text value="{{spot.durationLabel}}{{spot.durationLabel && spot.note ? ' · ' : ''}}{{spot.note}}"/></view>
+                  <button wx:if="{{spot.spotId}}" size="mini" data-id="{{spot.spotId}}" bindtap="openSpot"><text class="ic ic-xs ic-headphone ic-gap"></text>听讲解</button>
+                  <button wx:if="{{spot.place && spot.place.location}}" size="mini"
+                    data-lat="{{spot.place.location.lat}}" data-lng="{{spot.place.location.lng}}"
+                    data-name="{{spot.name}}" data-address="{{spot.addressText}}"
+                    bindtap="openPlaceMap">查看地图位置</button>
+                </view>
+              </view>
+            </block>
+          </view>
+        </view>
+        <view wx:if="{{day.destinationView}}" class="endpoint-card endpoint-dest">
+          <view class="row">
+            <text class="kind-pill kind-hotel">{{day.destinationView.roleLabel}} · {{day.destinationView.kindLabel}}</text>
+            <view class="grow endpoint-name">{{day.destinationView.name}}</view>
+          </view>
+          <view wx:if="{{day.destinationView.addressText}}" class="sub"><readable-text value="{{day.destinationView.addressText}}"/></view>
+          <view class="sub place-disclaimer"><readable-text value="用户自选地点 · 未核实酒店入口及入住时间"/></view>
+          <button wx:if="{{day.destinationView.location}}" size="mini"
+            data-lat="{{day.destinationView.location.lat}}" data-lng="{{day.destinationView.location.lng}}"
+            data-name="{{day.destinationView.name}}" data-address="{{day.destinationView.addressText}}"
+            bindtap="openPlaceMap">查看地图位置</button>
+        </view>
+        <view wx:if="{{day.localFoods && day.localFoods.length}}" class="food-section">
+          <view class="food-sec-head">
+            <text class="food-sec-title">当地美食参考</text>
+            <text class="sub">区域风味主题，非具体营业门店或导航坐标</text>
+          </view>
+          <view wx:for="{{day.localFoods}}" wx:for-item="food" wx:key="id" class="food-card {{food.missing ? 'food-card-missing' : ''}}">
+            <view class="row">
+              <view class="grow food-name">{{food.name}}<text wx:if="{{food.district}}" class="sub"> · {{food.district}}</text></view>
+              <button wx:if="{{food.missing && trip.role === 'owner' && !offline}}" size="mini" data-di="{{index}}" data-id="{{food.id}}" bindtap="removeDayFood">移除失效项</button>
+            </view>
+            <view wx:if="{{food.summary}}" class="sub"><readable-text value="{{food.summary}}"/></view>
+            <view wx:if="{{food.tip}}" class="sub"><readable-text value="{{food.tip}}"/></view>
+            <view wx:if="{{!food.missing}}" class="food-card-acts">
+              <button size="mini" data-name="{{food.name}}" data-district="{{food.district}}" bindtap="copyFoodKeyword">复制检索词</button>
+              <button wx:if="{{trip.role === 'owner' && !offline}}" size="mini" data-di="{{index}}" data-name="{{food.name}}" data-district="{{food.district}}" bindtap="addRestaurantFromFood">查找具体餐厅加入</button>
+            </view>
+          </view>
+        </view>
+        <view wx:if="{{!day.items.length && !day.originView && !day.destinationView}}" class="sub" style="margin-top:16rpx">自由安排</view>
+      </view>
+      <view class="card" wx:if="{{trip.budgetCents !== undefined || (trip.role === 'owner' && trip.note)}}">
+        <view wx:if="{{trip.budgetCents !== undefined}}"><text class="ic ic-wallet ic-gap"></text>行程预算：<text style="font-weight:700">{{budgetLabel}} 元</text></view>
+        <view wx:if="{{trip.role === 'owner' && trip.note}}" style="{{trip.budgetCents !== undefined ? 'margin-top:12rpx' : ''}}"><text class="ic ic-note ic-gap"></text>私人备注：{{trip.note}}</view>
+      </view>
+      <view class="card">
+        <view class="h2" style="margin-bottom:16rpx">出行工具箱</view>
+        <view class="mod-grid">
+          <button wx:if="{{features.sharing}}" class="mod-btn" bindtap="openMembers" disabled="{{offline}}"><text class="ic ic-users ic-gap"></text>成员与共享</button>
+          <button wx:if="{{trip.role === 'owner' || trip.sharing.bills}}" class="mod-btn" bindtap="openEntries" data-kind="bill"><text class="ic ic-wallet ic-gap"></text>旅行账单</button>
+          <button wx:if="{{trip.role === 'owner' || trip.sharing.packing}}" class="mod-btn" bindtap="openEntries" data-kind="packing"><text class="ic ic-bag ic-gap"></text>行李清单</button>
+          <button wx:if="{{features.photos && (trip.role === 'owner' || trip.sharing.photos)}}" class="mod-btn" bindtap="openPhotos" disabled="{{offline}}"><text class="ic ic-camera ic-gap"></text>行程照片</button>
+          <button wx:if="{{trip.role === 'owner'}}" class="mod-btn" bindtap="openReminders" disabled="{{offline}}"><text class="ic ic-clock ic-gap"></text>行程备忘</button>
+        </view>
+      </view>
+      <view wx:if="{{trip.role === 'owner'}}" class="del-wrap">
+        <button type="warn" bindtap="remove" disabled="{{offline || refreshing || saving || restorePending}}">删除行程</button>
+      </view>
+    </block>
+    <view wx:else class="card">
+      <view wx:if="{{conflict}}" class="sub"><readable-text value="云端已有更新，本地草稿已保留。保存前请核对最新路线；取消编辑会放弃草稿。"/></view>
+      <view wx:if="{{conflict}}" class="edit-day">
+        <view class="h2">最新云端路线（只读）</view>
+        <view>{{trip.name}} · {{trip.city}} · {{trip.startDate}} 出发</view>
+        <view>预算：{{budgetLabel}} 元</view><view>私人备注：{{trip.note || '未填写'}}</view>
+        <view wx:for="{{viewDays}}" wx:for-item="latestDay" wx:key="date">
+          <view>第 {{index + 1}} 天 · {{latestDay.date}}</view>
+          <view wx:if="{{latestDay.originView}}" class="sub">出发起点：{{latestDay.originView.name}} · {{latestDay.originView.addressText}}</view>
+          <view wx:for="{{latestDay.orderedItems}}" wx:for-item="latestSpot" wx:key="seq">{{latestSpot.period}} · {{latestSpot.name}}<text wx:if="{{latestSpot.addressText}}"> · {{latestSpot.addressText}}</text> · {{latestSpot.durationLabel || '停留时长未填写'}}<view>{{latestSpot.note}}</view></view>
+          <view wx:if="{{latestDay.destinationView}}" class="sub">结束终点：{{latestDay.destinationView.name}} · {{latestDay.destinationView.addressText}}</view>
+          <view wx:if="{{!latestDay.items.length && !latestDay.originView && !latestDay.destinationView}}">自由安排</view>
+        </view>
+        <view class="h2">下面是你的未保存草稿</view>
+      </view>
+      <view class="sub">行程名称</view><input disabled="{{saving}}" value="{{form.name}}" maxlength="60" data-field="name" bindinput="field" />
+      <view class="sub">目的地</view><input disabled="{{saving}}" value="{{form.city}}" maxlength="40" data-field="city" bindinput="field" />
+      <view class="sub">出发日期</view><picker disabled="{{saving}}" mode="date" value="{{form.startDate}}" data-field="startDate" bindchange="field"><view class="input">{{form.startDate}}</view></picker>
+      <view class="sub"><readable-text value="预算（元）"/></view><input disabled="{{saving}}" type="digit" value="{{budgetInput}}" bindinput="budgetField" />
+      <view class="sub"><readable-text value="私人备注（仅本人可见）"/></view><textarea disabled="{{saving}}" value="{{form.note}}" maxlength="1000" data-field="note" bindinput="field" />
+      <view class="sub place-privacy-banner"><readable-text value="提示：添加到路线中的餐厅、酒店名称及地址对行程受邀查看者可见；请勿在路线节点中填写订单号、房间号、身份证号或联系方式，敏感信息可写在上方「私人备注」。"/></view>
+
+      <view wx:if="{{placeEditor}}" id="trip-place-editor" class="place-editor-box">
+        <view class="row">
+          <view class="grow h2">{{placeEditor.editTarget ? '编辑' : '添加'}}{{placeEditor.kind === 'hotel' ? '酒店' : '餐厅'}}（第 {{placeEditor.dayIndex + 1}} 天）</view>
+          <button size="mini" class="btn-ghost" bindtap="closePlaceEditor" disabled="{{placeEditor.searching || placeEditor.suggesting}}">收起</button>
+        </view>
+        <view wx:if="{{!placeEditor.editTarget}}" class="row place-tabs">
+          <button size="mini" type="{{placeEditor.kind === 'restaurant' ? 'primary' : 'default'}}" data-kind="restaurant" bindtap="placeKindSwitch">餐厅</button>
+          <button size="mini" type="{{placeEditor.kind === 'hotel' ? 'primary' : 'default'}}" data-kind="hotel" bindtap="placeKindSwitch">酒店</button>
+        </view>
+        <view class="sub"><readable-text value="地点名称（必填，1–80 字）"/></view>
+        <input value="{{placeEditor.name}}" maxlength="80" placeholder="{{placeEditor.kind === 'hotel' ? '例如：江门保利皇冠假日酒店' : '例如：喜茶 / 古井烧鹅店'}}" data-field="name" bindinput="placeTextInput" />
+        <picker range="{{placeEditor.districts}}" value="{{placeEditor.districtIndex}}" data-field="districtIndex" bindchange="placePickerChange">
+          <view class="input">检索区域：{{placeEditor.districts[placeEditor.districtIndex]}} ›</view>
+        </picker>
+        <view class="sub"><readable-text value="分店、路名或商圈关键词（同名连锁请补充商圈）"/></view>
+        <view class="row route-preview-search">
+          <input class="grow" value="{{placeEditor.addressInput}}" maxlength="120" placeholder="例如：汇悦大融城店 / 迎宾大道中" data-field="addressInput" bindinput="placeTextInput" />
+          <button size="mini" type="primary" bindtap="searchPlaceCandidates" loading="{{placeEditor.searching}}" disabled="{{placeEditor.searching || placeEditor.suggesting}}">查找确认</button>
+        </view>
+        <button wx:if="{{features.chooseLocation}}" size="mini" bindtap="chooseManualLocation" disabled="{{placeEditor.searching || placeEditor.suggesting}}">在地图上手动选点</button>
+
+        <view wx:if="{{placeEditor.confirmedPlace}}" class="confirmed-place-box">
+          <view class="row">
+            <view class="grow">✓ 已确认地点：{{placeEditor.name}}<text wx:if="{{placeEditor.confirmedPlace.address}}"> · {{placeEditor.confirmedPlace.address}}</text></view>
+            <button size="mini" class="btn-ghost" bindtap="clearConfirmedPlace">重选</button>
+          </view>
+          <view class="sub">坐标（GCJ-02）：{{placeEditor.confirmedPlace.location.lat}}, {{placeEditor.confirmedPlace.location.lng}} · 未核实商户营业与车辆入口</view>
+        </view>
+
+        <view wx:if="{{placeEditor.candidates && placeEditor.candidates.length}}" class="candidate-list">
+          <view class="sub"><readable-text value="请点选确认具体门店或位置（不确认不会写入行程）："/></view>
+          <button wx:for="{{placeEditor.candidates}}" wx:for-item="cand" wx:for-index="ci" wx:key="id"
+            size="mini" class="route-preview-candidate" data-index="{{ci}}" bindtap="confirmPlaceCandidate">
+            {{cand.name}}<text wx:if="{{cand.district}}">（{{cand.district}}）</text><text wx:if="{{cand.address}}"> · {{cand.address}}</text>
+          </button>
+        </view>
+
+        <block wx:if="{{placeEditor.kind === 'restaurant'}}">
+          <picker range="{{placeEditor.mealOptions}}" range-key="label" value="{{placeEditor.mealIndex}}" data-field="mealIndex" bindchange="placePickerChange">
+            <view class="input">餐次：{{placeEditor.mealOptions[placeEditor.mealIndex].label}} ›</view>
+          </picker>
+        </block>
+
+        <block wx:if="{{placeEditor.kind === 'restaurant' || placeEditor.hotelRole === 'insert' || placeEditor.mode === 'habit'}}">
+          <picker wx:if="{{placeEditor.kind === 'hotel'}}" range="{{periods}}" data-field="period" bindchange="placePickerChange">
+            <view class="input">时段标签：{{placeEditor.period}} ›</view>
+          </picker>
+          <input type="number" value="{{placeEditor.durationMinutes}}" placeholder="计划停留分钟数（选填，1–1440）" data-field="durationMinutes" bindinput="placeTextInput" />
+          <input value="{{placeEditor.plannedArrival}}" maxlength="5" placeholder="计划到店时间 HH:mm（选填，如 12:30，仅个人记录）" data-field="plannedArrival" bindinput="placeTextInput" />
+          <input value="{{placeEditor.note}}" maxlength="500" placeholder="备注（选填；受邀成员可见，勿填订单号/房号/证件号）" data-field="note" bindinput="placeTextInput" />
+        </block>
+
+        <view class="sub" style="margin-top:12rpx;font-weight:600">放入方式</view>
+        <view class="row place-tabs">
+          <button size="mini" type="{{placeEditor.mode === 'manual' ? 'primary' : 'default'}}" data-mode="manual" bindtap="placeModeChange">直接手排位置</button>
+          <button size="mini" type="{{placeEditor.mode === 'habit' ? 'primary' : 'default'}}" data-mode="habit" bindtap="placeModeChange">按我的习惯推荐位置</button>
+        </view>
+
+        <block wx:if="{{placeEditor.mode === 'manual'}}">
+          <block wx:if="{{placeEditor.kind === 'hotel'}}">
+            <view class="row place-tabs">
+              <button size="mini" type="{{placeEditor.hotelRole === 'origin' ? 'primary' : 'default'}}" data-role="origin" bindtap="placeHotelRole">当天出发起点</button>
+              <button size="mini" type="{{placeEditor.hotelRole === 'insert' ? 'primary' : 'default'}}" data-role="insert" bindtap="placeHotelRole">中途回店休息</button>
+              <button size="mini" type="{{placeEditor.hotelRole === 'destination' ? 'primary' : 'default'}}" data-role="destination" bindtap="placeHotelRole">当天结束入住</button>
+            </view>
+            <picker wx:if="{{placeEditor.hotelRole === 'insert'}}" range="{{placeEditor.insertLabels}}" value="{{placeEditor.insertIndex}}" data-field="insertIndex" bindchange="placePickerChange">
+              <view class="input">插入位置：{{placeEditor.insertLabels[placeEditor.insertIndex]}} ›</view>
+            </picker>
+            <view wx:if="{{placeEditor.hotelRole === 'destination' && placeEditor.canCopyNextDay}}" class="row copy-next-row">
+              <text class="grow sub">同时设为第 {{placeEditor.dayIndex + 2}} 天出发起点</text>
+              <switch color="#2864AE" checked="{{placeEditor.copyToNextDayOrigin}}" bindchange="toggleCopyNextDay" />
+            </view>
+          </block>
+          <block wx:else>
+            <view class="row place-tabs">
+              <button wx:if="{{placeEditor.editTarget && placeEditor.editTarget.type === 'item'}}" size="mini" type="{{placeEditor.manualAction === 'update' ? 'primary' : 'default'}}" data-action="update" bindtap="placeManualAction">保留原位更新</button>
+              <button size="mini" type="{{placeEditor.manualAction === 'insert' ? 'primary' : 'default'}}" data-action="insert" bindtap="placeManualAction">插入到指定间隙</button>
+              <button wx:if="{{placeEditor.replaceLabels.length && !placeEditor.editTarget}}" size="mini" type="{{placeEditor.manualAction === 'replace' ? 'primary' : 'default'}}" data-action="replace" bindtap="placeManualAction">替换已有地点</button>
+            </view>
+            <picker wx:if="{{placeEditor.manualAction === 'insert'}}" range="{{placeEditor.insertLabels}}" value="{{placeEditor.insertIndex}}" data-field="insertIndex" bindchange="placePickerChange">
+              <view class="input">放入位置：{{placeEditor.insertLabels[placeEditor.insertIndex]}} ›</view>
+            </picker>
+            <picker wx:if="{{placeEditor.manualAction === 'replace' && placeEditor.replaceLabels.length}}" range="{{placeEditor.replaceLabels}}" value="{{placeEditor.replaceIndex}}" data-field="replaceIndex" bindchange="placePickerChange">
+              <view class="input">要替换的节点：{{placeEditor.replaceLabels[placeEditor.replaceIndex]}} ›</view>
+            </picker>
+          </block>
+        </block>
+
+        <block wx:else>
+          <view class="sub"><readable-text value="请选择本次安排习惯（仅用于本次位置建议，不会在后台推断你的个人习惯）："/></view>
+          <view wx:if="{{placeEditor.kind === 'restaurant'}}" class="place-tabs">
+            <button wx:for="{{placeEditor.habitMeals}}" wx:for-item="hm" wx:key="value"
+              size="mini" type="{{placeEditor.habitMeal === hm.value ? 'primary' : 'default'}}"
+              data-group="meal" data-value="{{hm.value}}" bindtap="placeHabitSelect">{{hm.label}}</button>
+          </view>
+          <view wx:else class="place-tabs">
+            <button wx:for="{{placeEditor.habitHotels}}" wx:for-item="hh" wx:key="value"
+              size="mini" type="{{placeEditor.habitHotel === hh.value ? 'primary' : 'default'}}"
+              data-group="hotel" data-value="{{hh.value}}" bindtap="placeHabitSelect">{{hh.label}}</button>
+          </view>
+          <button size="mini" type="primary" bindtap="requestPlacementSuggestion" loading="{{placeEditor.suggesting}}" disabled="{{placeEditor.suggesting || placeEditor.searching}}">获取位置建议</button>
+          <view wx:if="{{placeEditor.suggestion}}" class="suggestion-box">
+            <view class="sub"><readable-text value="请选择要采用的建议位置（放入草稿后仍可自由上移/下移/跨天调整）："/></view>
+            <view wx:for="{{placeEditor.suggestion.options}}" wx:for-item="opt" wx:for-index="oi" wx:key="oi"
+              class="suggestion-opt {{placeEditor.suggestion.selectedIndex === oi ? 'suggestion-opt-on' : ''}}"
+              data-index="{{oi}}" bindtap="selectSuggestionOption">
+              <view style="font-weight:600">{{opt.label}}</view>
+              <view class="sub"><readable-text value="{{opt.reason}}"/></view>
+            </view>
+            <view wx:for="{{placeEditor.suggestion.warnings}}" wx:for-item="warn" wx:key="*this" class="sub place-disclaimer"><readable-text value="{{warn}}"/></view>
+            <view wx:if="{{placeEditor.kind === 'hotel' && placeEditor.selectedTarget && placeEditor.selectedTarget.type === 'destination' && placeEditor.canCopyNextDay}}" class="row copy-next-row">
+              <text class="grow sub">同时设为第 {{placeEditor.dayIndex + 2}} 天出发起点</text>
+              <switch color="#2864AE" checked="{{placeEditor.copyToNextDayOrigin}}" bindchange="toggleCopyNextDay" />
+            </view>
+          </view>
+        </block>
+
+        <view wx:if="{{placeEditor.error}}" class="err-card sub" style="margin-top:12rpx"><readable-text value="{{placeEditor.error}}"/></view>
+        <button type="primary" bindtap="applyPlaceEditor" disabled="{{placeEditor.searching || placeEditor.suggesting}}">确认放入第 {{placeEditor.dayIndex + 1}} 天草稿</button>
+      </view>
+
+      <view wx:if="{{foodPicker}}" class="place-editor-box">
+        <view class="row">
+          <view class="grow h2">第 {{foodPicker.dayIndex + 1}} 天 · 选择当地美食参考（可跳过）</view>
+          <button size="mini" class="btn-ghost" bindtap="closeFoodPicker">完成</button>
+        </view>
+        <view class="sub"><readable-text value="按当天途经区域展示代表风味，仅作饮食主题参考，不代表具体营业门店或坐标。"/></view>
+        <view wx:if="{{foodPicker.loading}}" class="sub" style="margin-top:12rpx"><readable-text value="加载当地美食资料…"/></view>
+        <view wx:if="{{foodPicker.error}}" class="err-card sub"><readable-text value="{{foodPicker.error}}"/></view>
+        <view wx:for="{{foodPicker.groups}}" wx:for-item="fg" wx:key="district" style="margin-top:16rpx">
+          <view style="font-weight:700;font-size:26rpx">{{fg.district}}</view>
+          <view wx:for="{{fg.items}}" wx:for-item="fi" wx:key="id" class="food-pick-item {{fi.checked ? 'food-pick-on' : ''}}">
+            <view data-id="{{fi.id}}" bindtap="toggleFoodOption">
+              <view class="row">
+                <view class="grow" style="font-weight:600">{{fi.checked ? '✓ 已选 · ' : ''}}{{fi.name}}</view>
+                <text class="sub">{{fi.district}}</text>
+              </view>
+              <view class="sub"><readable-text value="{{fi.summary}}"/></view>
+            </view>
+            <view class="food-card-acts">
+              <button size="mini" data-di="{{foodPicker.dayIndex}}" data-name="{{fi.name}}" data-district="{{fi.district}}" bindtap="addRestaurantFromFood">查找具体餐厅加入</button>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="edit-day" wx:for="{{form.days}}" wx:key="index" wx:for-item="day" wx:for-index="di">
+        <view class="row"><text class="grow" style="font-weight:700">第 {{di + 1}} 天</text><button disabled="{{saving}}" size="mini" data-di="{{di}}" bindtap="removeDay">移除这天</button></view>
+
+        <view wx:if="{{day.routeEndpoints && day.routeEndpoints.origin}}" class="endpoint-card endpoint-origin">
+          <view class="row">
+            <text class="kind-pill kind-hotel">出发起点</text>
+            <view class="grow endpoint-name">{{day.routeEndpoints.origin.name}}</view>
+          </view>
+          <view wx:if="{{day.routeEndpoints.origin.place && day.routeEndpoints.origin.place.address}}" class="sub"><readable-text value="{{day.routeEndpoints.origin.place.address}}"/></view>
+          <button disabled="{{saving}}" size="mini" data-di="{{di}}" data-role="origin" bindtap="editEndpoint">修改起点/角色</button>
+          <button disabled="{{saving}}" size="mini" data-di="{{di}}" data-role="origin" bindtap="copyEndpointToRest">复制为中途休息</button>
+          <button disabled="{{saving}}" size="mini" type="warn" data-di="{{di}}" data-role="origin" bindtap="removeEndpoint">清除起点</button>
+        </view>
+
+        <view class="spot" wx:for="{{day.items}}" wx:for-item="spot" wx:for-index="si" wx:key="index">
+          <view class="spot-head">
+            <text class="sub">第 {{si + 1}} 站 · </text>
+            <text wx:if="{{spot.kind === 'restaurant'}}" class="kind-pill kind-restaurant">餐厅{{spot.meal === 'breakfast' ? '·早餐' : spot.meal === 'lunch' ? '·午餐' : spot.meal === 'dinner' ? '·晚餐' : spot.meal === 'other' ? '·加餐' : ''}}</text>
+            <text wx:elif="{{spot.kind === 'hotel'}}" class="kind-pill kind-hotel">酒店</text>
+            <view class="spot-name">{{spot.name}}</view>
+          </view>
+          <view wx:if="{{spot.place && spot.place.address}}" class="sub">确认地址：{{spot.place.address}}</view>
+          <view wx:if="{{spot.plannedArrival}}" class="sub">计划到店：{{spot.plannedArrival}}（仅个人记录）</view>
+          <picker wx:if="{{spot.kind !== 'restaurant'}}" disabled="{{saving}}" range="{{periods}}" data-di="{{di}}" data-si="{{si}}" data-field="period" bindchange="spotField"><view class="input">时段：{{spot.period}}</view></picker>
+          <input disabled="{{saving}}" type="number" placeholder="停留分钟数（不填则采用建议时长）" value="{{spot.durationMinutes}}" data-di="{{di}}" data-si="{{si}}" data-field="durationMinutes" bindinput="spotField" />
+          <input disabled="{{saving}}" placeholder="地点备注（受邀成员可见，勿填订单号/房号/证件号）" value="{{spot.note}}" maxlength="500" data-di="{{di}}" data-si="{{si}}" data-field="note" bindinput="spotField" />
+          <button wx:if="{{spot.place || spot.kind === 'restaurant' || spot.kind === 'hotel'}}" disabled="{{saving}}" size="mini" data-di="{{di}}" data-si="{{si}}" bindtap="editPlaceItem">{{spot.kind === 'restaurant' ? '编辑餐次/地址' : '编辑地址/角色'}}</button>
+          <button size="mini" data-di="{{di}}" data-si="{{si}}" data-step="-1" bindtap="moveSpot" disabled="{{saving || si === 0}}">上移</button>
+          <button size="mini" data-di="{{di}}" data-si="{{si}}" data-step="1" bindtap="moveSpot" disabled="{{saving || si === day.items.length - 1}}">下移</button>
+          <picker wx:if="{{day.items.length > 1}}" disabled="{{saving}}" range="{{day.items}}" range-key="name" value="{{si}}" data-di="{{di}}" data-si="{{si}}" bindchange="reinsertSpot"><view class="input">调整当天顺位（当前第 {{si + 1}} 站）›</view></picker>
+          <picker disabled="{{saving}}" range="{{dayLabels}}" data-di="{{di}}" data-si="{{si}}" bindchange="moveDay"><view class="input">移到其他天</view></picker>
+          <button disabled="{{saving}}" size="mini" type="warn" data-di="{{di}}" data-si="{{si}}" bindtap="removeSpot">移除地点</button>
+        </view>
+
+        <view wx:if="{{day.routeEndpoints && day.routeEndpoints.destination}}" class="endpoint-card endpoint-dest">
+          <view class="row">
+            <text class="kind-pill kind-hotel">结束终点</text>
+            <view class="grow endpoint-name">{{day.routeEndpoints.destination.name}}</view>
+          </view>
+          <view wx:if="{{day.routeEndpoints.destination.place && day.routeEndpoints.destination.place.address}}" class="sub"><readable-text value="{{day.routeEndpoints.destination.place.address}}"/></view>
+          <button disabled="{{saving}}" size="mini" data-di="{{di}}" data-role="destination" bindtap="editEndpoint">修改终点/角色</button>
+          <button disabled="{{saving}}" size="mini" data-di="{{di}}" data-role="destination" bindtap="copyEndpointToRest">复制为中途休息</button>
+          <button disabled="{{saving}}" size="mini" type="warn" data-di="{{di}}" data-role="destination" bindtap="removeEndpoint">清除终点</button>
+        </view>
+
+        <view wx:if="{{formFoodViews[di] && formFoodViews[di].length}}" class="food-section">
+          <view class="sub"><readable-text value="当天已选当地美食参考："/></view>
+          <view wx:for="{{formFoodViews[di]}}" wx:for-item="ef" wx:key="id" class="row food-edit-chip">
+            <text class="grow">{{ef.name}}<text wx:if="{{ef.district}}" class="sub"> · {{ef.district}}</text></text>
+            <button disabled="{{saving}}" size="mini" data-di="{{di}}" data-id="{{ef.id}}" bindtap="removeDayFood">移除</button>
+          </view>
+        </view>
+
+        <view class="edit-add-bar">
+          <button disabled="{{saving}}" size="mini" data-di="{{di}}" data-kind="restaurant" bindtap="openPlaceEditor">＋ 添加餐厅</button>
+          <button disabled="{{saving}}" size="mini" data-di="{{di}}" data-kind="hotel" bindtap="openPlaceEditor">＋ 添加酒店</button>
+          <button disabled="{{saving}}" size="mini" data-di="{{di}}" bindtap="openFoodPicker">＋ 当地美食</button>
+          <button disabled="{{saving}}" size="mini" data-di="{{di}}" bindtap="chooseSpot">＋ 从取景地选择</button>
+          <button disabled="{{saving}}" size="mini" data-di="{{di}}" bindtap="addSpot">＋ 自定义地点</button>
+        </view>
+      </view>
+      <button disabled="{{saving}}" bindtap="addDay">＋ 增加一天</button>
+      <button type="primary" loading="{{saving}}" disabled="{{saving}}" bindtap="save">保存修改</button>
+      <button class="btn-ghost" disabled="{{saving}}" bindtap="cancelEdit">取消</button>
+    </view>
+  </block>
+</view>

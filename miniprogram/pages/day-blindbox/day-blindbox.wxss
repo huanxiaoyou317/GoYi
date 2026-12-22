@@ -1,0 +1,3 @@
+.card > view, picker, radio-group { margin-bottom:20rpx; }
+.stop { padding:20rpx 0; border-bottom:1rpx solid #eee; }
+label { display:inline-block; margin:10rpx; }

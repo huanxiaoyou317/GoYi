@@ -1,0 +1,20 @@
+<view class="page safe-bottom">
+ <view class="card"><view class="h2">一天交给惊喜，条件由你决定</view><view class="sub"><readable-text value="每次抽取两个同区站点，预留用餐和交通时间。偏好初始参考你的问卷，可在下方调整；具体交通与开放信息需核实。"/></view></view>
+ <view class="card">
+  <picker range="{{regionLabels}}" value="{{region}}" data-key="region" bindchange="change" disabled="{{busy || uncertain}}"><view>区域：{{regionLabels[region]}} ▾</view></picker><view class="sub"><readable-text value="{{coverageHint}}"/></view>
+  <picker range="{{transports}}" range-key="label" value="{{transport}}" data-key="transport" bindchange="change" disabled="{{busy || uncertain}}"><view>交通：{{transports[transport].label}} ▾</view></picker>
+  <view>日期待定 <switch checked="{{datePending}}" data-key="datePending" bindchange="change" disabled="{{busy || uncertain}}"/></view>
+  <picker wx:if="{{!datePending}}" mode="date" value="{{date}}" data-key="date" bindchange="change" disabled="{{busy || uncertain}}"><view>出发日期：{{date || '请选择（保存前必填）'}} ▾</view></picker>
+  <radio-group data-key="interest" bindchange="change"><label><radio value="" checked="{{interest === ''}}" disabled="{{busy || uncertain}}"/>不限主题</label><label><radio value="history" checked="{{interest === 'history'}}" disabled="{{busy || uncertain}}"/>影视人文</label><label><radio value="nature" checked="{{interest === 'nature'}}" disabled="{{busy || uncertain}}"/>自然优先</label></radio-group>
+  <view>亲子同行 <switch checked="{{family}}" data-key="family" bindchange="change" disabled="{{busy || uncertain}}"/></view>
+  <view>轻松节奏 <switch checked="{{relaxed}}" data-key="relaxed" bindchange="change" disabled="{{busy || uncertain}}"/></view>
+  <view>晚出发 <switch checked="{{lateStart}}" data-key="lateStart" bindchange="change" disabled="{{busy || uncertain}}"/></view>
+  <view>少步行 <switch checked="{{lowWalking}}" data-key="lowWalking" bindchange="change" disabled="{{busy || uncertain}}"/></view>
+  <view>包含资料库周边景点 <switch checked="{{includeNearby}}" data-key="includeNearby" bindchange="change" disabled="{{busy || uncertain}}"/></view>
+  <button bindtap="prepare" disabled="{{!ready || busy || uncertain}}">{{draft ? '整天重抽：先核对条件' : '核对抽取条件'}}</button>
+ </view>
+ <view wx:if="{{summary}}" class="card"><view class="h2">请确认一天盲盒条件</view><view>{{summary.text}}</view><view class="sub">亲子：{{family ? '是' : '否'}} · 节奏：{{relaxed ? '轻松' : '适中'}} · 晚出发：{{lateStart ? '是' : '否'}} · 少步行：{{lowWalking ? '是' : '否'}}</view><button type="primary" bindtap="confirm" disabled="{{busy || uncertain}}">确认并抽取一天</button></view>
+ <view wx:if="{{draft}}" class="card"><view class="h2">{{draft.title}} · 草稿</view><view wx:for="{{draft.days[0].items}}" wx:key="poiId" class="stop"><view>{{item.period}} · {{item.name}}</view><view class="sub"><readable-text value="{{item.durationMinutes}}分钟 · {{item.note}}"/></view><view class="sub"><readable-text value="{{item.timeText}} · {{item.openText}}"/></view><view class="sub"><readable-text value="{{item.legText}}"/></view></view><view wx:for="{{warnings}}" wx:key="*this" class="sub"><readable-text value="{{item}}"/></view><button type="primary" bindtap="save" disabled="{{busy || uncertain || saved}}">{{saved ? '已保存到我的行程' : '确认保存'}}</button></view>
+ <view wx:if="{{busy}}" class="card">正在处理，请稍候…</view>
+ <view wx:if="{{error}}" class="card">{{error}}<button wx:if="{{canReuse}}" bindtap="reusePrevious" disabled="{{busy || uncertain}}">沿用上一组合并重新核验</button><button bindtap="retry" disabled="{{busy}}">{{uncertain ? '确认同一次操作结果' : '重新读取会话'}}</button></view>
+</view>

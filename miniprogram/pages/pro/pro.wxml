@@ -1,0 +1,72 @@
+<view class="page safe-bottom">
+  <view class="pro-hero">
+    <view class="hero-top">
+      <text class="hero-badge">竞赛演示版 · 限时全量免费体验</text>
+    </view>
+    <view class="hero-title">Go邑 · 五邑畅游卡</view>
+    <view class="hero-sub">{{displayName}}，跟着影视镜头畅游江门七区市</view>
+    <view class="hero-status">当前演示版已自动解锁全部畅游卡权益（不涉及真实扣费）</view>
+    <view wx:if="{{error}}" class="hero-err">{{error}}<button size="mini" class="hero-retry" bindtap="connect">重新连接</button></view>
+  </view>
+
+  <view class="section-card">
+    <view class="sec-head">
+      <text class="sec-title">商业化档位规划</text>
+      <text class="sec-note">按出行周期计费 · 参考价</text>
+    </view>
+    <view class="plan-grid">
+      <view wx:for="{{plans}}" wx:key="id" class="plan-item {{selectedPlan === item.id ? 'plan-active' : ''}}" bindtap="selectPlan" data-id="{{item.id}}">
+        <view class="plan-tag">{{item.tag}}</view>
+        <view class="plan-name">{{item.name}}</view>
+        <view class="plan-price-row">
+          <text class="plan-yen">¥</text>
+          <text class="plan-price">{{item.price}}</text>
+          <text class="plan-unit">{{item.unit}}</text>
+        </view>
+        <view class="plan-desc">{{item.desc}}</view>
+      </view>
+    </view>
+    <view class="demo-cta">当前为传智杯演示版 · 已为您免费开启全部能力</view>
+  </view>
+
+  <view class="section-card">
+    <view class="sec-head">
+      <text class="sec-title">畅游卡四大核心权益</text>
+    </view>
+    <view wx:for="{{privileges}}" wx:key="title" class="priv-row">
+      <view class="priv-badge">{{item.badge}}</view>
+      <view class="priv-body">
+        <view class="priv-title">{{item.title}}</view>
+        <view class="priv-desc"><readable-text value="{{item.desc}}"/></view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section-card">
+    <view class="sec-head">
+      <text class="sec-title">免费游客版 vs 五邑畅游卡</text>
+    </view>
+    <view class="cmp-table">
+      <view class="cmp-row cmp-head">
+        <text class="cmp-col-name">核心能力</text>
+        <text class="cmp-col">免费版</text>
+        <text class="cmp-col cmp-pro">畅游卡</text>
+      </view>
+      <view wx:for="{{compareRows}}" wx:key="item" class="cmp-row">
+        <text class="cmp-col-name">{{item.item}}</text>
+        <text class="cmp-col">{{item.free}}</text>
+        <text class="cmp-col cmp-pro">{{item.pro}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="section-card">
+    <view class="sec-head">
+      <text class="sec-title">系统容量与隐私边界说明</text>
+    </view>
+    <view wx:for="{{limits}}" wx:key="title" class="limit-item">
+      <view class="limit-title">{{item.title}}</view>
+      <view class="limit-desc"><readable-text value="{{item.desc}}"/></view>
+    </view>
+  </view>
+</view>
